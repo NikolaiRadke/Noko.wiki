@@ -6,6 +6,8 @@ Auf den ersten Blick wirkt alles schrecklich kompliziert - so viele Bauteile, Da
 
 Zunächst einmal empfehle ich, alle relevanten Teile auf einem Steckbrett zusammen zu setzen und den Arduino zu programmieren. Das sollte, sofern alles vorhanden ist, etwa eine Stunde in Anspruch nehmen. So kann NOKO erst einmal ausführlich getestet und den eigenen Wünschen nach modifiziert werden.
 
+DAS WIKI WIRD IM LAUFE DER NÄCHSTEN TAGE ERSTELLT!
+
 ## Inhalt
 
 [Was kann NOKO?](NOKO-Monster)
