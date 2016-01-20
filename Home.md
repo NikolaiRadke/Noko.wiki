@@ -4,10 +4,12 @@
 
 Auf den ersten Blick wirkt alles schrecklich kompliziert - so viele Bauteile, Dateien, Dinge zu tun - aber im Grunde ist alles recht einfach, was auch daran liegt, dass die technischen und informatischen Fähigkeiten seines Schöpfers eher... begrenzt sind.
 
-Zunächst einmal empfehle ich, alle relevanten Teile auf einem Steckbrett zusammen zu setzen und den Arduino zu programmieren. Das sollte, sofern alles vorhanden ist, etwa eine Stunde in Anspruch nehmen. So kann NOKO erst einmal ausführlich getestet und den eigenen Wünschen nach modifiziert werden. [Bauteile](NOKO-Bauteile)
+Zunächst einmal empfehle ich, alle relevanten Teile auf einem Steckbrett zusammen zu setzen und den Arduino zu programmieren. Das sollte, sofern alles vorhanden ist, etwa eine Stunde in Anspruch nehmen. So kann NOKO erst einmal ausführlich getestet und den eigenen Wünschen nach modifiziert werden.
 
 ## Inhalt
 
-[Was kann NOKO?](noko.html)
-[Nötige Bauteile](bauteile.html)
-[MP3s und SD Karte](sdkarte.html)
+[Was kann NOKO?](NOKO-Monster)
+
+[Nötige Bauteile](NOKO-Bauteile)
+
+[MP3s und SD Karte](SDKarte)
