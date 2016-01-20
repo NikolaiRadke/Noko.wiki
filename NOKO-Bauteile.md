@@ -2,6 +2,8 @@
 
 NOKO benötigt einige Module und elektronische Teile, die hier einzeln aufgeführt werden. Zunächst werden die Module beschrieben. Am Ende folgt eine Liste aller verwendeten Bauteile.
 
+FOTOS FOLGEN!
+
 ## Arduino Nano
 Die beliebte Entwicklungsplattform mit ATMEL ATMEGA328-Microcontroller. Einfach zu programmieren, robust, stromsparend und klein. Und ganz besonders: als Nachbau (da OpenSource) günstig zu haben, als China-Clone bereits ab **2,50€.** In diesem Fall ist aber zu beachten, dass diese Arduinos nicht mit einem FTDI-Chip, sondern mit der günstigen Variante CH340g bestückt sind. Das ist nicht weiter tragisch - zumindest unter Linux und IOS. Windows hingegen benötigt einen Treiber, den es z.B. [hierher](http://www.arduined.eu/files/CH341SER.zip) gibt.
 
@@ -17,3 +19,11 @@ Das Display dient der Bedienung, als Uhr und auch als Lichtquelle. Verwendet wir
 Als Uhr und Wecker ist NOKO natürlich auf eine zuverlässige Zeitquelle angewiesen. Dieses Modul ist Batteriegepuffert, was viele Jahre halten sollte - angeblich zehn Jahre, vorausgesetzt, NOKO bleibt auch zehn Jahre aus... Als RTC wird ein DS3231 verwendet, der auch mit einem Temperatursensor ausgestattet ist - zur korrekten Zeitmessung. Den kann man aber auch wunderbar zur Überwachung der Innentemperatur zweckentfremden. Zudem verfügt das Modul über ein EEPROM mit 4k Speicher, in dem einige Nutzerdaten sicher(er) vor äußeren Einflüssen geschützt liegen, als im Arduino-EEPROM. Wenn NOKO Geschichten abspielen soll, so werden dort die Titel und Autoren gespeichert.
 
 Dieses tolle Modul habe ich auch schon inklusive Batterie für **1,50€** gekauft.
+
+## MP3-Modul JQ6500
+Zugegeben, man kann es NOKO und mir nicht recht machen. Das JQ6500 für ca. **8€** ist das vierte Modul, dass ich ausprobiert habe. Die letzten drei NOKOs wurden alle mit einem WT5001 gebaut, was aber nicht die Möglichkeit hat, die MP3s zu ändern, wenn es einmal verbaut ist. Dafür verügte es über einen guten Stromsparmodus. Den hat das JQ6500 auch, aber der funktioniert nicht. War ja klar. Dafür aber alles andere: Dieses Modul kann auf eine eingeschobene microSD-Karte bis 32GB zugreifen und von dort ausgewählte Lieder in mehreren Ordnern abspielen, hat eine Pause-Funktion und verbraucht relativ wenig Strom. Aber wichtigste: Es kann via USB auf die Karte zugreifen, um NOKO mit MP3s zu bestücken.
+
+Das Modul kann nicht über den VIN-PIN betrieben werden. Die Stromaufnahme ist zu gering. Dies erfolgt ebenfalls über den USB-Port, dort gibt es keine Probleme.
+
+## Radio Si4703
+Ein schickes Radiomodul mit erstaunlich gutem Empfang und sogar RDS-Funktion.
