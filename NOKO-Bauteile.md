@@ -10,5 +10,10 @@ Programmiert wird der Arduino über die Arduino IDE. Bisher passt mit 29k der NO
 Der Arduino verfügt über einen I2C-Bus, um eine Vielzahl von Geräten mit wenig PINs anzusteuern. Für die meisten Geräte gibt es bereits Bibliotheken im Netz, was die Programmierung stark vereinfacht.
 
 
-##Serielles LCD
+## Serielles LCD
 Das Display dient der Bedienung, als Uhr und auch als Lichtquelle. Verwendet wird ein 20x4-zeiliges LC-Display mit einem Adapter zur seriellen Kommunikation über den I2C-Bus. Diese Displays sind bereits ab **7€** in den Farben Schwarz auf Gelb, Blau auf Weiß und seltener Schwarz auf Weiß zu haben. 
+
+## Echtzeituhr
+Als Uhr und Wecker ist NOKO natürlich auf eine zuverlässige Zeitquelle angewiesen. Dieses Modul ist Batteriegepuffert, was viele Jahre halten sollte - angeblich zehn Jahre, vorausgesetzt, NOKO bleibt auch zehn Jahre aus... Als RTC wird ein DS3231 verwendet, der auch mit einem Temperatursensor ausgestattet ist - zur korrekten Zeitmessung. Den kann man aber auch wunderbar zur Überwachung der Innentemperatur zweckentfremden. Zudem verfügt das Modul über ein EEPROM mit 4k Speicher, in dem einige Nutzerdaten sicher(er) vor äußeren Einflüssen geschützt liegen, als im Arduino-EEPROM. Wenn NOKO Geschichten abspielen soll, so werden dort die Titel und Autoren gespeichert.
+
+Dieses tolle Modul habe ich auch schon inklusive Batterie für **1,50€** gekauft.
