@@ -1,10 +1,14 @@
-g# Bauteile
+# Bauteile
 
-NOKO benötigt einige Module und elektronische Teile, die hier einzeln aufgeführt werden. 
+NOKO benötigt einige Module und elektronische Teile, die hier einzeln aufgeführt werden. Zunächst werden die Module beschrieben. Am Ende folgt eine Liste aller verwendeten Bauteile.
 
 ## Arduino Nano
-Die beliebte Entwicklungsplattform mit ATMEL ATMEGA328-Microcontroller. Einfach zu programmieren, robust, stromsparend und klein. Und ganz besonders: als Nachbau (da OpenSource) günstig zu haben, als China-Clone bereits ab 2,50€. In diesem Fall ist aber zu beachten, dass diese Arduinos nicht mit einem FTDI-Chip, sondern mit der günstigen Variante CH340g bestückt sind. Das ist nicht weiter tragisch - zumindest unter Linux und IOS. Windows hingegen benötigt einen Treiber, den es z.B. [hierher](http://www.arduined.eu/files/CH341SER.zip) gibt.
+Die beliebte Entwicklungsplattform mit ATMEL ATMEGA328-Microcontroller. Einfach zu programmieren, robust, stromsparend und klein. Und ganz besonders: als Nachbau (da OpenSource) günstig zu haben, als China-Clone bereits ab **2,50€.** In diesem Fall ist aber zu beachten, dass diese Arduinos nicht mit einem FTDI-Chip, sondern mit der günstigen Variante CH340g bestückt sind. Das ist nicht weiter tragisch - zumindest unter Linux und IOS. Windows hingegen benötigt einen Treiber, den es z.B. [hierher](http://www.arduined.eu/files/CH341SER.zip) gibt.
 
 Programmiert wird der Arduino über die Arduino IDE. Bisher passt mit 29k der NOKO-Sketch in den 30.5k Flash-Speicher, dennoch empfehle ich, mit Blick auf die Zukunft, [OptiBoot](https://github.com/Optiboot/optiboot) als Bootloader aufzuspielen. So erhöht sich der Flash-Speicher um weitere 1.5k, zudem ist die Upload-Geschwindigkeit schneller.
 
+Der Arduino verfügt über einen I2C-Bus, um eine Vielzahl von Geräten mit wenig PINs anzusteuern. Für die meisten Geräte gibt es bereits Bibliotheken im Netz, was die Programmierung stark vereinfacht.
+
+
 ##Serielles LCD
+Das Display dient der Bedienung, als Uhr und auch als Lichtquelle. Verwendet wird ein 20x4-zeiliges LC-Display mit einem Adapter zur seriellen Kommunikation über den I2C-Bus. Diese Displays sind bereits ab **7€** in den Farben Schwarz auf Gelb, Blau auf Weiß und seltener Schwarz auf Weiß zu haben. 
