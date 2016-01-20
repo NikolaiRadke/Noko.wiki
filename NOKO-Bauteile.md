@@ -23,7 +23,7 @@ Dieses tolle Modul habe ich auch schon inklusive Batterie für **1,50€** gekau
 ## MP3-Modul JQ6500
 Zugegeben, man kann es NOKO und mir nicht recht machen. Das JQ6500 für ca. **8€** ist das vierte Modul, dass ich ausprobiert habe. Die letzten drei NOKOs wurden alle mit einem WT5001 gebaut, was aber nicht die Möglichkeit hat, die MP3s zu ändern, wenn es einmal verbaut ist. Dafür verügte es über einen guten Stromsparmodus. Den hat das JQ6500 auch, aber der funktioniert nicht. War ja klar. Dafür aber alles andere: Dieses Modul kann auf eine eingeschobene microSD-Karte bis 32GB zugreifen und von dort ausgewählte Lieder in mehreren Ordnern abspielen, hat eine Pause-Funktion und verbraucht relativ wenig Strom. Aber wichtigste: Es kann via USB auf die Karte zugreifen, um NOKO mit MP3s zu bestücken.
 
-Das Modul kann nicht über den VIN-PIN betrieben werden. Die Stromaufnahme ist zu gering. Dies erfolgt ebenfalls über den USB-Port, dort gibt es keine Probleme.
+Das Modul kann nicht über den VIN-PIN betrieben werden. Die Stromaufnahme ist zu gering. Dies erfolgt ebenfalls über den USB-Port, dort gibt es keine Probleme. Probleme - wenn auch eher humoresker Natur - macht der Zugriff auf die SD-Karte unter Windows: Während sich unter Linux und IOS ein Fenster, wie von USB-Geräten gewöhnt, öffnet, startet das Modul unter Windows eine Oberfläche, um dort leicht Dateien aufspielen zu können. Praktisch. Aber leider auf Chinesisch :-)
 
 ## Radio Si4703
 Ein schickes Radiomodul mit erstaunlich gutem Empfang und sogar RDS-Funktion.
