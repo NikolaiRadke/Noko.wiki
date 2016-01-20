@@ -1,0 +1,7 @@
+<h1>NOKO Monster</h1>
+
+<b>Hey Du! Komm mal her!</b> So oder ähnlich begrüßt NOKO Menschen um ihn herum. Schön, dass er wohl gerade einen neuen Freund gefunden hat. NOKO ist ein multifunktionales Monster mit einem Arduino Nano als Mikrocontroller, Display, Uhr, Radio, MP3-Player, Bedienelementen, Akku, Sprachset und vielen Gimmicks, verpackt in ein knuffiges Monsterkostüm - stabil, liebenswert und manchmal auch lästig. Ganz, wie man ihn haben möchte.
+
+Auf den ersten Blick wirkt alles schrecklich kompliziert - so viele Bauteile, Dateien, Dinge zu tun - aber im Grunde ist alles recht einfach, was auch daran liegt, dass die technischen und informatischen Fähigkeiten seines Schöpfers eher... begrenzt sind.
+
+Zunächst einmal empfehle ich, alle relevanten Teile auf einem Steckbrett zusammen zu setzen und den Arduino zu programmieren. Das sollte, sofern alles vorhanden ist, etwa eine Stunde in Anspruch nehmen. So kann NOKO erst einmal ausführlich getestet und den eigenen Wünschen nach modifiziert werden. Die Teile für den Protoypen sind unter [Bauteile](bauteile.html) beschrieben.
