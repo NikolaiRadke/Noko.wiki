@@ -7,7 +7,7 @@ NOKO steht für **NO**ras und ni**KO**s Monster und hat eine Vielzahl an Funktio
 Ja, das kann er wirklich gut. Er ist schließlich aus flauschigem Fleece mit einer kuscheligen Füllung genäht. Aber er kann noch mehr: Er bemerkt, wenn man sich ihm nähert, fordert ab und an Aufmerksamkeit, zeigt Gedichte auf seinem Display, ist schrecklich kitzelig am Bauch und mag es gar nicht, wenn man ihm auf die Nase drückt. 
 
 **Uhrzeitanzeige**
-![NOKO Display](http://www.nikolairadke.de/NOKO/noko_display.png)
+![NOKO Uhrzeit](http://www.nikolairadke.de/NOKO/noko_uhrzeit.png)
 
 Auf seinem Display zeigt NOKO die Uhrzeit und das Datum an. NOKO weiß, wie spät es ist, auch wenn er mal keinen Strom hat. Und sollte er sich irren: Man kann ihn natürlich stellen. Auch Zeitumstellungen kennt der kluge NOKO. Aber er weiß auch, wann Schlafenszeit ist: Im Nachtmodus macht er artig von alleine das Display aus. Und mit einem Wisch auch mal kurz wieder an. 
 
@@ -28,7 +28,8 @@ NOKO hat neben seinem weichen Fell auch ein paar Dinge, um mit seinen Mitmensche
 
 Damit bietet NOKO ein Licht in der dunklen Nacht. Die Helligkeit ist einstellbar. Licht aus geht natürlich auch. NOKO hat keine Angst im Dunkeln.
 
-##Display
+**Display**
+![NOKO Display](http://www.nikolairadke.de/NOKO/noko_display.png)
 Nicht nur die Uhrzeit wird hier angezeigt, auch fast die gesamte Bedienung wird über dieses Display eingestellt. Ab und zu zeigt NOKO auch hier ein Gedicht. Oder er macht damit Faxen. Ganz, wie es ihm gefällt.
 
 ##Distanzsensor
