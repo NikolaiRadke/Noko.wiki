@@ -6,22 +6,26 @@ NOKO steht für **NO**ras und ni**KO**s Monster und hat eine Vielzahl an Funktio
 ### Niedlich sein - Kumpel sein
 Ja, das kann er wirklich gut. Er ist schließlich aus flauschigem Fleece mit einer kuscheligen Füllung genäht. Aber er kann noch mehr: Er bemerkt, wenn man sich ihm nähert, fordert ab und an Aufmerksamkeit, zeigt Gedichte auf seinem Display, ist schrecklich kitzelig am Bauch und mag es gar nicht, wenn man ihm auf die Nase drückt. 
 
-### Uhrzeitanzeige
+**Uhrzeitanzeige**
+![NOKO Display](http://www.nikolairadke.de/NOKO/noko_display.png)
+
 Auf seinem Display zeigt NOKO die Uhrzeit und das Datum an. NOKO weiß, wie spät es ist, auch wenn er mal keinen Strom hat. Und sollte er sich irren: Man kann ihn natürlich stellen. Auch Zeitumstellungen kennt der kluge NOKO. Aber er weiß auch, wann Schlafenszeit ist: Im Nachtmodus macht er artig von alleine das Display aus. Und mit einem Wisch auch mal kurz wieder an. 
 
-### Wecker
+**Wecker**
 NOKO verschläft nie und weckt artig mit Tönen, Klängen oder seinem Radio.
 
-### Radio 
+**Radio**
 Fremde Botschaften von der Erde oder aus dem All sind für NOKO kein Problem. Sofern es sich um UKW handelt. Stationstasten hat er auch und wenn der Empfang stimmt, zeigt er auch Sendernamen und Sendungsinformationen via RDS. 
 
-### Hörspiele und Musik 
+**Hörspiele und Musik**
 Langeweile? NOKO kennt Hörspiele und kann viele Lieder in seinem Speicher ablegen, da ist für jeden etwas dabei. Es reicht jedenfalls für viele, viele Stunden. Und wird auch das langweilig: Mit Hilfe des AUX-Anschlusses gibt NOKO auch gerne andere Geräte wieder. Laut, wenn es sein soll.
 
 ##NOKO zum Anfassen
 NOKO hat neben seinem weichen Fell auch ein paar Dinge, um mit seinen Mitmenschen zu kommunizieren.
 
-##Leuchtnase
+**Leuchtnase**
+![NOKO Nase](http://www.nikolairadke.de/NOKO/noko_nase.png)
+
 Damit bietet NOKO ein Licht in der dunklen Nacht. Die Helligkeit ist einstellbar. Licht aus geht natürlich auch. NOKO hat keine Angst im Dunkeln.
 
 ##Display
