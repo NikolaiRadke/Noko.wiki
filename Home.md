@@ -10,12 +10,14 @@ In diesem Wiki soll Schritt für Schritt erklärt werden, wie jeder zu seinem (o
 
 Zunächst einmal empfehle ich, alle relevanten Teile auf einem Steckbrett zusammen zu setzen und den Arduino zu programmieren. Das sollte, sofern alles vorhanden ist, etwa eine Stunde in Anspruch nehmen. So kann NOKO erst einmal ausführlich getestet und den eigenen Wünschen nach modifiziert werden.
 
-DAS WIKI WIRD IM LAUFE DER NÄCHSTEN TAGE ERSTELLT!
+DAS WIKI WIRD DERZEIT ERSTELLT UND ERWEITERT!
 
 ## Inhalt
 
 [Was kann NOKO?](Was-kann-NOKO)
 
 [Benötige Bauteile](NOKOs-Bauteile)
+
+[Anleitung](Anleitung)
 
 [MP3s und SD Karte](SDKarte)
