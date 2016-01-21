@@ -56,3 +56,6 @@ Monster müssen Krach machen! Oder Geschichten erzählen. Das geht am besten mit
 ![NOKO Anschluss](http://www.nikolairadke.de/NOKO/noko_buchse.png)
 
 Hier kann NOKO aufgeladen werden, zudem kann er dort eine neue Firmware bekommen, um ihm seine Fehlerchen auszutreiben und man kann neue MP3-Dateien aufspielen. Mit dem AUX-Anschluss kann NOKO wiedergeben, was auch immer an eine 3,5mm-Klinke passt. Da kann kein Handylautsprecher oder IPott mithalten! 
+
+##Anleitung
+Wie man NOKO im einzelnen bedient, wird in der [Anleitung](Anleitung) beschrieben. 
