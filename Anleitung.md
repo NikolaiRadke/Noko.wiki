@@ -7,4 +7,4 @@ Die Anleitung wurde mit [Scribus](http://www.scribus.net/) erstellt. Quelldateie
 
 >NOKO/Anleitung/scribus/
 
-Als Schriftart wurde Frutiger verwendet. Ist diese nicht vorhanden, muss die NOKO.sla ggf. etwas umformatiert werden, diese Schrift ist leider nicht frei.
+Als Schriftart wurde Frutiger verwendet. Ist diese nicht vorhanden, muss die NOKO.sla ggf. etwas umformatiert werden, diese Schrift ist leider nicht frei. Da ich Scribus nur selten benutze, habe ich es auch nur wenig verstanden. Meine Vorlagen sind genzwertig, aber das Ergebnis brauchbar. Ich bitte um Nachsicht. Verbesserungsvorschläge sind natürlich gerne gesehen.
