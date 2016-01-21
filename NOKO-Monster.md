@@ -30,12 +30,17 @@ Damit bietet NOKO ein Licht in der dunklen Nacht. Die Helligkeit ist einstellbar
 
 **Display**
 ![NOKO Display](http://www.nikolairadke.de/NOKO/noko_display.png)
+
 Nicht nur die Uhrzeit wird hier angezeigt, auch fast die gesamte Bedienung wird über dieses Display eingestellt. Ab und zu zeigt NOKO auch hier ein Gedicht. Oder er macht damit Faxen. Ganz, wie es ihm gefällt.
 
-##Distanzsensor
+**Distanzsensor**
+![NOKO Sensor](http://www.nikolairadke.de/NOKO/noko_distanz.png)
+
 NOKO weiß, was um ihn herum geschieht. Wenn man sich ihm nähert, wird er sich äußern. Und in der Nacht macht er nach einem Wink das LIcht an. Wenn man will.
 
-##Lautsprecher
+**Lautsprecher**
+![NOKO Lautsprecher](http://www.nikolairadke.de/NOKO/noko_lautsprecher.png)
+
 Monster müssen Krach machen! Oder Geschichten erzählen. Das geht am besten mit zwei kräftigen Stereolautsprechern. Die sind etwas versteckt, vielleicht sind sie NOKO peinlich. Nicht zu feste draufdrücken, ja?
 
 ##USB- und AUX-Anschluss
