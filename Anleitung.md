@@ -1,5 +1,5 @@
 #Anleitung
-Die Bedienung ist kinderleicht. Dennoch bleiben manchmal Fragen offen. Daher gibt es zu NOKO eine 18-seitige, illustrierte Anleitung [NOKO.pdf](https://github.com/NikolaiRadke/NOKO/blob/master/Anleitung/NOKO.pdf) im PDF-Format.Dazu gibt es noch eine Datei [Kiste.pdf](https://github.com/NikolaiRadke/NOKO/blob/master/Anleitung/Kiste.pdf), zum attraktiven bekleben einer Geschenkschachtel, falls NOKO mal seinen Besitzer wechseln sollte. Sie liegen im Ordner 
+Die Bedienung ist kinderleicht. Dennoch bleiben manchmal Fragen offen. Daher gibt es zu NOKO eine 18-seitige, illustrierte Anleitung [NOKO.pdf](https://github.com/NikolaiRadke/NOKO/blob/master/Anleitung/NOKO.pdf) im PDF-Format. Dazu gibt es noch eine Datei [Kiste.pdf](https://github.com/NikolaiRadke/NOKO/blob/master/Anleitung/Kiste.pdf), zum attraktiven bekleben einer Geschenkschachtel, falls NOKO mal seinen Besitzer wechseln sollte. Sie liegen im Ordner 
 
 >/Anleitung
 
