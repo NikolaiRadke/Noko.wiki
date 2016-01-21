@@ -14,7 +14,7 @@ DAS WIKI WIRD IM LAUFE DER NÄCHSTEN TAGE ERSTELLT!
 
 ## Inhalt
 
-[Was kann NOKO?](NOKO-Monster)
+[Was kann NOKO?](Übersicht---Über NOKO)
 
 [Benötige Bauteile](NOKO-Bauteile)
 
