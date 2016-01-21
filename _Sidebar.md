@@ -3,7 +3,5 @@
 **Navigation**
 
 [Was kann NOKO?](Was-kann-NOKO)
-
 [Benötige Bauteile](NOKOs-Bauteile)
-
 [MP3s und SD Karte](SDKarte)
