@@ -1,6 +1,6 @@
 # Bauteile
 
-NOKO benötigt einige Module und elektronische sowie mechanische Teile, die hier einzeln aufgeführt werden. Zunächst werden die Module beschrieben. Am Ende folgt eine Liste aller verwendeten Bauteile.
+NOKO benötigt einige Module und elektronische sowie mechanische Teile, die hier einzeln aufgeführt werden. Zunächst werden die Module beschrieben. Auf der nächstren Seite folgt eine Liste aller verwendeten Bauteile.
 
 FOTOS FOLGEN!
 
