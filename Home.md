@@ -5,6 +5,9 @@
 
 Auf den ersten Blick wirkt alles schrecklich kompliziert - so viele Bauteile, Dateien, Dinge zu tun - aber im Grunde ist alles recht einfach, was auch daran liegt, dass die technischen und informatischen Fähigkeiten seines Schöpfers eher... begrenzt sind.
 
+###Über dieses Wiki
+In diesem Wiki soll Schritt für Schritt erklärt werden, wie jeder zu seinem (oder seiner?) persönlichen NOKO gelangt. Programmierkenntnisse sind nicht erforderlich, allerdings müssen Lötkolben und Nähnadel geschwungen werden. Auch das ist aber alles halb so wild, denn auch in diesem Gebiet sind meine Fähigkeiten überschaubar. 
+
 Zunächst einmal empfehle ich, alle relevanten Teile auf einem Steckbrett zusammen zu setzen und den Arduino zu programmieren. Das sollte, sofern alles vorhanden ist, etwa eine Stunde in Anspruch nehmen. So kann NOKO erst einmal ausführlich getestet und den eigenen Wünschen nach modifiziert werden.
 
 DAS WIKI WIRD IM LAUFE DER NÄCHSTEN TAGE ERSTELLT!
