@@ -16,6 +16,6 @@ DAS WIKI WIRD IM LAUFE DER NÄCHSTEN TAGE ERSTELLT!
 
 [Was kann NOKO?](Übersicht:-Über NOKO)
 
-[Benötige Bauteile](Übersicht:-Bauteile)
+[Benötige Bauteile](Übersicht:-Über-NOKO)
 
 [MP3s und SD Karte](SDKarte)
