@@ -38,7 +38,7 @@ Zur Programmierung verwende ich die Library von [Jack Christensen](https://githu
 
 Zugegeben, man kann es NOKO und mir nicht recht machen. Das **JQ6500-28P** für ca. **8€** ist das vierte Modul, dass ich ausprobiert habe. Die letzten drei NOKOs wurden alle mit einem WT5001m02-28P gebaut, was aber nicht die Möglichkeit hat, die MP3s zu ändern, wenn es einmal verbaut ist. Dafür verfügt es über einen guten Stromsparmodus. Den hat das JQ6500 auch, aber der funktioniert nicht. War ja klar. Dafür aber alles andere: Dieses Modul kann auf eine eingeschobene microSD-Karte bis 32GB zugreifen und von dort ausgewählte Lieder in mehreren Ordnern abspielen, hat eine Pause-Funktion und verbraucht relativ wenig Strom. Aber wichtigste: Es kann via USB auf die Karte zugreifen, um NOKO mit MP3s zu bestücken.
 
-Das Modul kann nicht über den VIN-PIN betrieben werden. Die Stromaufnahme ist zu gering, warum auch immer. Der Strom kommt nun ebenfalls über den USB-Port, dort gibt es keine Probleme. 
+Das Modul kann nicht über den VIN-PIN betrieben werden. Die Stromaufnahme ist zu gering, warum auch immer. Der Strom kommt nun ebenfalls über den USB-Port, dort gibt es keine Probleme. Es wird nicht über den I2C-Bus angesteuert, hier ist also etwas Lötarbeit gefragt. Keine Sorge, nur wenige Pins werden benötigt.
 
 Als **microSD-Karte** verwende ich preisgünstige 8GB-Modelle. Bisher funktioniert jede **SanDisk**-Karte. 
 
