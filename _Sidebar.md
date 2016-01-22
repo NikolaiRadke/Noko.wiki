@@ -2,12 +2,8 @@
 
 **Navigation**
 
-[Home](Home)
-
-[Was kann NOKO?](Was-kann-NOKO)
-
-[Anleitung](Anleitung)
-
-[Benötige Bauteile](NOKOs-Bauteile)
-
-[MP3s und SD Karte](SDKarte)
+* [Home](Home)
+* [Was kann NOKO?](Was-kann-NOKO)
+* [Anleitung](Anleitung)
+* [Benötige Bauteile](NOKOs-Bauteile)
+* [MP3s und SD Karte](SDKarte)
