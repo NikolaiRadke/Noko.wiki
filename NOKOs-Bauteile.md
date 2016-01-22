@@ -12,7 +12,7 @@ Die beliebte Entwicklungsplattform mit ATMEL ATMEGA328-Microcontroller. Einfach 
 
 Programmiert wird der Arduino über die Arduino IDE. Bisher passt mit 29k der NOKO-Sketch in den 30.5k Flash-Speicher, dennoch empfehle ich, mit Blick auf die Zukunft, [OptiBoot](https://github.com/Optiboot/optiboot) als Bootloader aufzuspielen. So erhöht sich der Flash-Speicher um weitere 1.5k, zudem ist die Upload-Geschwindigkeit schneller.
 
-Der Arduino verfügt über einen I2C-Bus, um eine Vielzahl von Geräten mit wenig PINs anzusteuern. Für die meisten Geräte gibt es bereits Bibliotheken im Netz, was die Programmierung stark vereinfacht.
+Der Arduino verfügt über den I2C-Bus, um eine Vielzahl von Geräten mit wenig PINs anzusteuern. Für die meisten verwendeten Geräte gibt es bereits gute Bibliotheken im Netz, was die Programmierung stark vereinfacht.
 
 
 ### Serielles LCD
