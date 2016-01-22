@@ -1,6 +1,6 @@
 #Liste der elektronischen Bauteile
 
-*Arduino Nano
+* Arduino Nano
 * Serielles (I2C) LC-Display 20x4 Zeilen
 * Echtzeituhr DS3231 mit EEPROM AH24C32
 * MP3-Modul JQ6500-28p
