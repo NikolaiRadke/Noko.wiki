@@ -1,8 +1,6 @@
 # Bauteile
 
-NOKO benötigt einige Module und elektronische sowie mechanische Teile, die hier einzeln aufgeführt werden. Zunächst werden die Module beschrieben. Auf der nächstren Seite folgt eine Liste aller verwendeten Bauteile.
-
-FOTOS FOLGEN!
+NOKO benötigt einige Module und elektronische sowie mechanische Teile, die hier einzeln aufgeführt werden. Zunächst werden die Module beschrieben. Auf der nächsten Seite folgt eine Liste aller verwendeten Bauteile.
 
 ### Arduino Nano
 
@@ -47,4 +45,9 @@ Probleme - wenn auch eher humoresker Natur - macht der Zugriff auf die SD-Karte 
 Programmiert wird das Modul anhand der Library von [James Sleeman](https://github.com/sleemanj/JQ6500_Serial). Über seine großartigen Anleitungen habe ich gelernt, dieses Modul zu verwenden, da es bisher kaum im Netz dokumentiert wird und das Datenblatt auf Chinesisch ist. ***Thanks, James! Good work!***
 
 ### Radio Si4703
-Ein schickes Radiomodul mit erstaunlich gutem Empfang und sogar RDS-Funktion.
+
+![NOKO Radio](http://www.nikolairadke.de/NOKO/radio.png)
+
+Ein schickes Radiomodul mit erstaunlich gutem Empfang und sogar RDS-Funktion. Es basiert auf dem **Si4703** und ist I2C-fähig. Es darf jedoch nur mit **3,3V** betrieben werden. Praktischer Weise stellt der Arduino diese Spannung bereit. Die Buchse eignet sich hervorragend zu Diagnose mit Kopfhören, die gleichzeitig als Antenne dienen. Unterhalb der Buchse befinden sich die Pins, an die später die Leitungen zum Verstärker und die Antenne gelötet werden, um nicht die Buchse verwenden zu müssen.
+
+Dieses Modul verwendet eine Library, die von Simon Monks geschrieben und von Gary Bell und schließlich von mir modifiziert wurde.
