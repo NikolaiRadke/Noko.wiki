@@ -3,7 +3,7 @@ Die Bedienung ist kinderleicht. Dennoch bleiben manchmal Fragen offen. Daher gib
 
 >NOKO/Anleitung
 
-Die Anleitung wurde mit [Scribus](http://www.scribus.net/) erstellt. Quelldateien NOKO.sla und Kiste.sla sowie alle benötigten Bilddateien finden sich im Unterordner
+Die Anleitung wurde mit [Scribus](http://www.scribus.net/) erstellt. Quelldateien NOKO.sla und Kiste.sla sowie alle benötigten Bilddateien und Schriften finden sich im Unterordner
 
 >NOKO/Anleitung/scribus/
 
