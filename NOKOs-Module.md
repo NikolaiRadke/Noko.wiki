@@ -94,7 +94,7 @@ Wem das zuviel Arbeit ist, dem kann ich nur den deutlich schwächeren **TDA2822*
 
 ![NOKO Lautsprecher](http://www.nikolairadke.de/NOKO/lautsprecher.png)
 
-Diese **4Ohm** Lautsprecher haben für ihre geringe Maße von 20x40x7,5mm einen erstaunlich satten Klang und passen im Duett prima zum Verstärker. Bauform und Tiefe machen den Einbau in den NOKO besonders einfach. Preis pro Stück: **3,50€**, also **7€** für beide. Hab ich einfach mal ausgerechnet.
+Kein Modul im eigentlichen Sinn, aber dennoch sind sie essentielle Bestandteile, die sorgfältig ausgewählt wurden. Diese **4Ohm** Lautsprecher haben für ihre geringe Maße von 20x40x7,5mm einen erstaunlich satten Klang und passen im Duett prima zum Verstärker. Bauform und Tiefe machen den Einbau in den NOKO besonders einfach. Preis pro Stück: **3,50€**, also **7€** für beide. Hab ich einfach mal ausgerechnet.
 
 ### Optional: EEPROM 24LC256
 
