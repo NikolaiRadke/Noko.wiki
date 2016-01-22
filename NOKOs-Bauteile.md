@@ -58,4 +58,10 @@ Dieses Modul verwendet eine Library, die von Simon Monks geschrieben und von Gar
 
 Ein weit verbreiteter Ultraschallsensor. Einfach zu programmieren, benötigt nur wenig Pins. Kostenpunkt: **1€**. Einfach, zuverlässig, günstig. So mag es der Selfmade-Fan!
 
+### Lademodul TP4056
+
+![NOKO Lademodul](http://www.nikolairadke.de/NOKO/lademodul.png)
+
+NOKOs Akku wird über dieses Lademodul mit **5V, 1A** aufgeladen. Der USB-Anschluss bleibt ungenutzt. Ein einzelnes Modul kostet *1€*, zehn davon *3,50€*. 
+
 WEITERE MODULE FOLGEN IN KÜRZE!
