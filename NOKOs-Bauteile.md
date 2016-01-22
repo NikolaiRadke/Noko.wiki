@@ -64,7 +64,7 @@ Ein weit verbreiteter Ultraschallsensor. Einfach zu programmieren, benötigt nur
 
 ![NOKO Lademodul](http://www.nikolairadke.de/NOKO/lademodul.png)
 
-NOKOs Akku wird über dieses Lademodul mit **5V, 1A** aufgeladen. Der USB-Anschluss bleibt ungenutzt. Ein einzelnes Modul kostet *1€*, zehn davon *3,50€*. 
+NOKOs Akku wird über dieses Lademodul mit **5V, 1A** aufgeladen. Der USB-Anschluss bleibt ungenutzt. Ein einzelnes Modul kostet **1€**, zehn davon **3,50€**. 
 
 ### Step Up-Modul
 
@@ -74,5 +74,8 @@ Die meisten Module laufen mit 5V. Der Arduino und der Verstärker benötigen jed
 
 Dieses Modul kostet ebenfalls ab **1€**.
 
+### Akku
+
+Als netzunabhängige Stromversorgung dient ein Lithium-Polymer Akku mit **3,7V** und **1800mAh**, damit sollte NOKO einen Tag ohne Stromnetz überstehen. Der verwendete Akku hat die Maße **50mm x 81mm x 4mm** und verfügt über einen Über- und Entladeschutz. Erstanden habe ich ihn bei einem Irischen Anbieter für **7,20€**.
 
 WEITERE MODULE FOLGEN IN KÜRZE!
