@@ -16,7 +16,9 @@ Zunächst einmal empfehle ich, alle relevanten Teile auf einem Steckbrett zusamm
 
 [Anleitung](Anleitung)
 
-[Benötige Bauteile](NOKOs-Bauteile)
+Benötige Module](NOKOs-Module)
+
+[Liste der elekt. Bauteile](NOKOs-Bauteile)
 
 [MP3s und SD Karte](SDKarte)
 
