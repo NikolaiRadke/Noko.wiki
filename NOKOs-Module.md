@@ -82,7 +82,7 @@ Dieses Modul kostet ebenfalls ab **1€**.
 
 ### Verstärker
 
-FOTO FOLGT IN KÜRZE
+FOTO FOLGT IN KÜRZE.
 
 Ein leidiges Thema. So viele habe ich getestet. Angefangen mit einem altbewährten LM386. Der lieferte zu wenig Leistung und zu viele Einstreuungen. Dann kam ein Selbstbauverstärker mit TDA7052. Der war laut genug, hatte aber ähnliche Probleme mit Störgeräuschen. Als nächstes wurde ein Verstärker mit TDA7052a gebaut. Der war gut. Aber leider nur Mono - und zu schwach, da ich ihn (aus purer Unwissenheit) nur mit 5V betrieb. Nr. 4 war ein PAM8304-Verstärker, sehr günstig, guter Klang, kräftig, keine Nebengeräusche... aber in seiner Eigenschaft als Klasse D Digitalverstärker eine enorme Störquelle für den Radioempfang, der in NOKO Nr.3 nur eingeschränkt möglich ist. Leider habe ich bis heute keinen geeigneten Verstärker als fertiges Modul gefunden.
 
@@ -95,6 +95,14 @@ Wem das zuviel Arbeit ist, dem kann ich nur den deutlich schwächeren **TDA2822*
 ![NOKO Lautsprecher](http://www.nikolairadke.de/NOKO/lautsprecher.png)
 
 Kein Modul im eigentlichen Sinn, aber dennoch sind sie essentielle Bestandteile, die sorgfältig ausgewählt wurden. Diese **4Ohm** Lautsprecher haben für ihre geringe Maße von **20x40x7,5mm** einen erstaunlich satten Klang und passen im Duett prima zum Verstärker. Bauform und Tiefe machen den Einbau in den NOKO besonders einfach. Preis pro Stück: **3,50€**, also **7€** für beide. Hab ich einfach mal ausgerechnet.
+
+### USB-Hub
+
+FOTO FOLGT IN KÜRZE.
+
+Damit sowohl der Arduino als auch das MP3-Modul über den gemeinsamen USB-Anschluss angesprochen werden können, braucht NOKO einen USB-Hub, eine einfache Y-Verbindung funktioniert nicht. Das muss ein **möglichst kleines Gerät** sein, dessen Ports mit Kabeln außerhalb angebracht sind. Diese Ports werden abgetrennt und durch Stecker zu den USB-Anschlüssen des Arduino und JQ6500 ersetzt. im Verzeichnis [NOKO/Schaltplan/](https://github.com/NikolaiRadke/NOKO/tree/master/Schaltplan) liegt der entsprechende [Schaltplan](https://github.com/NikolaiRadke/NOKO/blob/master/Schaltplan/NOKO_USB.png).
+
+Derzeit verwende ich ein USB-Hub mit drei Eingängen und einem Ausgang für **5,60€**. Ich habe aber mittlerweile noch kleinere Hubs mit nur zwei Eingängen, was ja ideal wäre, für **5€** gesehen.
 
 ### Optional: EEPROM 24LC256
 
