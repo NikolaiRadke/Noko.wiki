@@ -21,6 +21,3 @@ Benötige Module](NOKOs-Module)
 [Liste der elekt. Bauteile](NOKOs-Bauteile)
 
 [MP3s und SD Karte](SDKarte)
-
-...
-DAS WIKI WIRD DERZEIT ERSTELLT UND ERWEITERT!
