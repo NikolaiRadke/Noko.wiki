@@ -89,3 +89,9 @@ Ein leidiges Thema. So viele habe ich getestet. Angefangen mit einem altbewährt
 Die Lösung ist daher ein Klasse AB Selbstbauverstärker mit **TDA7053a** Stereo-Verstärker, betrieben mit **6,2V**. die Lötarbeit ist lästig, aber das Ergebnis kann sich hören lassen. Die Bauteile sind ebenfalls günstig. Unter [NOKO/Schaltplan/](https://github.com/NikolaiRadke/NOKO/tree/master/Schaltplan) liegt die [Schaltung](https://github.com/NikolaiRadke/NOKO/blob/master/Schaltplan/NOKO_Amp.png) für den Verstärker. Die Bauanleitung folgt demnächst in diesem WIKI.
 
 Wem das zuviel Arbeit ist, dem kann ich nur den deutlich schwächeren **TDA2822** Stereoverstärker empfehlen, der als fertiges Modul für ca. **4€** zu haben ist.
+
+### Optional: EEPROM 24LC256
+
+![NOKO EEPROM](http://www.nikolairadke.de/NOKO/eeprom.png)
+
+Der Speicher auf dem Arduino ist sehr begrenzt. Jede Textzeile müsste in den ohnehin knapp bemessenen 32kb Flashspeicher, der mit der eigentlichen Software beinahe voll ist. Abhilfe schaft also ein **24LC256** EEPROM, das sozusagen als Speichererweiterung dient. Dieser Chip lässt sich bequem über den I2C-Bus ansteuern und enthält momentan ca. 20kb von 32kb an Sprüchen, Gedichten und anderen SChnickschnack. Wem das beschreiben dieses Chips zu kompliziert ist oder der Preis von ca **1,50€** zu hoch, der kann ihn auch einfach weglassen.
