@@ -14,13 +14,15 @@ Arduinos verfügen über den I2C-Bus, um eine Vielzahl von Geräten mit wenig PI
 
 Programmiert wird der Arduino über die [Arduino IDE](https://www.arduino.cc/en/Main/Software). Bisher passt mit 29k der NOKO-Sketch in den 30.5k Flash-Speicher, dennoch empfehle ich, mit Blick auf die Zukunft, [OptiBoot](https://github.com/Optiboot/optiboot) als Bootloader aufzuspielen. So erhöht sich der Flash-Speicher um weitere 1.5k, zudem ist die Upload-Geschwindigkeit schneller.
 
-Für dieses Wiki gilt: **Es sind keine Programmierkenntnisse nötig**. Die Komplillierung der NOKO-Software wird ausführlich auch für Programmierunkundige beschrieben.
+Für dieses Wiki gilt: **Es sind keine Programmierkenntnisse nötig**. Die Kompillierung der NOKO-Software wird ausführlich auch für Programmierunkundige beschrieben.
 
 ### Serielles LCD
 
 ![NOKO LCD](http://www.nikolairadke.de/NOKO/display.png)
 
-Das Display dient der Bedienung, als Uhr und auch als Lichtquelle. Verwendet wird ein 20x4-zeiliges LC-Display mit einem Adapter zur seriellen Kommunikation über den I2C-Bus. Diese Displays sind bereits ab **7€** in den Farben Schwarz auf Gelb, Blau auf Weiß und seltener Schwarz auf Weiß zu haben. 
+Das Display dient der Bedienung, als Uhr und auch als Lichtquelle. Verwendet wird ein 20x4-zeiliges LC-Display mit einem Adapter zur seriellen Kommunikation über den I2C-Bus. Diese Displays sind bereits ab **6,50€** mit aufgelötetem Adapter in den Farben Schwarz auf Gelb, Blau auf Weiß und seltener Schwarz auf Weiß zu haben. 
+
+Zur Programmierung verwende ich die Library von [F Malpartida](https://bitbucket.org/fmalpartida/new-liquidcrystal/wiki/Home).
 
 ### Echtzeituhr
 Als Uhr und Wecker ist NOKO natürlich auf eine zuverlässige Zeitquelle angewiesen. Dieses Modul ist Batteriegepuffert, was viele Jahre halten sollte - angeblich zehn Jahre, vorausgesetzt, NOKO bleibt auch zehn Jahre aus... Als RTC wird ein DS3231 verwendet, der auch mit einem Temperatursensor ausgestattet ist - zur korrekten Zeitmessung. Den kann man aber auch wunderbar zur Überwachung der Innentemperatur zweckentfremden. Zudem verfügt das Modul über ein EEPROM mit 4k Speicher, in dem einige Nutzerdaten sicher(er) vor äußeren Einflüssen geschützt liegen, als im Arduino-EEPROM. Wenn NOKO Geschichten abspielen soll, so werden dort die Titel und Autoren gespeichert.
