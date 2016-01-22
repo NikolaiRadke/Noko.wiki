@@ -90,7 +90,7 @@ Die Lösung ist daher ein Klasse AB Selbstbauverstärker mit **TDA7053a** Stereo
 
 Wem das zuviel Arbeit ist, dem kann ich nur den deutlich schwächeren **TDA2822** Stereoverstärker empfehlen, der als fertiges Modul für ca. **4€** zu haben ist.
 
-### 2 Lautsprecher
+### Zwei Lautsprecher
 
 ![NOKO Lautsprecher](http://www.nikolairadke.de/NOKO/lautsprecher.png)
 
