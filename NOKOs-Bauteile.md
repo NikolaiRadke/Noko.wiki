@@ -10,9 +10,11 @@
 * Lademodul TP4056
 * Step Up-Modul 2A
 * Verstärker TDA7053a
+* Lautsprecher 4Ohm, rechteckig, 20x40x7,5mm
+* USB-Hub, klein, mit kabelgebundenen Ports
 * EEPROM 24LC256 (optional)
 * microSD-Karte, min. 2GB
-* Lautsprecher 4Ohm, rechteckig, 20x40x7,5mm
+
 
 ...WIRD IN KÜRZE ERGÄNZT.
  
