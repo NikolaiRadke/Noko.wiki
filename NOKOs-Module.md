@@ -100,9 +100,9 @@ Kein Modul im eigentlichen Sinn, aber dennoch sind sie essentielle Bestandteile,
 
 FOTO FOLGT IN KÜRZE.
 
-Damit sowohl der Arduino als auch das MP3-Modul über den gemeinsamen USB-Anschluss angesprochen werden können, braucht NOKO einen USB-Hub, eine einfache Y-Verbindung funktioniert nicht. Das muss ein **möglichst kleines Gerät** sein, dessen Ports mit Kabeln außerhalb angebracht sind. Diese Ports werden abgetrennt und durch Stecker zu den USB-Anschlüssen des Arduino und JQ6500 ersetzt. im Verzeichnis [NOKO/Schaltplan/](https://github.com/NikolaiRadke/NOKO/tree/master/Schaltplan) liegt der entsprechende [Schaltplan](https://github.com/NikolaiRadke/NOKO/blob/master/Schaltplan/NOKO_USB.png).
+Damit sowohl der Arduino als auch das MP3-Modul über den gemeinsamen USB-Anschluss angesprochen werden können, braucht NOKO einen USB-Hub, eine einfache Y-Verbindung funktioniert nicht. Das muss ein **möglichst kleines Gerät** sein, dessen Ports mit Kabeln außerhalb angebracht sind. Diese Ports werden abgetrennt und durch Stecker zu den USB-Anschlüssen des Arduino und des JQ6500 ersetzt. im Verzeichnis [NOKO/Schaltplan/](https://github.com/NikolaiRadke/NOKO/tree/master/Schaltplan) liegt der entsprechende [Schaltplan](https://github.com/NikolaiRadke/NOKO/blob/master/Schaltplan/NOKO_USB.png).
 
-Derzeit verwende ich ein USB-Hub mit drei Eingängen und einem Ausgang für **5,60€**. Ich habe aber mittlerweile noch kleinere Hubs mit nur zwei Eingängen, was ja ideal wäre, für **5€** gesehen.
+Derzeit verwende ich einen USB-Hub mit drei Eingängen und einem Ausgang für **5,60€**. Ich habe aber mittlerweile noch kleinere Hubs mit nur zwei Eingängen, was ja ideal wäre, für **5€** gesehen.
 
 ### Optional: EEPROM 24LC256
 
