@@ -60,6 +60,12 @@ Dieses Modul verwendet eine Library, die von Simon Monks geschrieben und von Gar
 
 Ein weit verbreiteter Ultraschallsensor. Einfach zu programmieren, benötigt nur wenig Pins. Kostenpunkt: **1€**. Einfach, zuverlässig, günstig. So mag es der Selfmade-Fan!
 
+### Akku
+
+FOTO FOLGT N KÜRZE
+
+Als netzunabhängige Stromversorgung dient ein Lithium-Polymer Akku mit **3,7V** und **1800mAh**, damit sollte NOKO einen Tag ohne Stromnetz überstehen. Der verwendete Akku hat die Maße **50mm x 81mm x 4mm** und verfügt über einen Über- und Entladeschutz. Erstanden habe ich ihn bei einem Irischen Anbieter für **7,20€**.
+
 ### Lademodul TP4056
 
 ![NOKO Lademodul](http://www.nikolairadke.de/NOKO/lademodul.png)
@@ -74,8 +80,6 @@ Die meisten Module laufen mit 5V. Der Arduino und der Verstärker benötigen jed
 
 Dieses Modul kostet ebenfalls ab **1€**.
 
-### Akku
+### Verstärker
 
-Als netzunabhängige Stromversorgung dient ein Lithium-Polymer Akku mit **3,7V** und **1800mAh**, damit sollte NOKO einen Tag ohne Stromnetz überstehen. Der verwendete Akku hat die Maße **50mm x 81mm x 4mm** und verfügt über einen Über- und Entladeschutz. Erstanden habe ich ihn bei einem Irischen Anbieter für **7,20€**.
-
-WEITERE MODULE FOLGEN IN KÜRZE!
+...WIKI WIRD DEMNÄCHST WEITER ERGÄNZT
