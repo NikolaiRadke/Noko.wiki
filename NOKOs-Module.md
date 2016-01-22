@@ -105,4 +105,6 @@ Der Speicher auf dem Arduino ist sehr begrenzt. Jede Textzeile müsste in den oh
 Wem das beschreiben dieses Chips zu kompliziert oder der Preis von ca **1,50€** zu hoch ist, der kann ihn auch einfach weglassen.
 
 ## Weiter...
-Das waren alle verwendeten Module. Auf der nächsten Seite sind alle elektronischen Bauteile, die verwendet werden, [aufgelistet].
+Das waren alle verwendeten Module. Erhältlich sind sie beim Elektronikhändler des Vertrauens oder einschlägigen Internet-Auktionshäusern.
+
+Auf der nächsten Seite sind alle elektronischen Bauteile, die verwendet werden, [aufgelistet].
