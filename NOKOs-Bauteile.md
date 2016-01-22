@@ -44,5 +44,7 @@ Als **microSD-Karte** verwende ich preisgünstige 8GB-Modelle. Bisher funktionie
 
 Probleme - wenn auch eher humoresker Natur - macht der Zugriff auf die SD-Karte unter Windows: Während sich unter Linux und IOS ein Fenster, wie von USB-Geräten gewöhnt, öffnet, startet das Modul unter Windows eine Oberfläche, um dort leicht Dateien aufspielen zu können. Praktisch. Aber leider auf Chinesisch :-)
 
+Programmiert wird das Modul anhand der Library von [James Sleeman](https://github.com/sleemanj/JQ6500_Serial). Über seine großartigen Anleitungen habe ich gelernt, dieses Modul zu verwenden, da es bisher kaum im Netz dokumentiert wird und das Datenblatt auf Chinesisch ist. ***Thanks, James! Good work!***
+
 ### Radio Si4703
 Ein schickes Radiomodul mit erstaunlich gutem Empfang und sogar RDS-Funktion.
