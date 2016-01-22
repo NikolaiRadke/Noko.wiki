@@ -14,5 +14,5 @@
 * microSD-Karte, min. 2GB
 * Lautsprecher 4Ohm, rechteckig, 20x40x7,5mm
 
-...WIRD IN KÜRZE ERGÄNZT
+...WIRD IN KÜRZE ERGÄNZT.
  
