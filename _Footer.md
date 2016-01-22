@@ -1,1 +1,1 @@
-DAS WIKI WIRD DERZEIT ERSTELLT UND ERWEITERT! NOKO hat Dich lieb!
+Das Wiki wird derzeit noch erstellt und erweitert. NOKO hat Dich lieb!
