@@ -64,7 +64,7 @@ Ein weit verbreiteter Ultraschallsensor. Einfach zu programmieren, benötigt nur
 
 FOTO FOLGT N KÜRZE
 
-Als netzunabhängige Stromversorgung dient ein Lithium-Polymer Akku mit **3,7V** und **1800mAh**, damit sollte NOKO einen Tag ohne Stromnetz überstehen. Der verwendete Akku hat die Maße **50 x 81 x 4mm** und verfügt über einen Über- und Entladeschutz. Erstanden habe ich ihn bei einem irischen Anbieter für **7,20€**.
+Als netzunabhängige Stromversorgung dient ein Lithium-Polymer Akku mit **3,7V** und **1800mAh**, damit sollte NOKO einen Tag ohne Stromnetz überstehen. Der verwendete Akku hat die Maße **50x81x4mm** und verfügt über einen Über- und Entladeschutz. Erstanden habe ich ihn bei einem irischen Anbieter für **7,20€**.
 
 ### Lademodul TP4056
 
@@ -82,4 +82,10 @@ Dieses Modul kostet ebenfalls ab **1€**.
 
 ### Verstärker
 
-...WIKI WIRD DEMNÄCHST WEITER ERGÄNZT
+FOTO FOLGT IN KÜRZE
+
+Ein leidiges Thema. So viele habe ich getestet. Angefangen mit einem altbewährten LM386. Der lieferte zu wenig Leistung und zu viele Einstreuungen. Dann kam ein Selbstbauverstärker mit TDA7052. Der war laut genug, hatte aber ähnliche Probleme mit Störgeräuschen. Als nächstes wurde ein Verstärker mit TDA7052a gebaut. Der war gut. Aber leider nur Mono - und zu schwach, da ich ihn (aus purer Unwissenheit) nur mit 5V betrieb. Nr. 4 war ein PAM8304-Verstärker, sehr günstig, guter Klang, sparsam, keine Nebengeräusche... aber in seiner Eigenschaft als Klasse D Digitalverstärker eine enorme Störquelle für den Radioempfang, der in NOKO Nr.3 nur eingeschränkt möglich ist. Leider habe ich bis heute keinen geeigneten Verstärker als fertiges Modul gefunden.
+
+Die Lösung ist daher ein Selbstbauverstärker mit **TDA7053a** Stereo-Verstärker, betrieben mit **6,2V**. die Lötarbeit ist lästig, aber das Ergebnis kann sich hören lassen. Unter [NOKO/Schaltplan/](https://github.com/NikolaiRadke/NOKO/tree/master/Schaltplan) liegt die [Schaltung](https://github.com/NikolaiRadke/NOKO/blob/master/Schaltplan/NOKO_Amp.png) für den Verstärker. Die Bauanleitung folgt demnächst in diesem WIKI.
+
+Wem das zuviel Arbeit ist, dem kann ich nur den deutlich schwächeren **TDA2822** Stereoverstärker empfehlen, der als fertiges Modul für ca. **4€** zu haben ist.
