@@ -9,8 +9,8 @@
 [Liste der elekt. Bauteile](NOKOs-Bauteile)  
 Liste der mech. Bauteile  
 [MP3s und SD Karte](SDKarte)  
-Prototyp NOKO
-NOKOs Software
-Bauanleitung Technik
-Bauanleitung Monster
-Fazit
+Prototyp NOKO  
+NOKOs Software  
+Bauanleitung Technik  
+Bauanleitung Monster  
+Fazit  
