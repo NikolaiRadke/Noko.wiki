@@ -108,7 +108,7 @@ Derzeit verwende ich einen USB-Hub mit drei Eingängen und einem Ausgang für **
 
 ![NOKO EEPROM](http://www.nikolairadke.de/NOKO/eeprom.png)
 
-Der Speicher auf dem Arduino ist sehr begrenzt. Jede Textzeile müsste in den ohnehin knapp bemessenen 32kb-Flashspeicher, der mit der eigentlichen Software beinahe voll ist. Abhilfe schafft ein **24LC256** EEPROM, das sozusagen als Speichererweiterung dient. Dieser Chip lässt sich bequem über den I2C-Bus ansteuern und enthält momentan ca. 20kb von 32kb an Sprüchen, Gedichten und anderen SChnickschnack. 
+Der Speicher auf dem Arduino ist sehr begrenzt. Jede Textzeile müsste in den ohnehin knapp bemessenen 32kb-Flashspeicher, der mit der eigentlichen Software beinahe voll ist. Abhilfe schafft ein **24LC256** EEPROM, das sozusagen als Speichererweiterung mit weiteren **32kb** dient. Dieser Chip lässt sich bequem über den I2C-Bus ansteuern und enthält momentan ca. 20kb an Sprüchen, Gedichten und anderen Schnickschnack. 
 
 Wem das beschreiben dieses Chips zu kompliziert oder der Preis von ca **1,50€** zu hoch ist, der kann ihn auch einfach weglassen.
 
