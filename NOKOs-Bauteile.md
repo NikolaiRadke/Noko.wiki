@@ -21,7 +21,7 @@ microSD-Karte, min. 2GB
 1 TDA7053a DIP  
 1 MOSFET IRF5305  
 1 Printrelais ST3 001 H5W  
-1 Poti 100k linear mit Schalter  
+1 Poti 100k logarithmisch mit Schalter  
 1 Elko 220µ  
 1 Elko 47µ  
 6 Elko 1µ  
@@ -43,6 +43,8 @@ microSD-Karte, min. 2GB
 
 ### Lademodul
 
+1 Elko 1000µ  
+1 C 0,01µ  
 1 R 1k
 
 ...WIRD IN KÜRZE ERGÄNZT.
