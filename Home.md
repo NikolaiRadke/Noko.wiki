@@ -13,8 +13,15 @@ Zunächst einmal empfehle ich, alle relevanten Teile auf einem Steckbrett zusamm
 
 ## Inhalt
 
+[Home](Home)  
 [Was kann NOKO?](Was-kann-NOKO)  
 [Anleitung](Anleitung)  
 [Benötige Module](NOKOs-Module)  
 [Liste der elekt. Bauteile](NOKOs-Bauteile)  
+Liste der mech. Bauteile  
 [MP3s und SD Karte](SDKarte)  
+Bauanleitung Prototyp  
+NOKOs Software  
+Bauanleitung Technik  
+Bauanleitung Monster  
+Fertig! 
