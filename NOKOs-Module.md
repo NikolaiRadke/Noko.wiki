@@ -98,7 +98,7 @@ Kein Modul im eigentlichen Sinn, aber dennoch sind sie essentielle Bestandteile,
 
 ### USB-Hub
 
-FOTO FOLGT IN KÜRZE.
+![NOKO USB](http://www.nikolairadke.de/NOKO/usb.png)
 
 Damit sowohl der Arduino als auch das MP3-Modul über den gemeinsamen USB-Anschluss angesprochen werden können, braucht NOKO einen USB-Hub, eine einfache Y-Verbindung funktioniert nicht. Das muss ein **möglichst kleines Gerät** sein, dessen Ports mit Kabeln außerhalb angebracht sind. Diese Ports werden abgetrennt und durch Stecker zu den USB-Anschlüssen des Arduino und des JQ6500 ersetzt. im Verzeichnis [NOKO/Schaltplan/](https://github.com/NikolaiRadke/NOKO/tree/master/Schaltplan) liegt der entsprechende [Schaltplan](https://github.com/NikolaiRadke/NOKO/blob/master/Schaltplan/NOKO_USB.png).
 
