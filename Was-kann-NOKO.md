@@ -61,4 +61,4 @@ Hier kann NOKO aufgeladen werden, zudem kann er dort eine neue Firmware bekommen
 Wie man NOKO im einzelnen bedient, wird in der [Anleitung](Anleitung) beschrieben. Die liegt als PDF vor.
 
 ###Weiter geht's
-Dieses Wiki soll jedoch keine Funktionsbeschreibung sein - dafür gibt es ja die Anleitung - hier soll Beschrieben werden, wie jeder NOKO selber bauen kann. Daher geht es an dieser Stelle weiter mit der Beschreibung der verwendeten [Bauteile](NOKOs-Bauteile).
+Dieses Wiki soll jedoch keine Funktionsbeschreibung sein - dafür gibt es ja die Anleitung - hier soll Beschrieben werden, wie jeder NOKO selber bauen kann. Daher geht es an dieser Stelle weiter mit der Beschreibung der verwendeten [Module](NOKOs-Module).
