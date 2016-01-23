@@ -62,7 +62,7 @@ Ein weit verbreiteter Ultraschallsensor. Einfach zu programmieren, benötigt nur
 
 ### Akku
 
-FOTO FOLGT N KÜRZE.
+![NOKO Akku](http://www.nikolairadke.de/NOKO/akku.png)
 
 Als netzunabhängige Stromversorgung dient ein Lithium-Polymer Akku mit **3,7V** und **1800mAh**, damit sollte NOKO einen Tag ohne Stromnetz überstehen. Der verwendete Akku hat die Maße **50x81x4mm** und verfügt über einen Über- und Entladeschutz. Erstanden habe ich ihn bei einem irischen Anbieter für **7,20€**.
 
