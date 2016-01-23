@@ -31,7 +31,7 @@ microSD-Karte, min. 2GB
 
 ### NOKO
 
-4 Taster, breit  
+4 Taster, flach und breit!  
 1 LED, Farbe beliebig  
 1 Elko 220µ  
 4 Elko 100µ  
