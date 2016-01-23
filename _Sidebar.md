@@ -13,4 +13,4 @@ Bauanleitung Prototyp
 NOKOs Software  
 Bauanleitung Technik  
 Bauanleitung Monster  
-Fazit  
+Fertig! 
