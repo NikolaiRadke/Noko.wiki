@@ -1,7 +1,7 @@
 # NOKO-Monster
 
 **Hey Du! Komm mal her!**  
-So oder ähnlich begrüßt NOKO Menschen um ihn herum. Schön, dass er wohl gerade einen neuen Freund gefunden hat. NOKO ist ein multifunktionales Monster mit einem Arduino Nano als Mikrocontroller, Display, Uhr, Radio, MP3-Player, Bedienelementen, Akku, Sprachset und vielen Gimmicks, verpackt in ein knuffiges Monsterkostüm - stabil, liebenswert und manchmal auch lästig. Ganz, wie man ihn haben möchte.<br /> 
+So oder ähnlich begrüßt NOKO Menschen um ihn herum. Schön, dass er wohl gerade einen neuen Freund gefunden hat. NOKO ist ein multifunktionales Monster mit einem Arduino Nano als Mikrocontroller, Display, Uhr, Radio, MP3-Player, Bedienelementen, Akku, Sprachset und vielen Gimmicks, verpackt in ein knuffiges Monsterkostüm - stabil, liebenswert und manchmal auch lästig. Ganz, wie man ihn haben möchte. Ihn, sie, es - die Entscheidung hängt nur vom Sprachset ab. In diesem Repository ist NOKO ein Kerl, ein echter Racker! Ein Freund für's Leben und ein Begleigter durch Tag und Nacht. Alles was er braucht ist ab und zu ein bisschen Strom.<br /> 
 ![NOKO stilisiert](http://www.nikolairadke.de/NOKO/noko.png)
 
 Auf den ersten Blick wirkt alles schrecklich kompliziert - so viele Bauteile, Dateien, Dinge zu tun - aber im Grunde ist alles recht einfach, was auch daran liegt, dass die technischen, handwerklichen und informatischen Fähigkeiten seines Schöpfers eher... begrenzt sind.
