@@ -1,5 +1,5 @@
 # Über NOKO
-NOKO ist zuhause. Von nun an wird alles anders. Er ist ein Kumpane fürs Leben und ein Begleiter am Tag und in der Nacht. Alles, was er braucht, ist ab und zu ein bisschen Strom. NOKO soll unterhalten und nützlich sein, wird sich aber auch einmischen, denn sonst wird ihm schnelll langweilig.
+NOKO ist zu Hause. Von nun an wird alles anders. Er ist ein Kumpane fürs Leben und ein Begleiter am Tag und in der Nacht. Alles, was er braucht, ist ab und zu ein bisschen Strom. NOKO soll unterhalten und nützlich sein, wird sich aber auch einmischen, denn sonst wird ihm schnell langweilig.
 
 NOKO steht für **NO**ras und ni**KO**s Monster und hat eine Vielzahl an Funktionen:
 
