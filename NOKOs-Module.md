@@ -14,7 +14,7 @@ Arduinos verfügen über den I2C-Bus, um eine Vielzahl von Geräten mit wenig PI
 
 Programmiert wird der Arduino über die [Arduino IDE](https://www.arduino.cc/en/Main/Software). Bisher passt mit 29k der NOKO-Sketch in den 30.5k Flash-Speicher, dennoch empfehle ich, mit Blick auf die Zukunft, [OptiBoot](https://github.com/Optiboot/optiboot) als Bootloader aufzuspielen. So erhöht sich der Flash-Speicher um weitere 1.5k, zudem ist die Upload-Geschwindigkeit schneller.
 
-Für dieses Wiki gilt: **Es sind keine Programmierkenntnisse nötig**. Die Kompillierung der NOKO-Software wird ausführlich auch für Programmierunkundige beschrieben.
+Für dieses Wiki gilt: **Es sind keine Programmierkenntnisse nötig**. Die Kompilierung der NOKO-Software wird ausführlich auch für Programmierunkundige beschrieben.
 
 ### Serielles LCD
 
@@ -50,7 +50,7 @@ Programmiert wird das Modul anhand der Library von [James Sleeman](https://githu
 
 ![NOKO Radio](http://www.nikolairadke.de/NOKO/radio.png)
 
-Ein schickes Radiomodul mit erstaunlich gutem Empfang und sogar RDS-Funktion für ca. **8€**. Es basiert auf dem **Si4703** und ist I2C-fähig. Es darf jedoch nur mit **3,3V** betrieben werden. Praktischer Weise stellt der Arduino diese Spannung bereit. Die Buchse eignet sich hervorragend zu Diagnose mit Kopfhören, die gleichzeitig als Antenne dienen. Unterhalb der Buchse befinden sich die Pins, an die später die Leitungen zum Verstärker und die Antenne gelötet werden, um nicht die Buchse verwenden zu müssen.
+Ein schickes Radiomodul mit erstaunlich gutem Empfang und sogar RDS-Funktion für ca. **8€**. Es basiert auf dem **Si4703** und ist I2C-fähig. Es darf jedoch nur mit **3,3V** betrieben werden. Praktischer Weise stellt der Arduino diese Spannung bereit. Die Buchse eignet sich hervorragend zu Diagnose mit Kopfhörern, die gleichzeitig als Antenne dienen. Unterhalb der Buchse befinden sich die Pins, an die später die Leitungen zum Verstärker und die Antenne gelötet werden, um nicht die Buchse verwenden zu müssen.
 
 Dieses Modul verwendet eine Library, die von Simon Monks geschrieben und von Gary Bell und schließlich von mir modifiziert wurde.
 
@@ -64,7 +64,7 @@ Ein weit verbreiteter Ultraschallsensor. Einfach zu programmieren, benötigt nur
 
 ![NOKO Akku](http://www.nikolairadke.de/NOKO/akku.png)
 
-Als netzunabhängige Stromversorgung dient ein Lithium-Polymer Akku mit **3,7V** und **1800mAh**, damit sollte NOKO einen Tag ohne Stromnetz überstehen. Der verwendete Akku hat die Maße **50x81x4mm** und verfügt über einen **Über- und Entladeschutz** unter der orangenen Folie. Erstanden habe ich ihn bei einem irischen Anbieter für **7,20€**.
+Als netzunabhängige Stromversorgung dient ein Lithium-Polymer Akku mit **3,7V** und **1800mAh**, damit sollte NOKO einen Tag ohne Stromnetz überstehen. Der verwendete Akku hat die Maße **50x81x4mm** und verfügt über einen **Über- und Entladeschutz** unter der orangefarbenen Folie. Erstanden habe ich ihn bei einem irischen Anbieter für **7,20€**.
 
 ### Lademodul TP4056
 
@@ -88,7 +88,7 @@ Ein leidiges Thema. So viele habe ich getestet. Angefangen mit einem altbewährt
 
 Die Lösung ist daher ein Klasse AB Selbstbauverstärker mit **TDA7053a** Stereo-Verstärker, betrieben mit **6,2V**. die Lötarbeit ist lästig, aber das Ergebnis kann sich hören lassen. Die Bauteile sind ebenfalls günstig. Unter [NOKO/Schaltplan/](https://github.com/NikolaiRadke/NOKO/tree/master/Schaltplan) liegt die [Schaltung](https://github.com/NikolaiRadke/NOKO/blob/master/Schaltplan/NOKO_Amp.png) für den Verstärker. Die Bauanleitung folgt demnächst in diesem WIKI.
 
-Wem das zuviel Arbeit ist, dem kann ich nur den deutlich schwächeren **TDA2822** Stereoverstärker empfehlen, der als fertiges Modul für ca. **4€** zu haben ist.
+Wem das zu viel Arbeit ist, dem kann ich nur den deutlich schwächeren **TDA2822** Stereoverstärker empfehlen, der als fertiges Modul für ca. **4€** zu haben ist.
 
 ### Zwei Lautsprecher
 
