@@ -7,4 +7,4 @@ Die Anleitung wurde mit [Scribus](http://www.scribus.net/) erstellt. Quelldateie
 
 [NOKO/Anleitung/scribus/](https://github.com/NikolaiRadke/NOKO/tree/master/Anleitung/scribus)
 
-Da ich Scribus nur selten benutze, habe ich es auch nur wenig verstanden. Meine Vorlagen sind genzwertig, aber das Ergebnis brauchbar. Ich bitte um Nachsicht. Verbesserungsvorschläge sind natürlich gerne gesehen.
+Da ich Scribus nur selten benutze, habe ich es auch nur wenig verstanden. Meine Vorlagen sind grenzwertig, aber das Ergebnis brauchbar. Ich bitte um Nachsicht. Verbesserungsvorschläge sind natürlich gerne gesehen.
