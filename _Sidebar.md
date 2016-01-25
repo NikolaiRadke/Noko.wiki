@@ -6,8 +6,8 @@
 [Was kann NOKO?](Was-kann-NOKO)  
 [Anleitung](Anleitung)  
 [Benötige Module](NOKOs-Module)  
-[Liste der elekt. Bauteile](NOKOs-eBauteile)  
-[Benötigte Bauteile ](NOKOs-Bauteile)  
+[Liste der elekt. Bauteile](NOKOs-Bauteile-Liste)  
+[Benötigtes Material](NOKOs-Material)  
 Liste der mech. Bauteile  
 [MP3s und SD Karte](SDKarte)  
 Bauanleitung Prototyp  
