@@ -8,7 +8,7 @@
 [Benötige Module](NOKOs-Module)  
 [Liste der elekt. Bauteile](NOKOs-Bauteile-Liste)  
 [Benötigtes Material](NOKOs-Material)  
-Liste der mech. Bauteile  
+Einkaufsliste  
 [MP3s und SD Karte](SDKarte)  
 Bauanleitung Prototyp  
 NOKOs Software  
