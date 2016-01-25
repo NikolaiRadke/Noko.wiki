@@ -9,9 +9,9 @@ Nach sorgfältiger Betrachtung verschiedener Gehäuse fiel die Entscheidung auf 
 ## Material
 ![NOKO Stoff](http://www.nikolairadke.de/NOKO/stoff.png)
 
-**Fleecestoff** - ca. **40cm**, für NOKOs Hülle. Kann ruhig etwas derber sein.  
-**Filzplatten** - ca. **5mm**, damit das von außen Gehäuse gepolstert.  
-**Reisverschluss** - nicht teilbar, ca. **26cm**, um NOKO auch öffnen zu können. 
+**Fleecestoff**, ca. **40cm**, für NOKOs Hülle. Kann ruhig etwas derber sein.  
+**Filzplatten**, ca. **5mm**, damit das von außen Gehäuse gepolstert.  
+**Reisverschluss**, nicht teilbar, ca. **26cm**, um NOKO auch öffnen zu können.  
 **Filzreste** für Augen, Nase, Mund, Zähne... was immer NOKO für "Deko" gekommen soll.  
 **Stickgarn** für NOKOs Mund.  
 **Textilkleber** um die Außenhülle mit dem Gehäuse exakt zu verkleben.  
