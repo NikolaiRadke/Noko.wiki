@@ -18,7 +18,7 @@
 
 ### NOKO
 
-**2** Micro-USB-Kabel mit Winkel rechts (Stecker sind schwer zu löten)
+**2** Micro-USB-Kabel mit Winkel rechts (Stecker sind schwer zu löten)  
 **4** Taster, flach und breit!  
 **1** LED, Farbe beliebig  
 **1** Elko 220µ  
