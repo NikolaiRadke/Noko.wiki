@@ -115,4 +115,4 @@ Wem das beschreiben dieses Chips zu kompliziert oder der Preis von ca **1,50€*
 ## Weiter...
 Das waren alle verwendeten Module. Erhältlich sind sie beim Elektronikhändler des Vertrauens oder allesamt bei einschlägigen Internet-Auktionshäusern.
 
-Auf der nächsten Seite sind alle elektronischen Bauteile, die verwendet werden, [aufgelistet](NOKOs-eBauteile).
+Auf der nächsten Seite sind alle elektronischen Bauteile, die verwendet werden, [aufgelistet](NOKOs-Bauteile-Liste).
