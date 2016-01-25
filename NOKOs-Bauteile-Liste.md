@@ -37,7 +37,7 @@ microSD-Karte, min. 2GB
 **4** Elko 100µ  
 **1** C 0,01µ  
 **1** R 4,7k  
-**3** R 2,2k
+**3** R 2,2k  
 **1** R 1k  
 **1** R 300 (LED-Vorwiderstand)  
 **1** D N4001  
