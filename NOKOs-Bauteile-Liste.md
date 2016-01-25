@@ -16,6 +16,20 @@
 - microSD-Karte, min. 2GB  
 - **2** Lautsprecher 4Ohm, rechteckig, 20x40x7,5mm  
 
+### NOKO
+
+**2** Micro-USB-Kabel mit Winkel rechts (Stecker sind schwer zu löten)
+**4** Taster, flach und breit!  
+**1** LED, Farbe beliebig  
+**1** Elko 220µ  
+**4** Elko 100µ  
+**1** C 0,01µ  
+**1** R 4,7k  
+**3** R 2,2k  
+**1** R 1k  
+**1** R 300 (LED-Vorwiderstand)  
+**1** D N4001  
+
 ### Verstärker
 
 **1** TDA7053a DIP  
@@ -28,19 +42,6 @@
 **1** C 0,22µ  
 **1** C 0,01µ  
 **1** R 10k  
-
-### NOKO
-
-**4** Taster, flach und breit!  
-**1** LED, Farbe beliebig  
-**1** Elko 220µ  
-**4** Elko 100µ  
-**1** C 0,01µ  
-**1** R 4,7k  
-**3** R 2,2k  
-**1** R 1k  
-**1** R 300 (LED-Vorwiderstand)  
-**1** D N4001  
 
 ### Lademodul
 
