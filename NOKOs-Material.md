@@ -1,4 +1,4 @@
-# Benötigte Bauteile
+# Benötigtes Material
 All die Module und Komponenten brauchen ein Gehäuse, welches natürlich noch in einen Monster-Bezug eingesetzt wird. Die verwendeten Materialien werden nun hier vorgestellt. 
 
 ### Gehäuse
