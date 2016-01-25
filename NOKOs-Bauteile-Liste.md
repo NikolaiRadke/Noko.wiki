@@ -49,9 +49,9 @@ microSD-Karte, min. 2GB
 **1** R 1k
 
 ### Weitere Bauteile
-**2** Abdeckungen für die Lautsprecher, Lochplatine
-**1** Potiknopf, schlicht oder extravagant
-**1** USB-Port, evtl. recycled vom USB-Hub
+**2** Abdeckungen für die Lautsprecher, Lochplatine  
+**1** Potiknopf, schlicht oder extravagant  
+**1** USB-Port, evtl. recycled vom USB-Hub  
 **1** AUX-Buchse,3,5mm Klinke  
 
 ...WIRD IN KÜRZE ERGÄNZT.
