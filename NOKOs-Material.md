@@ -6,6 +6,8 @@ All die Module und Komponenten brauchen ein Gehäuse, welches natürlich noch in
 
 Nach sorgfältiger Betrachtung verschiedener Gehäuse fiel die Entscheidung auf eine **Plastikbrotdose** aus dem 1€-Laden meines Vertrauens. Stabil, leicht zu bearbeiten, ideale Maße mit **170x131x34mm** und für (Trommelwirbel) **1€** sehr günstig.
 
+In dieses Gehäuse werden nun in die untere Schale die NOKO-Platine und das Lademodul eingebaut. In die obere Schale kommt die Schnittstelleneinheit, die mit einem Flachbandkabel mit der NOKO-Platine verbunden wird. 
+
 ## Material
 ![NOKO Stoff](http://www.nikolairadke.de/NOKO/stoff.png)
 
