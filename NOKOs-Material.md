@@ -9,18 +9,19 @@ Nach sorgfältiger Betrachtung verschiedener Gehäuse fiel die Entscheidung auf 
 In dieses Gehäuse werden nun in die untere Schale die NOKO-Platine und das Lademodul eingebaut. In die obere Schale kommt die Schnittstelleneinheit, die mit einem Flachbandkabel mit der NOKO-Platine verbunden wird. 
 
 Für den Einbau werden folgende Dinge benötigt:
-**6** kurze Kabelbinder
-**4** M4-Schrauben mit Muttern
-**4** M4-Senkkopf-Schrauben mit Muttern
+**6** kurze Kabelbinder  
+**4** M4-Schrauben mit Muttern  
+**4** M4-Senkkopf-Schrauben mit Muttern  
 
 ## Material
 ![NOKO Stoff](http://www.nikolairadke.de/NOKO/stoff.png)
 
-**Fleecestoff** - ca. **40cm**, für NOKOs Hülle. Kann ruhig etwas derber sein.  
-**Filzplatten** - ca. **5mm**, damit wid das Gehäuse von außen gepolstert.  
-**Reisverschluss** - nicht teilbar, ca. **26cm**, um NOKO auch öffnen zu können.  
-**Filzreste** - für Augen, Nase, Mund, Zähne... was immer NOKO für "Deko" gekommen soll.  
-**Stickgarn** - für NOKOs Mund.  
-**Textilkleber** - um die Außenhülle mit dem Gehäuse exakt zu verkleben.  
-**Passendes Nähgarn** - um NOKO zusammen zu nähen.  
-**Füllwatte** - um NOKO in seine sportliche Form zu bringen.
+* **Fleecestoff** - ca. **40cm**, für NOKOs Hülle. Kann ruhig etwas derber sein.  
+* **Filzplatten** - ca. **5mm**, damit wid das Gehäuse von außen gepolstert.  
+* **Reisverschluss** - nicht teilbar, ca. **26cm**, um NOKO auch öffnen zu können.  
+* **Filzreste** - für Augen, Nase, Mund, Zähne... was immer NOKO für "Deko" gekommen soll.  
+* **Stickgarn** - für NOKOs Mund.  
+* **Textilkleber** - um die Außenhülle mit dem Gehäuse exakt zu verkleben.  
+* **Passendes Nähgarn** - um NOKO zusammen zu nähen.  
+* **Füllwatte** - um NOKO in seine sportliche Form zu bringen.  
+
