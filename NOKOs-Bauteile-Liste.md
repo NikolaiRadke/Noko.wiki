@@ -1,5 +1,7 @@
 #Liste der elektronischen Bauteile
 
+DIE LISTE IST NOCH NICHT VOLLSTÄNDIG!
+
 ### Module
 
 - Arduino Nano 
