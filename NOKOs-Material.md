@@ -16,12 +16,12 @@ Für den Einbau werden folgende Dinge benötigt:
 ## Material
 ![NOKO Stoff](http://www.nikolairadke.de/NOKO/stoff.png)
 
-* **Fleecestoff** - ca. **40cm**, für NOKOs Hülle. Kann ruhig etwas derber sein.  
-* **Filzplatten** - ca. **5mm**, damit wid das Gehäuse von außen gepolstert.  
-* **Reisverschluss** - nicht teilbar, ca. **26cm**, um NOKO auch öffnen zu können.  
-* **Filzreste** - für Augen, Nase, Mund, Zähne... was immer NOKO für "Deko" gekommen soll.  
-* **Stickgarn** - für NOKOs Mund.  
-* **Textilkleber** - um die Außenhülle mit dem Gehäuse exakt zu verkleben.  
-* **Passendes Nähgarn** - um NOKO zusammen zu nähen.  
-* **Füllwatte** - um NOKO in seine sportliche Form zu bringen.  
+* Fleecestoff - ca. **40cm**, für NOKOs Hülle. Kann ruhig etwas derber sein.  
+* Filzplatten - ca. **5mm**, damit wid das Gehäuse von außen gepolstert.  
+* Reisverschluss - nicht teilbar, ca. **26cm**, um NOKO auch öffnen zu können.  
+* Filzreste - für Augen, Nase, Mund, Zähne... was immer NOKO für "Deko" gekommen soll.  
+* Stickgarn - für NOKOs Mund.  
+* Textilkleber - um die Außenhülle mit dem Gehäuse exakt zu verkleben.  
+* Passendes Nähgarn - um NOKO zusammen zu nähen.  
+* Füllwatte - um NOKO in seine sportliche Form zu bringen.  
 
