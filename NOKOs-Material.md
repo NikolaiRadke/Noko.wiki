@@ -8,7 +8,7 @@ Nach sorgfältiger Betrachtung verschiedener Gehäuse fiel die Entscheidung auf 
 
 In dieses Gehäuse werden nun in die untere Schale die NOKO-Platine und das Lademodul eingebaut. In die obere Schale kommt die Schnittstelleneinheit, die mit einem Flachbandkabel mit der NOKO-Platine verbunden wird. 
 
-Für den Einbau werden folgende Dinge benötigt:
+Für den Einbau werden folgende Dinge benötigt:  
 **6** kurze Kabelbinder  
 **4** M4-Schrauben mit Muttern  
 **4** M4-Senkkopf-Schrauben mit Muttern  
