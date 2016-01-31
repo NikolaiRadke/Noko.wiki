@@ -10,7 +10,7 @@ In dieses Gehäuse werden nun in die untere Schale die NOKO-Platine und das Lade
 
 Für den Einbau werden folgende Dinge benötigt:  
 **6** kurze Kabelbinder  
-**8** M3-Senkkopf-Schrauben
+**8** M3-Senkkopf-Schrauben  
 **12** M3-Muttern  
 
 ## Material
