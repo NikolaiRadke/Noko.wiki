@@ -12,6 +12,7 @@ Für den Einbau werden folgende Dinge benötigt:
 **6** kurze Kabelbinder  
 **8** M3-Senkkopf-Schrauben  
 **12** M3-Muttern  
+* Montageband
 
 ## Material
 ![NOKO Stoff](http://www.nikolairadke.de/NOKO/stoff.png)
