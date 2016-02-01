@@ -46,14 +46,6 @@ Probleme - wenn auch eher humoresker Natur - macht der Zugriff auf die SD-Karte 
 
 Programmiert wird das Modul anhand der Library von [James Sleeman](https://github.com/sleemanj/JQ6500_Serial). Über seine großartigen Anleitungen habe ich gelernt, dieses Modul zu verwenden, da es bisher kaum im Netz dokumentiert wird und das Datenblatt auf Chinesisch ist. ***Thanks, James! Good work!***
 
-### Radio Si4703
-
-![NOKO Radio](http://www.nikolairadke.de/NOKO/radio.png)
-
-Ein schickes Radiomodul mit erstaunlich gutem Empfang und sogar RDS-Funktion für ca. **8€**. Es basiert auf dem **Si4703** und ist I2C-fähig. Es darf jedoch nur mit **3,3V** betrieben werden. Praktischer Weise stellt der Arduino diese Spannung bereit. Die Buchse eignet sich hervorragend zu Diagnose mit Kopfhörern, die gleichzeitig als Antenne dienen. Unterhalb der Buchse befinden sich die Pins, an die später die Leitungen zum Verstärker und die Antenne gelötet werden, um nicht die Buchse verwenden zu müssen.
-
-Dieses Modul verwendet eine Library, die von Simon Monks geschrieben und von Gary Bell und schließlich von mir modifiziert wurde.
-
 ### Ultraschallsensor HC-SR04
 
 ![NOKO Ultraschallsensor](http://www.nikolairadke.de/NOKO/ultraschall.png)
@@ -103,6 +95,14 @@ Kein Modul im eigentlichen Sinn, aber dennoch sind sie essentielle Bestandteile,
 Damit sowohl der Arduino als auch das MP3-Modul über den gemeinsamen USB-Anschluss angesprochen werden können, braucht NOKO einen USB-Hub, eine einfache Y-Verbindung funktioniert nicht. Das muss ein **möglichst kleines Gerät** sein, dessen Ports mit Kabeln außerhalb angebracht sind. Diese Ports werden abgetrennt und durch Stecker zu den USB-Anschlüssen des Arduino und des JQ6500 ersetzt. im Verzeichnis [NOKO/Schaltplan/](https://github.com/NikolaiRadke/NOKO/tree/master/Schaltplan) liegt der entsprechende [Schaltplan](https://github.com/NikolaiRadke/NOKO/blob/master/Schaltplan/NOKO_USB.png).
 
 Derzeit verwende ich einen USB-Hub mit drei Eingängen und einem Ausgang für **5,60€**. Ich habe aber mittlerweile noch kleinere Hubs mit nur zwei Eingängen, was ja ideal wäre, für **5€** gesehen.
+
+### Optional: Radio Si4703
+
+![NOKO Radio](http://www.nikolairadke.de/NOKO/radio.png)
+
+Ein schickes Radiomodul mit erstaunlich gutem Empfang und sogar RDS-Funktion für ca. **8€**. Es basiert auf dem **Si4703** und ist I2C-fähig. Es darf jedoch nur mit **3,3V** betrieben werden. Praktischer Weise stellt der Arduino diese Spannung bereit. Die Buchse eignet sich hervorragend zu Diagnose mit Kopfhörern, die gleichzeitig als Antenne dienen. Unterhalb der Buchse befinden sich die Pins, an die später die Leitungen zum Verstärker und die Antenne gelötet werden, um nicht die Buchse verwenden zu müssen.
+
+Dieses Modul verwendet eine Library, die von Simon Monks geschrieben und von Gary Bell und schließlich von mir modifiziert wurde.
 
 ### Optional: EEPROM 24LC256
 
