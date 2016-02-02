@@ -1,4 +1,7 @@
 # Benötigtes Material
+
+DIE LISTE IST NOCH NICHT VOLLSTÄNDIG!  
+
 All die Module und Komponenten brauchen ein Gehäuse, welches natürlich noch in einen Monster-Bezug eingesetzt wird. Die verwendeten Materialien werden nun hier vorgestellt. Die Farben sind natürlich individuell wählbar. Es liegt im Gusto des Schöpfers, ob NOKO ein, zwei oder drei Augen, einen Schwanz, Zähne oder Flecken bekommen soll.
 
 ## Gehäuse
