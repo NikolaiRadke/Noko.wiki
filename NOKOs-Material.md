@@ -16,6 +16,7 @@ Für den Einbau werden folgende Dinge benötigt:
 * **8** M3-Senkkopf-Schrauben  
 * **12** M3-Muttern  
 * Montageband  
+* Schrumpfschlauch - alternativ Isolierband
 
 ## Material
 ![NOKO Stoff](http://www.nikolairadke.de/NOKO/stoff.png)
