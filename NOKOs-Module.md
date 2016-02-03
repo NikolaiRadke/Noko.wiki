@@ -30,7 +30,7 @@ Zur Programmierung verwende ich die Library von [F Malpartida](https://bitbucket
 
 Als Uhr und Wecker ist NOKO natürlich auf eine zuverlässige Zeitquelle angewiesen. Dieses Modul ist Batteriegepuffert, was viele Jahre halten sollte - angeblich zehn Jahre, vorausgesetzt, NOKO bleibt auch zehn Jahre aus... Die ohnehin preiswerte CR2032 ist bereits dabei. 
 
-Als RTC wird ein **DS3231** verwendet, der auch mit einem Temperatursensor ausgestattet ist - zur korrekten Zeitmessung. Den kann man aber auch wunderbar zur Überwachung der Innentemperatur zweckentfremden. Zudem verfügt das Modul über ein **AH23C32** EEPROM mit 4k Speicher, in dem einige Nutzerdaten sicher(er) vor äußeren Einflüssen geschützt liegen, als im Arduino-EEPROM. Wenn NOKO Geschichten abspielen soll, so werden dort die Titel und Autoren gespeichert. Dieses tolle Modul habe ich inklusive CR2031 Batterie für **1€** gekauft.
+Als RTC wird ein **DS3231** verwendet, der auch mit einem Temperatursensor ausgestattet ist - zur korrekten Zeitmessung. Den kann man aber auch wunderbar zur Überwachung der Innentemperatur zweckentfremden. Zudem verfügt das Modul über ein **AH23C32** EEPROM mit 4k Speicher, in dem einige Nutzerdaten sicher(er) vor äußeren Einflüssen geschützt liegen, als im Arduino-EEPROM. Wenn NOKO Geschichten abspielen soll, so werden dort die Titel und Autoren gespeichert. Dieses tolle Modul habe ich für **1€** gekauft.
 
 Zur Programmierung verwende ich die Library von [Jack Christensen](https://github.com/JChristensen/DS3232RTC).
 
