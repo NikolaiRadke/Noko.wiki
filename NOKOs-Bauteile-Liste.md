@@ -20,8 +20,8 @@ DIE LISTE IST NOCH NICHT VOLLSTÄNDIG!
 
 ### NOKO
 
-**1** Lochstreifenplatine 160x100mm, 2,54mm Rastermaß
-**1** Hartpapierplatine ohne Kupferauflage, ca. 100x50mm als Schutzabdeckung für die Lautsprecher
+**1** Lochstreifenplatine 160x100mm, 2,54mm Rastermaß  
+**1** Hartpapierplatine ohne Kupferauflage, ca. 100x50mm (als Schutzabdeckung für die Lautsprecher)  
 **2** Micro-USB-Kabel mit Winkel rechts (Stecker sind schwer zu löten)  
 **4** Taster, flach und breit!  
 **1** LED, Farbe beliebig  
