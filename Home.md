@@ -20,6 +20,7 @@ Zunächst einmal empfehle ich, alle relevanten Teile auf einem Steckbrett zusamm
 [Liste der elekt. Bauteile](NOKOs-Bauteile-Liste)  
 [Benötigtes Material](NOKOs-Material)  
 Einkaufsliste  
+[Optiboot auf dem Nano](Optiboot)  
 [MP3s und SD Karte](SDKarte)  
 Bauanleitung Prototyp  
 NOKOs Software  
