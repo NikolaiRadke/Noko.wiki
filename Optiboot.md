@@ -13,9 +13,9 @@ Um Optiboot auf den Nano zu bringen, benötigt man einige Dinge: Neben dem Nano 
 1. Den UNO mit dem PC verbinden und die IDE starten.
 2. Unter ``` Datei > Beispiele > ArduinoISP ``` **ArduinoISP** öffenen und auf den UNO laden.
 3. Verbindung trennen und den UNO wie folgt mit dem Nano verbinden, dabei den **Elko** nicht vergessen: ![UNO-NANO](http://www.nikolairadke.de/NOKO/bootloader.png)
-4. Den UNO wieder mit dem PC verbinden. Unter **Port** ggf. wieder den verbundenen Port anpassen.
-5. Unter ``` Werkzeuge > Board ``` **Arduino/Genuino UNO** einstellen.
-6. Unter ``` Werkzeuge > Programmer ``` **Arduino as ISP** einstellen.
-7. Unter ``` Werkzeuge ``` **Bootloader brennen** starten.
+4. Den UNO wieder mit dem PC verbinden. Unter *Port* ggf. wieder den verbundenen Port anpassen.
+5. Unter ``` Werkzeuge > Board > Arduino/Genuino UNO ``` einstellen.
+6. Unter ``` Werkzeuge > Programmer > Arduino as ISP ``` einstellen.
+7. Unter ``` Werkzeuge > Bootloader brennen ``` starten.
 
 Nach wenigen Sekunden sollte der Brennvorgang abgeschlossen sein. Nun können alle Verbindungen getrennt und der Arduino Nano am PC angeschlossen werden, dabei wieder den Port anpassen. Als Board muss nun stets **Arduino/Genuino UNO** angegeben werden. Zum Testen bietet sich der allseits beliebte Blink-Sketch an. Die IDE sollte u.a. ``` Das Maximum sind 32.256 Bytes. ``` ausgeben. Geschafft.
