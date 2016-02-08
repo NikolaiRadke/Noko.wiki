@@ -9,6 +9,7 @@
 [Liste der elekt. Bauteile](NOKOs-Bauteile-Liste)  
 [Benötigtes Material](NOKOs-Material)  
 Einkaufsliste  
+[Optiboot auf dem Arduino Nano](Optiboot)
 [MP3s und SD Karte](SDKarte)  
 Bauanleitung Prototyp  
 NOKOs Software  
