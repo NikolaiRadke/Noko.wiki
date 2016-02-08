@@ -10,3 +10,6 @@ Unter Windows ist noch zu beachten, dass viele Nanos der 2,50€-Klasse nicht mi
 
 Um Optiboot auf den Nano zu bringen, benötigt man einige Dinge. Neben dem Nano noch einen weiteren Arduino, in meinem Falle ist es ein **Arduino Uno**, 6 Verbindungskabel und, sofern der zweite Arduino ein UNO ist, einen 10µF-Elko.  
 
+1. Den UNO mit dem PC verbinden und die IDE öffnen. 
+2. Bla
+3. Bla
