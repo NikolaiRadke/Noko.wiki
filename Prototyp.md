@@ -12,5 +12,7 @@ Um NOKO läuffähig zu bekommen, werden, neben einem Steckbrett und Kabeln, mini
 
 ![Minimal NOKO](http://www.nikolairadke.de/NOKO/minimal_noko.png)
 
-Uhr und Display werden über den I2C-Bus mit dem Arduino verbunden. Dieser liebt bei **A4 (SDA)Ü* und **A5 (SCL)**. Die Taster werden über den Analogport **A0** ausgelesen. Da NOKO laufend seinen Ladestand überprüft, ist es sinnvoll, zunächst auf lästige Warnhinweise zu verzichten. Über **A6** wird geprüft, ob NOKO gerade via USB geladen wird. An **A7** wird wird die Akkuspannung ausgelesen. Beide Ports werden nun mit **5V** verbunden.
+Uhr und Display werden über den I2C-Bus mit dem Arduino verbunden. Dieser liegt bei **A4 (SDA)** und **A5 (SCL)**. Die Taster werden über den Analogport **A0** ausgelesen. Da NOKO laufend seinen Ladestand überprüft, ist es sinnvoll, zunächst auf lästige Warnhinweise zu verzichten. Über **A6** wird geprüft, ob NOKO gerade via USB geladen wird. An **A7** wird die Akkuspannung ausgelesen. Beide Ports werden nun mit **5V** verbunden.
+
+
 
