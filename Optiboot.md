@@ -1,6 +1,8 @@
 #Optiboot auf dem Nano 
 
-Unter Linux kann der Nano direkt verwendet werden. Unter Windows geht das leider nicht, da in der Windowsversion der Arduino IDE nicht das Link Time Optimization-Plugin enthalten ist, dass die kompilierte Sketchgröße erheblich verkleinert. Daher passt NOKO nicht in den Flashspeicher. Aus diesem Grund benötigt der Nano einen neuen platzsparenden Bootloader **Optiboot** von Bill Westfield. Optiboot ist mittlerweile auf allen Arduino UNOs vorinstalliert. Qualität setzt dich durch... 
+Unter Linux kann der Nano direkt verwendet werden. Unter Windows geht das leider nicht, da in der Windowsversion der Arduino IDE nicht das Link Time Optimization-Plugin enthalten ist, dass die kompilierte Sketchgröße erheblich verkleinert. Daher passt NOKO nicht in den Flashspeicher. Aus diesem Grund benötigt der Nano einen neuen platzsparenden Bootloader **Optiboot** von Bill Westfield. Optiboot ist mittlerweile auf allen Arduino UNOs vorinstalliert. Qualität setzt dich durch...  
+
+Wird auf das **Radio** verzichtet, ist Optiboot nicht nötig. Aber das wird natürlich nicht empfohlen.  
   
 Generell und plattformunabhängig empfehle ich jeder Verwendung des Nanos, den Optiboot-Bootloader zu brennen, da er viele weitere Vorteile bietet. Nähere Informationen gibt es im hier im Github [Optiboot-Repository](https://github.com/Optiboot/optiboot).  
   
