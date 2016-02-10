@@ -21,3 +21,5 @@ Um Optiboot auf den Nano zu bringen, benötigt man einige Dinge: Neben dem Nano 
 7. Unter ``` Werkzeuge > Bootloader brennen ``` starten.
 
 Nach wenigen Sekunden sollte der Brennvorgang abgeschlossen sein. Nun können alle Verbindungen getrennt und der Arduino Nano am PC angeschlossen werden, dabei wieder den Port anpassen. Als Board muss nun stets **Arduino/Genuino UNO** angegeben werden. Zum Testen bietet sich der allseits beliebte Blink-Sketch an. Die IDE sollte u.a. ``` Das Maximum sind 32.256 Bytes. ``` ausgeben. Geschafft.
+
+Der Arduino kann nun mit [NOKOs Software](Software1) beschrieben werden.
