@@ -39,7 +39,6 @@ Nun wird der eigentliche Sketch fällig. Auch hier müssen einige kleine Anpassu
 #define def_radio 1           // Using Radio?
 #define def_external_eeprom 1 // Using external EEPROM?
 #define def_stories 1         // Stories on SD card?
-```  
-3. Nun kann der Sketch auf auf den Arduino geladen werden.
+``` 3. Nun kann der Sketch auf auf den Arduino geladen werden.
 
 
