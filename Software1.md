@@ -11,7 +11,7 @@ Mit diesem Sketch werden die Grundeinstellungen in das EEPROM gebrannt. Des weit
 1. In der Arduino IDE den Sketch *NOKO_EEPROM_Disk0.ino* öffnen.
 2. Die Zeile ``` #define def_stories 1 // Stories on SD card? ``` auskommentieren. Das geht, indem man ``` // ``` an den Anfang der Zeile setzt.
 3. Ggf. die Zeitzone bei ``` #define zz 1          // Timezone 1 = MEZ ``` anpassen.
-4. Persönliche Daten eintragen:
+4. Persönliche Daten eintragen: 
 ```
 // Personal informations
 //                {"                    "}
@@ -26,7 +26,7 @@ const byte gm=12;
 ```
 Leerzeichen und Zeilenumbrüche beachten, da das Display 4x20 Zeilen hat. 
 
-5. Zum Schluss den Sketch auf den Arduino laden. Dabei beachten, dass unter *Board*, sofern Optiboot aufgespielt wurde, nicht mehr *Arduino NANO*, sondern *Arduino/Genuino UNO* eingestellt ist. 
+Zum Schluss den Sketch auf den Arduino laden. Dabei beachten, dass unter *Board*, sofern Optiboot aufgespielt wurde, nicht mehr *Arduino NANO*, sondern *Arduino/Genuino UNO* eingestellt ist. Für Neulinge: Das geht unter ``` Sketch > Hochladen ```.  
   
 Die Voreinstellungen werden nun in das EEPROM geschrieben. Neugierige können über den seriellen Monitor zusehen. Nach einigen Sekunden ist der Vorgang abgeschlossen.
 
@@ -41,5 +41,5 @@ Nun wird der eigentliche Sketch fällig. Auch hier müssen einige kleine Anpassu
 #define def_external_eeprom 1 // Using external EEPROM?
 #define def_stories 1         // Stories on SD card?
 ```  
-
+Nun kann der Sketch auf den Arduino geladen und ein Prototyp gebaut werden. Wie das geht, wird im [nächsten Kapitel](Prototyp) beschrieben.
 
