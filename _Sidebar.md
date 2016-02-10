@@ -11,7 +11,7 @@
 Einkaufsliste  
 [Optiboot auf dem Nano](Optiboot)  
 [MP3s und SD Karte](SDKarte)  
-Bauanleitung Prototyp  
+[Protoyp](Bauanleitung Prototyp)  
 NOKOs Software  
 Bauanleitung Technik  
 Bauanleitung Monster  
