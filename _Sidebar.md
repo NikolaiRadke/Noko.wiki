@@ -10,7 +10,7 @@
 [Benötigtes Material](NOKOs-Material)  
 Einkaufsliste  
 [Optiboot auf dem Nano](Optiboot)  
-[NOKOs Software 1](Software1)
+[NOKOs Software 1](Software1)  
 [Bauanleitung Prototyp](Prototyp)    
 NOKOs Software 2  
 [MP3s und SD Karte](SDKarte)  
