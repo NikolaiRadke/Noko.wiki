@@ -14,6 +14,6 @@ Um NOKO läuffähig zu bekommen, werden, neben einem Steckbrett und Kabeln, mini
 
 Uhr und Display werden über den I2C-Bus mit dem Arduino verbunden. Dieser liegt bei **A4 (SDA)** und **A5 (SCL)**. Die Taster werden über den Analogport **A0** ausgelesen. Da NOKO laufend seinen Ladestand überprüft, ist es sinnvoll, zunächst auf lästige Warnhinweise zu verzichten. Über **A6** wird geprüft, ob NOKO gerade via USB geladen wird. An **A7** wird die Akkuspannung ausgelesen. Beide Ports werden nun mit **5V** verbunden.
 
-Über den USB-Port wird NOKO nun mit Strom versorgt und sollte nach einigen Sekunden Die Uhrzeit anzeigen. Nicht wundern, wenn die **Tasten** träge reagieren. Ein vollständiger NOKO, insbesondere mit MP3-Modul, hat dieses Problem nicht mehr. Was NOKO nun im Einzelnen kann, wurde bereits in der [Anleitung](https://github.com/NikolaiRadke/NOKO/wiki/Anleitung) beschrieben.
+Über den USB-Port wird NOKO mit Strom versorgt und sollte nach einigen Sekunden Die Uhrzeit anzeigen. Nicht wundern, wenn die **Tasten** träge reagieren. Ein vollständiger NOKO, insbesondere mit MP3-Modul, hat dieses Problem nicht mehr. Was NOKO nun im Einzelnen kann, wurde bereits in der [Anleitung](https://github.com/NikolaiRadke/NOKO/wiki/Anleitung) beschrieben.
 
 
