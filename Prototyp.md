@@ -10,4 +10,6 @@ Um NOKO läuffähig zu bekommen, werden, neben einem Steckbrett und Kabeln, mini
 * 20x04 I2C LC-Display
 * 3 2,2kOhm Widerstände
 
+Uhr und Display werden über den I2C-Bus mit dem Arduino verbunden. Dieser liebt bei **A4 (SDA)Ü* und **A5 (SCL)**. Die Taster werden über den Analogport **A0** ausgelesen.
+
 ![Minimal NOKO](http://www.nikolairadke.de/NOKO/minimal_noko.png)
