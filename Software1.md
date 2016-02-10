@@ -24,3 +24,8 @@ const char email[]={"kontakt@            nikolairadke.de     "};
 const byte gt=7; // Ich
 const byte gm=12;
 ```
+Leerzeichen und Zeilenumbrüche beachten, da das Display 4x20 Zeilen hat. 
+5. Zum Schluss den Sketch auf den Arduino laden. Dabei beachten, dass unter *Board*, sofern Optiboot aufgespielt wurde, nicht mehr *Arduino NANO*, sondern *Arduino/Genuino UNO* eingestellt ist. 
+  
+Die Voreinstellungen werden nun in das EEPROM geschrieben. Neugierige können über den seriellen Monitor zusehen. Nach einigen Sekunden ist der Vorgang abgeschlossen.
+
