@@ -2,6 +2,8 @@
 
 Um überhaupt erst einmal ein sichtbares Ergebnis zu bekommen, ist es sinnvoll, NOKO nach und nach auf einem Steckbrett zusammen zu stellen. Mutige könnten diesen Schritt natürlich gerne überspringen.
 
+### Minimale Konfiguration
+
 Um NOKO läuffähig zu bekommen, werden, neben einem Steckbrett und Kabeln, minimal folgende Teile benötigt:
 
 * Arduino Nano
