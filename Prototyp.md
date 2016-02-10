@@ -16,4 +16,4 @@ Uhr und Display werden über den I2C-Bus mit dem Arduino verbunden. Dieser liegt
 
 Über den USB-Port wird NOKO mit Strom versorgt und sollte nach einigen Sekunden Die Uhrzeit anzeigen. Nicht wundern, wenn die **Tasten** träge reagieren. Ein vollständiger NOKO, insbesondere mit MP3-Modul, hat dieses Problem nicht mehr. Was NOKO nun im Einzelnen kann, wurde bereits in der [Anleitung](https://github.com/NikolaiRadke/NOKO/wiki/Anleitung) beschrieben.
 
-
+[WIRD DEMNÄCHST FORTGESETZT]
