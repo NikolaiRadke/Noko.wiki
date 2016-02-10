@@ -25,6 +25,7 @@ const byte gt=7; // Ich
 const byte gm=12;
 ```
 Leerzeichen und Zeilenumbrüche beachten, da das Display 4x20 Zeilen hat. 
+
 5. Zum Schluss den Sketch auf den Arduino laden. Dabei beachten, dass unter *Board*, sofern Optiboot aufgespielt wurde, nicht mehr *Arduino NANO*, sondern *Arduino/Genuino UNO* eingestellt ist. 
   
 Die Voreinstellungen werden nun in das EEPROM geschrieben. Neugierige können über den seriellen Monitor zusehen. Nach einigen Sekunden ist der Vorgang abgeschlossen.
@@ -40,8 +41,5 @@ Nun wird der eigentliche Sketch fällig. Auch hier müssen einige kleine Anpassu
 #define def_external_eeprom 1 // Using external EEPROM?
 #define def_stories 1         // Stories on SD card?
 ```  
-Auch hier muss dazu ``` // ``` an den Anfang der Zeile gesetzt werden.
-
-3. Nun kann der Sketch auf auf den Arduino geladen werden.
 
 
