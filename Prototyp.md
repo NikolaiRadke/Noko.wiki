@@ -20,7 +20,8 @@ Uhr und Display werden über den I2C-Bus mit dem Arduino verbunden. Dieser liegt
 * **A4 (SDA)** 
 * **A5 (SCL)**  
 
-Die Taster werden über den Analogport **A0** ausgelesen. Die Tasten sind von links nach rechts **NASE** (SW4), **LINKS** (SW3), **RECHTS** (SW2), **BAUCH** (SW1).
+Die Taster werden über den Analogport A0 ausgelesen. Die Tasten sind von links nach rechts **NASE** (SW4), **LINKS** (SW3), **RECHTS** (SW2), **BAUCH** (SW1):
+* **A0** an **Taster**
 
 Da NOKO laufend den Ladestandüberprüft, aber noch keine Batterie hat, ist es sinnvoll, die Warnhinweise zu umgehen. Über **A6** wird geprüft, ob NOKO gerade via USB geladen wird. An **A7** wird die Akkuspannung ausgelesen. Beide Ports werden nun mit der Spannung verbunden, um maximalen Ladestand und den Anschluss an ein Netzteil zu simulieren:
 * **A6** an **5V**  
@@ -60,7 +61,7 @@ Die Stromversorgung erfolgt über den **USB-Port**, da der VIN-Pin zu wenig Leis
 Die serielle Kommunikation ist im Empfang von Statussignalen höchst unzuverlässig. Allerdings bietet das Modul einen Busy-Pin, um ablesen zu können, ob ein MP3 abgespielt wird. Das ist für die Steuerung des NOKOs höchst wichtig. Auch das ist nicht ganz unproblematisch, da dieser Pin kein klares HIGH produziert. Daher wird diese Leitung mit einem Widerstand zusätzlich an 5V gelegt, um ein eindeutiges Signal zu erhalten.
 * **Pin 23** (Busy) an **D4** mit **4,7 kOhm**-Widerstand an **5V**  
 
-Zum Testen soll zunächst auf den Verstärker verzichtet werden. Daher wird direkt einer der beiden Lautsprecher an das Modul angeschlossen:
+Zum Testen soll zunächst auf den Verstärker verzichtet werden. Da Da NOKO laufend seinen Ladestand überprüft, ist es sinnvoll, zunächst auf lästige Warnhinweise zu verzichten.her wird direkt einer der beiden Lautsprecher an das Modul angeschlossen:
 * **Pin 27** (ROut) an **+**
 * **Pin 16** (GND) an **-**
 
@@ -70,7 +71,7 @@ Damit der Arduino selbst Töne erzeugen kann, muss nun noch der Tonausgang mit d
 Nun sollte NOKO bei Neutstart zwei Pieptöne ausgeben und, sofern die SD-Karte entsprechend beschrieben ist, sprechen können. Das probiert man am Besten, indem auf seine Nase (SW4) gedrückt wird. Das mag er zwar nicht, aber dafür wird er es umso deutlicher zeigen. Die Einrichtung der Karte wird [hier](SDKarte) beschrieben.
 
 ### USB-Hub
-Um die Stromversorung für MP3-Player und Arduino zu sichern, ist es sinnvoll, nun beide Geräte an den Hub anzuschließen und diesen wiederum in den PC zu stecken. Natürlich können auch dort beide Geräte einzeln eingesteckt werden, aber früher oder später wird der HUB eh benötigt. Aufgrund ...ähm... technisch-künstlerischer Probleme taucht er nicht in der Grafik auf.
+Um die Stromversorung für MP3-Player und Arduino zu sichern, ist es sinnvoll, nun beide Geräte an den Hub anzuschließen und diesen wiederum in den PC zu stecken. Natürlich können auch dort beide Da NOKO laufend seinen Ladestand überprüft, ist es sinnvoll, zunächst auf lästige Warnhinweise zu verzichten. Geräte einzeln eingesteckt werden, aber früher oder später wird der HUB eh benötigt. Aufgrund ...ähm... technisch-künstlerischer Probleme taucht er nicht in der Grafik auf.
 
 ### Ultraschallsensor
 
