@@ -93,6 +93,6 @@ Zu guter Letzt kommt das Radio an die Reihe. Auch das wird über den I2C-Bus ges
 
 Zum Testen muss nun noch ein Kopfhörer in die Buchse gesteckt werden, der auch gleichzeitig als Antenne dient. Später wird das Radio natürlich eine eigene Antenne bekommen und über den Verstärker ausgegeben werden.
 
-Ist das Radio vorhanden, kann der die Datei *NOKO.ino* ohne Modifikation auf den Arduino geladen werden, die ohne das Radio sonst nicht lauffähig ist. Ist die Zeile
-``` #define def_radio 1           // Using Radio? ```
+Ist das Radio vorhanden, kann der die Datei *NOKO.ino* ohne Modifikation auf den Arduino geladen werden, die ohne das Radio sonst nicht lauffähig ist. Ist die Zeile  
+``` #define def_radio 1           // Using Radio? ```  
 am Anfang mit ``` // ``` auskommentiert, so können die Schrägstiche nun entfernt und das Radio aktiviert werden.
