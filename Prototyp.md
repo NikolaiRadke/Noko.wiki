@@ -70,3 +70,12 @@ Auch der Sensor ist einfach anzuschließen:
 * **Trig** an **D13**  
 * **Echo** an **D12**  
 
+###EEPROM (Optional)
+
+Das 24LC256-EEPROM wird auch über den I2C-Bus angesteuert. Pin 5-8 legen die Adresse fest, daher müssen alle Pins belegt werden:
+* **Pin 1** an **5V**
+* **Pin 2** an **GND**
+* **Pin 3** an **SCL**
+* **Pin 4** an **SDA**
+* **Pin 5, 6, 7, 8** an **GND**
+
