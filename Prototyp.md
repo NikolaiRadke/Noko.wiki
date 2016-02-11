@@ -14,7 +14,7 @@ Um NOKO läuffähig zu bekommen, werden, neben einem Steckbrett und Kabeln, mini
 
 ![Minimal NOKO](http://www.nikolairadke.de/NOKO/minimalnoko.png)
 
-Die nötige Stromversorgung stellt der Arduino über seinen **5V**-Wandler her. Die Geräte des Steckbrettnokos werden - mit Außnahme des Radios - hierüber versorgt. 
+Die nötige Stromversorgung stellt der Arduino über seinen **5V**-Wandler her. Die Geräte des Steckbrett-NOKOs werden - mit Außnahme des Radios - hierüber versorgt. 
 
 Uhr und Display werden über den I2C-Bus mit dem Arduino verbunden. Dieser liegt bei 
 * **A4 (SDA)** 
@@ -26,7 +26,7 @@ Die Taster werden über den Analogport **A0** ausgelesen. Da NOKO laufend seinen
 
 ## Alle Module
 
-Um die meisten Features zu nutzen, muss der Steckbrettnoko nun um Folgendes ergänzt werden:
+Um die meisten Features zu nutzen, muss der Steckbrett-NOKO nun um Folgendes ergänzt werden:
 
 * JQ6500-28p MP3-Modul
 * USB-Hub (nicht im Bild)
