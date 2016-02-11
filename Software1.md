@@ -4,17 +4,17 @@ Um NOKO auf den ersten Start vorzubereiten, muss der Arduino natürlich mit der 
 
 Für einen Prototyp müssen die Sketche angepasst werden, da voreingestellt alle Features aktiviert sind. Das ist auch sinnvoll, NOKO will ja schließlich vorab zeigen, was er alles kann. Die Anpassungen sind zudem sehr einfach.
 
-## Compileroptionen
+## Kompileroptionen
 Um *NOKO.ino* verwenden zu können, muss zunächst die Datei **platform.txt** angepasst werden. Diese liegt in einem der folgenden Verzeichnisse:
 
 * Linux: `/usr/share/arduino/hardware/arduino/avr/platform.txt`
-* Windows: [Arduino Verzeichnis]/hardware/arduino/avr/platform.txt`.
+* Windows: `[Arduino Verzeichnis]/hardware/arduino/avr/platform.txt`.
 
 Nun muss die die Datei in einem (vernünftigen!) Editor geöffnet und die Zeilen unter
 ```
 # These can be overridden in platform.local.txt
 ```
-mit den folgenden Zeilen überschrieben werden. Voher ist noch eine Sicherungskopie der alten platform.txt sinnvoll.
+mit den folgenden Zeilen überschrieben werden. Vorher ist noch eine Sicherungskopie der alten platform.txt sinnvoll. Alternativ kann auch platform.txt durch eine vorgefertigte Version unter [howto_compile)[https://github.com/NikolaiRadke/NOKO/tree/master/howto_compile] ersetzt werden.
 
 ### Linux  
 
