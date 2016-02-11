@@ -2,7 +2,7 @@
 
 Um überhaupt erst einmal ein sichtbares Ergebnis zu bekommen, ist es sinnvoll, NOKO nach und nach auf einem Steckbrett zusammen zu stellen. Mutige könnten diesen Schritt natürlich gerne überspringen.
 
-### Minimale Konfiguration
+## Minimale Konfiguration
 
 Um NOKO läuffähig zu bekommen, werden, neben einem Steckbrett und Kabeln, minimal folgende Teile benötigt:
 
@@ -97,6 +97,6 @@ Ist das Radio vorhanden, kann der die Datei *NOKO.ino* ohne Modifikation auf den
 ``` #define def_radio 1           // Using Radio? ```  
 am Anfang mit ``` // ``` auskommentiert, so können die Schrägstiche nun entfernt und das Radio aktiviert werden.
 
-### Fertig. Fast.
+## Fertig. Fast.
 
 NOKO ist nun lauffähig. Jetzt fehlen nur noch der Stereo-Verstärker, der später zum Strom sparen über ein MOSFET an **D6** ausgeschaltet wird, Der AUX-Eingang, der über ein Relais an **D7** gesteuert wird, Hörspiele und die Ihnhalte des EEPROMs. Hörspiele und Inhalte werden im [nächsten Kapitel](Software2) beschrieben.
