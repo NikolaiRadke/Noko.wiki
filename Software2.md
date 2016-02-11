@@ -2,7 +2,7 @@
 
 ### Liste der Hörspiele
 
-Diese Hörspiele sind Freeware und können frei in meinem [Google Drive](https://drive.google.com/drive/folders/0B0AV3RXmniqqaHRnMm5xd2pjTXc) heruntergeladen werden (1.7 GB).
+Diese Hörspiele sind Freeware und können frei in meinem [Google Drive](https://drive.google.com/folderview?id=0B0AV3RXmniqqaHRnMm5xd2pjTXc&usp=drive_web) heruntergeladen werden (1.7 GB).
 
 
 |Datei   |Author  |Titel |
