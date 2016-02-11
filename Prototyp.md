@@ -6,7 +6,7 @@ Um überhaupt erst einmal ein sichtbares Ergebnis zu bekommen, ist es sinnvoll, 
 
 Um NOKO läuffähig zu bekommen, werden, neben einem Steckbrett und Kabeln, minimal folgende Teile benötigt:
 
-* Arduino Nano
+* Arduino Nano mit USB-Kabel
 * 4 Taster
 * DS3231 Echtzeituhr-Modul
 * 20x4 I2C LC-Display (Die Grafik zeigt ein falsches 16x2 Display mit flaschen Anschlüssen.)
@@ -33,7 +33,7 @@ Da NOKO laufend den Ladestandüberprüft, aber noch keine Batterie hat, ist es s
 
 Um die meisten Features zu nutzen, muss der Steckbrett-NOKO nun um Folgendes ergänzt werden:
 
-* JQ6500-28p MP3-Modul
+* JQ6500-28p MP3-Modul mit USB-Kabel
 * USB-Hub (nicht im Bild)
 * Si4703 Radio-Modul
 * 24LC256 EEPROM
