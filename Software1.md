@@ -1,10 +1,47 @@
 #NOKOs Software 1
 
-Um NOKO auf den ersten Start vorzubereiten, muss der Arduino natürlich mit der Software versehen werden. Darüber hinaus benötigt NOKO einige Voreinstellungen, die im EEPROM des Nano gespeichert werden.
+Um NOKO auf den ersten Start vorzubereiten, muss der Arduino natürlich mit der Software versehen werden. Darüber hinaus benötigt NOKO einige Voreinstellungen, die im EEPROM des Nano gespeichert werden. Außerdem werden Compiliereinstellungen benötigt, um den Sketch klein zu halten, da er sonst nicht in den Speicher das Nano passt.
+
+## Compileroptionen
+Um *NOKO.ino* verwenden zu können, muss zunächst die Datei **platform.txt** angepasst werden. Diese liegt in einem der folgenden Verzeichnisse:
+
+* Linux: `/usr/share/arduino/hardware/arduino/avr/platform.txt`
+* Windows: [Arduino Verzeichnis]/hardware/arduino/avr/platform.txt`.
+
+Nun muss die die Datei in einem (vernünftigen!) Editor geöffnet und die Zeilen unter
+```
+# These can be overridden in platform.local.txt
+```
+mit den folgenden Zeilen überschrieben werden.
+
+### Linux  
+
+```
+# These can be overridden in platform.local.txt
+# Compiling options for NOKO and NOKO.ino
+compiler.c.extra_flags=-Wextra -flto -funsafe-math-optimizations -mcall-prologues -maccumulate-args -ffunction-sections -fdata-sections -fmerge-constants
+compiler.c.elf.extra_flags=-w -flto -funsafe-math-optimizations -mcall-prologues -maccumulate-args -ffunction-sections -fdata-sections -fmerge-constants
+compiler.S.extra_flags=
+compiler.cpp.extra_flags=-Wextra -flto -funsafe-math-optimizations -mcall-prologues -maccumulate-args -ffunction-sections -fdata-sections -fmerge-constants
+compiler.ar.extra_flags=
+compiler.objcopy.eep.extra_flags=
+compiler.elf2hex.extra_flags=
+```
+### Windows
+```
+# These can be overridden in platform.local.txt
+# Compiling options for NOKO and NOKO.ino
+compiler.c.extra_flags=-funsafe-math-optimizations -mcall-prologues -maccumulate-args -ffunction-sections -fdata-sections -fmerge-constants
+compiler.c.elf.extra_flags=-funsafe-math-optimizations -mcall-prologues -maccumulate-args -ffunction-sections -fdata-sections -fmerge-constants
+compiler.S.extra_flags=
+compiler.cpp.extra_flags=-funsafe-math-optimizations -mcall-prologues -maccumulate-args -ffunction-sections -fdata-sections -fmerge-constants
+compiler.ar.extra_flags=
+compiler.objcopy.eep.extra_flags=
+compiler.elf2hex.extra_flags=
 
 Für einen Prototyp müssen die Sketche angepasst werden, da voreingestellt alle Features aktiviert sind. Das ist auch sinnvoll, NOKO will ja schließlich vorab zeigen, was er alles kann. Die Anpassungen sind zudem sehr einfach.
 
-##NOKO_EEPROM_Disk0.ino
+## NOKO_EEPROM_Disk0.ino
 
 Mit diesem Sketch werden die Grundeinstellungen in das EEPROM gebrannt. Des weiteren wird dieser Sketch auch verwendet, um Hörspieltitel und -Längen im AT24C32-EEPROM auf dem Board der Echtzeituhr zu speichern. Dieses Feature ist optional und wird zu einem späteren Zeitpunkt behandelt.
 
