@@ -99,4 +99,5 @@ am Anfang mit ``` // ``` auskommentiert, so können die Schrägstiche nun entfer
 
 ## Fertig. Fast.
 
-NOKO ist nun lauffähig. Jetzt fehlen nur noch der Stereo-Verstärker, der später zum Strom sparen über ein MOSFET an **D6** ausgeschaltet wird, Der AUX-Eingang, der über ein Relais an **D7** gesteuert wird, Hörspiele und die Ihnhalte des EEPROMs. Hörspiele und Inhalte werden im [nächsten Kapitel](Software2) beschrieben.
+NOKO ist nun lauffähig. Jetzt fehlen nur noch der Stereo-Verstärker, der später zum Strom sparen über ein MOSFET an **D6** ausgeschaltet wird, Der AUX-Eingang, der über ein Relais an **D7** gesteuert wird, Hörspiele und die Inhalte des EEPROMs. Hörspiele und Inhalte werden im [nächsten Kapitel](Software2) beschrieben.
+FOLGT IN KÜRZE
