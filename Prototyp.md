@@ -84,9 +84,6 @@ Das 24LC256-EEPROM wird auch über den I2C-Bus angesteuert. Pin 5-8 legen die Ad
 * **Pin 4** an **SDA**
 * **Pin 5, 6, 7, 8** an **GND**
 
-Das Brennen der Daten auf des EEPROM wird im [nächsten Kapitel](Software2) beschrieben.  
-FOLGT IN KÜRZE
-
 ### Radio (Optional)
 
 Zu guter Letzt kommt das Radio an die Reihe. Auch das wird über den I2C-Bus gesteuert. Zusätzlich benötigt es einen Pin am Arduino und, als Besonderheit, **3,3V Spannung**, die praktischer Weise ebenfalls vom Arduino bereit gestellt werden. Also aufpassen beim Anschließen:
