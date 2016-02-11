@@ -14,6 +14,8 @@ Um NOKO läuffähig zu bekommen, werden, neben einem Steckbrett und Kabeln, mini
 
 ![Minimal NOKO](http://www.nikolairadke.de/NOKO/minimalnoko.png)
 
+Die nötige Stromversorgung stellt der Arduino über seinen **5V**-Wandler her. Die Geräte des Steckbrettnokos werden - mit Außnahme des Radios - hierüber versorgt. 
+
 Uhr und Display werden über den I2C-Bus mit dem Arduino verbunden. Dieser liegt bei **A4 (SDA)** und **A5 (SCL)**. Die Taster werden über den Analogport **A0** ausgelesen. Da NOKO laufend seinen Ladestand überprüft, ist es sinnvoll, zunächst auf lästige Warnhinweise zu verzichten. Über **A6** wird geprüft, ob NOKO gerade via USB geladen wird. An **A7** wird die Akkuspannung ausgelesen. Beide Ports werden nun mit **5V** verbunden.
 
 Über den USB-Port wird NOKO mit Strom versorgt und sollte nach einigen Sekunden Die Uhrzeit anzeigen. Nicht wundern, wenn die **Tasten** träge reagieren. Ein vollständiger NOKO, insbesondere mit MP3-Modul, hat dieses Problem nicht mehr. Was NOKO nun im Einzelnen kann, wurde bereits in der [Anleitung](https://github.com/NikolaiRadke/NOKO/wiki/Anleitung) beschrieben.
@@ -35,3 +37,14 @@ Um die meisten Features zu nutzen, muss der Steckbrettnoko nun um Folgendes erg�
 
 ![Steckbrettnoko](http://www.nikolairadke.de/NOKO/protonoko.png)
 
+### LED
+
+Zunächst wird klein angefangen. Die LED wird samt Vorwiderstand an **D10** angeschlossen. Wird nun mit einem Druck auf die linke Taste SW3 - auf dem Steckbrett die dritte von rechts - das Display ausgeschaltet, sollte sie aufleuchten.
+
+### MP3-Modul
+
+Das Modul wird über eine serielle Verbindung angesteuert, nicht über den I2C-Bus. Dazu wird **Pin 25** (RX) and **D3** gelegt und **Pin 26** (TX) mit einem **1 kOhm**-Widerstand an D3.
+
+### Ultraschallsensor
+
+Auch der Sensor ist einfach anzuschließen. **Trig** an **D13**, **Echo** an **D12**.
