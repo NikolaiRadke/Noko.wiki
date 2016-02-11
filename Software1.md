@@ -2,6 +2,8 @@
 
 Um NOKO auf den ersten Start vorzubereiten, muss der Arduino natürlich mit der Software versehen werden. Darüber hinaus benötigt NOKO einige Voreinstellungen, die im EEPROM des Nano gespeichert werden. Außerdem werden Compiliereinstellungen benötigt, um den Sketch klein zu halten, da er sonst nicht in den Speicher das Nano passt.
 
+Für einen Prototyp müssen die Sketche angepasst werden, da voreingestellt alle Features aktiviert sind. Das ist auch sinnvoll, NOKO will ja schließlich vorab zeigen, was er alles kann. Die Anpassungen sind zudem sehr einfach.
+
 ## Compileroptionen
 Um *NOKO.ino* verwenden zu können, muss zunächst die Datei **platform.txt** angepasst werden. Diese liegt in einem der folgenden Verzeichnisse:
 
@@ -12,7 +14,7 @@ Nun muss die die Datei in einem (vernünftigen!) Editor geöffnet und die Zeilen
 ```
 # These can be overridden in platform.local.txt
 ```
-mit den folgenden Zeilen überschrieben werden.
+mit den folgenden Zeilen überschrieben werden. Voher ist noch eine Sicherungskopie der alten platform.txt sinnvoll.
 
 ### Linux  
 
@@ -38,8 +40,10 @@ compiler.cpp.extra_flags=-funsafe-math-optimizations -mcall-prologues -maccumula
 compiler.ar.extra_flags=
 compiler.objcopy.eep.extra_flags=
 compiler.elf2hex.extra_flags=
+```  
+Leider ist unter Windows das Plugin Link Time Optimization ausgeschaltet, die Option -flto kann daher nicht verwendet werden. Dadurch wird der kompilierte Sketch erheblich größer, **Optiboot** ist also zwingend notwendig.
 
-Für einen Prototyp müssen die Sketche angepasst werden, da voreingestellt alle Features aktiviert sind. Das ist auch sinnvoll, NOKO will ja schließlich vorab zeigen, was er alles kann. Die Anpassungen sind zudem sehr einfach.
+Nachdem die Datei gespeichert wurde, kann die IDE neu gestartet werden und die Einstellungen werden aktiv.
 
 ## NOKO_EEPROM_Disk0.ino
 
