@@ -29,6 +29,7 @@ Die Taster werden über den Analogport **A0** ausgelesen. Da NOKO laufend seinen
 Um die meisten Features zu nutzen, muss der Steckbrettnoko nun um Folgendes ergänzt werden:
 
 * JQ6500-28p MP3-Modul
+* USB-Hub (nicht im Bild)
 * Si4703 Radio-Modul
 * 24LC256 EEPROM
 * HC-SR04 Ultraschallsensor
@@ -47,7 +48,7 @@ Zunächst wird klein angefangen. Die LED wird samt Vorwiderstand an **D10** ange
 
 ### MP3-Modul und NOKO-Töne
 
-Das Modul wird über eine serielle Verbindung angesteuert, nicht über den I2C-Bus:
+Die Stromversorgung erfolgt über den **USB-Port**, da der VIN-Pin zu wenig Leistung aufnimmt und zu Aussetzern führt. Angesteuert wird das Modul über eine serielle Verbindung, nicht über den I2C-Bus:
 * **Pin 13** an **GND**
 * **Pin 25** (RX) an **D3** 
 * **Pin 26** (TX) mit einem **1 kOhm**-Widerstand an **D2**
@@ -63,6 +64,9 @@ Damit der Arduino selbst Töne erzeugen kann, muss nun noch der Tonausgang mit d
 * **D11** an **Pin 27** bzw. **+**
 
 Nun sollte NOKO bei Neutstart zwei Pieptöne ausgeben und, sofern die SD-Karte entsprechend beschrieben ist, sprechen können. Das probiert man am Besten, indem auf seine Nase (SW4) gedrückt wird. Das mag er zwar nicht, aber dafür wird er es umso deutlicher zeigen. Die Einrichtung der Karte wird [hier](SDKarte) beschrieben.
+
+### USB-Hub
+Um die Stromversorung für MP3-Player und Arduino zu sichern, ist es sinnvoll, nun beide Geräte an den Hub anzuschließen und diesen wiederum in den PC zu stecken. Natürlich können auch dort beide Geräte einzeln eingesteckt werden, aber früher oder später wird der HUB eh benötigt. Aufgrund ...ähm... technisch-künstlerischer Probleme taucht er nicht in der Grafik auf.
 
 ### Ultraschallsensor
 
