@@ -61,9 +61,9 @@ Die Stromversorgung erfolgt über den **USB-Port** mit dem Netzteil, da der VIN-
 Die serielle Kommunikation ist im Empfang von Statussignalen höchst unzuverlässig. Allerdings bietet das Modul einen Busy-Pin, um ablesen zu können, ob ein MP3 abgespielt wird. Das ist für die Steuerung des NOKOs höchst wichtig. Auch das ist nicht ganz unproblematisch, da dieser Pin kein klares HIGH produziert. Daher wird diese Leitung mit einem Widerstand zusätzlich an 5V gelegt, um ein eindeutiges Signal zu erhalten.
 * **Pin 23** (Busy) an **D4** mit **4,7 kOhm**-Widerstand an **5V**  
 
-Zum Testen soll zunächst auf den Verstärker verzichtet werden. Da Da NOKO laufend seinen Ladestand überprüft, ist es sinnvoll, zunächst auf lästige Warnhinweise zu verzichten.her wird direkt einer der beiden Lautsprecher an das Modul angeschlossen:
-* **Pin 27** (ROut) an **+**
-* **Pin 16** (GND) an **-**
+Zum Testen soll zunächst auf den Verstärker verzichtet werden. Da NOKO laufend seinen Ladestand überprüft, ist es sinnvoll, zunächst auf lästige Warnhinweise zu verzichten.her wird direkt einer der beiden Lautsprecher an das Modul angeschlossen, das über einen kleinen Verstärker verfügt:
+* **Pin 1** (SPK+) an **+**
+* **Pin 2** (SPK-) an **-**
 
 Nun sollte NOKO, sofern die SD-Karte entsprechend beschrieben ist, sprechen können. Das probiert man am Besten, indem auf seine Nase (SW4) gedrückt wird. Das mag er zwar nicht, aber dafür wird er es umso deutlicher zeigen. Die Einrichtung der Karte wird [hier](SDKarte) beschrieben.
 
