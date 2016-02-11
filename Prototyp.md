@@ -51,7 +51,7 @@ Um die meisten Features zu nutzen, muss der Steckbrett-NOKO nun um Folgendes erg
 
 Zunächst wird klein angefangen. Die LED wird samt Vorwiderstand an **D10** angeschlossen. Wird nun mit einem Druck auf die linke Taste SW3 - auf dem Steckbrett die dritte von rechts - das Display ausgeschaltet, sollte sie aufleuchten.
 
-### MP3-Modul und NOKO-Töne
+### MP3-Modul
 
 Das Modul auf der Zeichnng entspreicht aus... nunja... künstlerisch-teschnischen Gründen nicht ganz der Realität. Der USB-Port würde auf der rechten Seite sitzen. Die Stromversorgung erfolgt über den **USB-Port** mit dem Netzteil, da der VIN-Pin zu wenig Leistung aufnimmt und zu Aussetzern führt. Später wird das Modul über den USB-Hub versorgt. Angesteuert wird das Modul über eine serielle Verbindung, nicht über den I2C-Bus:
 * **Pin 13** an **GND**
