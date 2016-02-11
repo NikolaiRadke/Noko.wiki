@@ -9,7 +9,7 @@ Um NOKO läuffähig zu bekommen, werden, neben einem Steckbrett und Kabeln, mini
 * Arduino Nano
 * 4 Taster
 * DS3231 Echtzeituhr-Modul
-* 20x4 I2C LC-Display (Die Grafik zeigt ein falsches 16x2 Display.)
+* 20x4 I2C LC-Display (Die Grafik zeigt ein falsches 16x2 Display mit flaschen Anschlüssen.)
 * 3 2,2kOhm Widerstände
 
 ![Minimal NOKO](http://www.nikolairadke.de/NOKO/minimalnoko.png)
@@ -22,7 +22,7 @@ Uhr und Display werden über den I2C-Bus mit dem Arduino verbunden. Dieser liegt
 
 Die Taster werden über den Analogport **A0** ausgelesen. Da NOKO laufend seinen Ladestand überprüft, ist es sinnvoll, zunächst auf lästige Warnhinweise zu verzichten. Über **A6** wird geprüft, ob NOKO gerade via USB geladen wird. An **A7** wird die Akkuspannung ausgelesen. Beide Ports werden nun mit **5V** verbunden.
 
-Über den USB-Port wird NOKO mit Strom versorgt und sollte nach einigen Sekunden Die Uhrzeit anzeigen. Nicht wundern, wenn die **Tasten** träge reagieren. Ein vollständiger NOKO, insbesondere mit MP3-Modul, hat dieses Problem nicht mehr. Was NOKO nun im Einzelnen kann, wurde bereits in der [Anleitung](https://github.com/NikolaiRadke/NOKO/wiki/Anleitung) beschrieben.
+Über den USB-Port wird NOKO mit Strom versorgt und sollte nach einigen Sekunden die Uhrzeit anzeigen. Nicht wundern, wenn die **Taster** träge reagieren. Ein vollständiger NOKO, insbesondere mit MP3-Modul, hat dieses Problem nicht mehr. Was NOKO nun im Einzelnen kann, wurde bereits in der [Anleitung](https://github.com/NikolaiRadke/NOKO/wiki/Anleitung) beschrieben.
 
 ## Alle Module
 
