@@ -62,7 +62,7 @@ Zum Testen soll zunächst auf den Verstärker verzichtet werden. Daher wird dire
 Damit der Arduino selbst Töne erzeugen kann, muss nun noch der Tonausgang mit dem Lautsprecher verbunden werden:
 * **D11** an **Pin 27** bzw. **+**
 
-Nun sollte NOKO bei Neutstart zwei Pieptöne ausgeben und, sofern die SD-Karte entsprechend beschrieben ist, sprechen können. Das probiert man am Besten, indem auf seine Nase (SW4) gedrückt wird. Das mag er zwar nicht, aber dafür wird er es umso deutlicher zeigen.
+Nun sollte NOKO bei Neutstart zwei Pieptöne ausgeben und, sofern die SD-Karte entsprechend beschrieben ist, sprechen können. Das probiert man am Besten, indem auf seine Nase (SW4) gedrückt wird. Das mag er zwar nicht, aber dafür wird er es umso deutlicher zeigen. Die Einrichtung der Karte wird [hier](SDKarte) beschrieben.
 
 ### Ultraschallsensor
 
