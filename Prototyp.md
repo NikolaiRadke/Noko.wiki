@@ -73,8 +73,10 @@ Um die Stromversorung für MP3-Player und Arduino zu sichern, ist es sinnvoll, n
 ### Ultraschallsensor
 
 Auch der Sensor ist einfach anzuschließen:
+* **Gnd** an **GND**
 * **Trig** an **D13**  
 * **Echo** an **D12**  
+* **VCC** an **5V**
 
 ###EEPROM (Optional)
 
