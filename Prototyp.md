@@ -24,7 +24,7 @@ Die Taster werden über den Analogport **A0** ausgelesen. Da NOKO laufend seinen
 
 Über den USB-Port wird NOKO mit Strom versorgt und sollte nach einigen Sekunden Die Uhrzeit anzeigen. Nicht wundern, wenn die **Tasten** träge reagieren. Ein vollständiger NOKO, insbesondere mit MP3-Modul, hat dieses Problem nicht mehr. Was NOKO nun im Einzelnen kann, wurde bereits in der [Anleitung](https://github.com/NikolaiRadke/NOKO/wiki/Anleitung) beschrieben.
 
-### Alle Module
+## Alle Module
 
 Um die meisten Features zu nutzen, muss der Steckbrettnoko nun um Folgendes ergänzt werden:
 
@@ -79,3 +79,20 @@ Das 24LC256-EEPROM wird auch über den I2C-Bus angesteuert. Pin 5-8 legen die Ad
 * **Pin 4** an **SDA**
 * **Pin 5, 6, 7, 8** an **GND**
 
+Das Brennen der Daten auf des EEPROM wird im [nächsten Kapitel](Software2) beschrieben.  
+FOLGT IN KÜRZE
+
+### Radio (Optional)
+
+Zu guter Letzt kommt das Radio an die Reihe. Auch das wird über den I2C-Bus gesteuert. Zusätzlich benötigt es einen Pin am Arduino und, als Besonderheit, **3,3V Spannung**, die praktischer Weise ebenfalls vom Arduino bereit gestellt werden. Also aufpassen beim Anschließen:
+* **SDA** an **A4** (SDA)
+* **SCL** an **A5** (SCL)
+* **3,3V* an **3,3V**
+* **GND** an **GND**
+* **RST** an **D5**
+
+Zum Testen muss nun noch ein Kopfhörer in die Buchse gesteckt werden, der auch gleichzeitig als Antenne dient. Später wird das Radio natürlich eine eigene Antenne bekommen und über den Verstärker ausgegeben werden.
+
+Ist das Radio vorhanden, kann der die Datei *NOKO.ino* ohne Modifikation auf den Arduino geladen werden, die ohne das Radio sonst nicht lauffähig ist. Ist die Zeile
+``` #define def_radio 1           // Using Radio? ```
+am Anfang mit ``` // ``` auskommentiert, so können die Schrägstiche nun entfernt und das Radio aktiviert werden.
