@@ -20,7 +20,9 @@ Uhr und Display werden über den I2C-Bus mit dem Arduino verbunden. Dieser liegt
 * **A4 (SDA)** 
 * **A5 (SCL)**  
 
-Die Taster werden über den Analogport **A0** ausgelesen. Da NOKO laufend seinen Ladestand überprüft, ist es sinnvoll, zunächst auf lästige Warnhinweise zu verzichten. Über **A6** wird geprüft, ob NOKO gerade via USB geladen wird. An **A7** wird die Akkuspannung ausgelesen. Beide Ports werden nun mit **5V** verbunden.
+Die Taster werden über den Analogport **A0** ausgelesen. Da NOKO laufend seinen Ladestand überprüft, ist es sinnvoll, zunächst auf lästige Warnhinweise zu verzichten. Die Tasten sind von links nach rechts **NASE** (SW4), **LINKS** (SW3), **RECHTS** (SW2), **BAUCH** (SW1).
+
+Über **A6** wird geprüft, ob NOKO gerade via USB geladen wird. An **A7** wird die Akkuspannung ausgelesen. Beide Ports werden nun mit **5V** verbunden.
 
 Über den USB-Port wird NOKO mit Strom versorgt und sollte nach einigen Sekunden die Uhrzeit anzeigen. Nicht wundern, wenn die **Taster** träge reagieren. Ein vollständiger NOKO, insbesondere mit MP3-Modul, hat dieses Problem nicht mehr. Was NOKO nun im Einzelnen kann, wurde bereits in der [Anleitung](https://github.com/NikolaiRadke/NOKO/wiki/Anleitung) beschrieben.
 
@@ -100,6 +102,8 @@ Zum Testen muss nun noch ein Kopfhörer in die Buchse gesteckt werden, der auch 
 Ist das Radio vorhanden, kann der die Datei *NOKO.ino* ohne Modifikation auf den Arduino geladen werden, die ohne das Radio sonst nicht lauffähig ist. Ist die Zeile  
 ``` #define def_radio 1           // Using Radio? ```  
 am Anfang mit ``` // ``` auskommentiert, so können die Schrägstiche nun entfernt und das Radio aktiviert werden.
+
+
 
 ## Fertig. Fast.
 
