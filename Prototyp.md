@@ -14,7 +14,7 @@ Um NOKO läuffähig zu bekommen, werden, neben einem Steckbrett und Kabeln, mini
 
 ![Minimal NOKO](http://www.nikolairadke.de/NOKO/minimalnoko.png)
 
-Die nötige Stromversorgung stellt der Arduino über seinen **5V**-Wandler her. Die Geräte des Steckbrett-NOKOs werden - mit Außnahme des Radios - hierüber versorgt. 
+Die nötige Stromversorgung stellt der Arduino über seinen 5V-Wandler her. Die Geräte des Steckbrett-NOKOs werden - mit Außnahme des Radios - hierüber versorgt und daher entsprechen mit **5V** und **GND** verbunden.
 
 Uhr und Display werden über den I2C-Bus mit dem Arduino verbunden. Dieser liegt bei 
 * **A4 (SDA)** 
