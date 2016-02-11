@@ -65,10 +65,7 @@ Zum Testen soll zunächst auf den Verstärker verzichtet werden. Da Da NOKO lauf
 * **Pin 27** (ROut) an **+**
 * **Pin 16** (GND) an **-**
 
-Damit der Arduino selbst Töne erzeugen kann, muss nun noch der Tonausgang mit dem Lautsprecher verbunden werden:
-* **D11** an **Pin 27** bzw. **+**
-
-Nun sollte NOKO bei Neutstart zwei Pieptöne ausgeben und, sofern die SD-Karte entsprechend beschrieben ist, sprechen können. Das probiert man am Besten, indem auf seine Nase (SW4) gedrückt wird. Das mag er zwar nicht, aber dafür wird er es umso deutlicher zeigen. Die Einrichtung der Karte wird [hier](SDKarte) beschrieben.
+Nun sollte NOKO, sofern die SD-Karte entsprechend beschrieben ist, sprechen können. Das probiert man am Besten, indem auf seine Nase (SW4) gedrückt wird. Das mag er zwar nicht, aber dafür wird er es umso deutlicher zeigen. Die Einrichtung der Karte wird [hier](SDKarte) beschrieben.
 
 ### Ultraschallsensor
 
@@ -109,5 +106,6 @@ am Anfang mit ``` // ``` auskommentiert, so können die Schrägstiche nun entfer
 
 ## Fertig. Fast.
 
-NOKO ist nun lauffähig. Jetzt fehlen nur noch der Stereo-Verstärker, der später zum Strom sparen über ein MOSFET an **D6** ausgeschaltet wird, Der AUX-Eingang, der über ein Relais an **D7** gesteuert wird, Hörspiele und die Inhalte des EEPROMs. Hörspiele und Inhalte werden im [nächsten Kapitel](Software2) beschrieben.  
+NOKO ist nun lauffähig. Jetzt fehlen nur noch der Stereo-Verstärker, der später zum Strom sparen über ein MOSFET an **D6** ausgeschaltet wird, Der AUX-Eingang, der über ein Relais an **D7** gesteuert wird und Signaltöne über **D11** - falls ein Piezo-Summer zur Hand ist, einfach mal probieren. Außerdem fehlen Hörspiele und die Inhalte des EEPROMs. Hörspiele und Inhalte werden im [nächsten Kapitel](Software2) beschrieben.  
+  
 FOLGT IN KÜRZE
