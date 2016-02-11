@@ -96,3 +96,7 @@ Zum Testen muss nun noch ein Kopfhörer in die Buchse gesteckt werden, der auch 
 Ist das Radio vorhanden, kann der die Datei *NOKO.ino* ohne Modifikation auf den Arduino geladen werden, die ohne das Radio sonst nicht lauffähig ist. Ist die Zeile  
 ``` #define def_radio 1           // Using Radio? ```  
 am Anfang mit ``` // ``` auskommentiert, so können die Schrägstiche nun entfernt und das Radio aktiviert werden.
+
+### Fertig. Fast.
+
+NOKO ist nun lauffähig. Jetzt fehlen nur noch der Stereo-Verstärker, der später zum Strom sparen über ein MOSFET an **D6** ausgeschaltet wird, Der AUX-Eingang, der über ein Relais an **D7** gesteuert wird, Hörspiele und die Ihnhalte des EEPROMs. Hörspiele und Inhalte werden im [nächsten Kapitel](Software2) beschrieben.
