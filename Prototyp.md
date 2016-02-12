@@ -4,17 +4,17 @@ Um überhaupt erst einmal ein sichtbares Ergebnis zu bekommen, ist es sinnvoll, 
 
 ## Minimale Konfiguration
 
-Um NOKO läuffähig zu bekommen, werden, neben einem Steckbrett und Kabeln, minimal folgende Teile benötigt:
+Um NOKO lauffähig zu bekommen, werden, neben einem Steckbrett und Kabeln, minimal folgende Teile benötigt:
 
 * Arduino Nano mit USB-Kabel
 * 4 Taster
 * DS3231 Echtzeituhr-Modul
-* 20x4 I2C LC-Display (Die Grafik zeigt ein falsches 16x2 Display mit flaschen Anschlüssen.)
+* 20x4 I2C LC-Display (Die Grafik zeigt ein falsches 16x2 Display mit falschen Anschlüssen.)
 * 3 2,2kOhm Widerstände
 
-![Minimal NOKO](http://www.nikolairadke.de/NOKO/minimalnoko.png)
+![Minimal NOKO](http://www.nikolairadke.de/NOKO/noko_minimal.png)
 
-Die nötige Stromversorgung stellt der Arduino über seinen 5V-Wandler her. Die Geräte des Steckbrett-NOKOs werden - mit Außnahme des Radios - hierüber versorgt und daher entsprechen mit **5V** und **GND** verbunden.
+Die nötige Stromversorgung stellt der Arduino über seinen 5V-Wandler her. Die Geräte des Steckbrett-NOKOs werden - mit Ausnahme des Radios - hierüber versorgt und daher entsprechen mit **5V** und **GND** verbunden.
 
 Uhr und Display werden über den I2C-Bus mit dem Arduino verbunden. Dieser liegt bei 
 * **A4 (SDA)** 
@@ -23,7 +23,7 @@ Uhr und Display werden über den I2C-Bus mit dem Arduino verbunden. Dieser liegt
 Die Taster werden über den Analogport A0 ausgelesen. Die Tasten sind von links nach rechts **NASE** (SW4), **LINKS** (SW3), **RECHTS** (SW2), **BAUCH** (SW1):
 * **A0** an **Taster**
 
-Da NOKO laufend den Ladestandüberprüft, aber noch keine Batterie hat, ist es sinnvoll, die Warnhinweise zu umgehen. Über **A6** wird geprüft, ob NOKO gerade via USB geladen wird. An **A7** wird die Akkuspannung ausgelesen. Beide Ports werden nun mit der Spannung verbunden, um maximalen Ladestand und den Anschluss an ein Netzteil zu simulieren:
+Da NOKO laufend den Ladestand überprüft, aber noch keine Batterie hat, ist es sinnvoll, die Warnhinweise zu umgehen. Über **A6** wird geprüft, ob NOKO gerade via USB geladen wird. An **A7** wird die Akkuspannung ausgelesen. Beide Ports werden nun mit der Spannung verbunden, um maximalen Ladestand und den Anschluss an ein Netzteil zu simulieren:
 * **A6** an **5V**  
 * **A7** an **5V**  
 
@@ -45,7 +45,7 @@ Um die meisten Features zu nutzen, muss der Steckbrett-NOKO nun um Folgendes erg
 * 1 1 kOhm Widerstand
 * 1 4,7 kOhm Widerstand
 
-![Steckbrettnoko](http://www.nikolairadke.de/NOKO/protonoko.png)
+![Steckbrettnoko](http://www.nikolairadke.de/NOKO/noko_protoyp.png)
 
 ### LED
 
@@ -53,7 +53,7 @@ Zunächst wird klein angefangen. Die LED wird samt Vorwiderstand an **D10** ange
 
 ### MP3-Modul
 
-Das Modul auf der Zeichnng entspreicht aus... nunja... künstlerisch-teschnischen Gründen nicht ganz der Realität. Der USB-Port würde auf der rechten Seite sitzen. Die Stromversorgung erfolgt über den **USB-Port** mit dem Netzteil, da der VIN-Pin zu wenig Leistung aufnimmt und zu Aussetzern führt. Später wird das Modul über den USB-Hub versorgt. Angesteuert wird das Modul über eine serielle Verbindung, nicht über den I2C-Bus:
+Das Modul auf der Zeichnung entspricht aus... nun ja... künstlerisch-technischen Gründen nicht ganz der Realität. Der USB-Port würde auf der rechten Seite sitzen. Die Stromversorgung erfolgt über den **USB-Port** mit dem Netzteil, da der VIN-Pin zu wenig Leistung aufnimmt und zu Aussetzern führt. Später wird das Modul über den USB-Hub versorgt. Angesteuert wird das Modul über eine serielle Verbindung, nicht über den I2C-Bus:
 * **Pin 13** an **GND**
 * **Pin 25** (RX) an **D3** 
 * **Pin 26** (TX) mit einem **1 kOhm**-Widerstand an **D2**
