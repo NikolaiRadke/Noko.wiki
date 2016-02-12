@@ -13,7 +13,7 @@ Unter Windows ist noch zu beachten, dass viele Nanos der 2,50€-Klasse nicht mi
 Um Optiboot auf den Nano zu bringen, benötigt man einige Dinge: Neben dem Nano noch einen weiteren Arduino, in meinem Falle ist es ein **Arduino UNO**, 6 Verbindungskabel und, sofern der zweite Arduino ein UNO ist, einen 10µF-Elko.  
 
 1. Den UNO mit dem PC verbinden und die IDE starten.
-2. Unter ``` Datei > Beispiele > ArduinoISP > ArduinoISP ``` öffenen und mit ``` Sketch > Hochladen ``` auf den UNO laden.
+2. Unter ``` Datei > Beispiele > ArduinoISP > ArduinoISP ``` öffnen und mit ``` Sketch > Hochladen ``` auf den UNO laden.
 3. Verbindung trennen und den UNO wie folgt mit dem Nano verbinden, dabei den **Elko** nicht vergessen: ![UNO-NANO](http://www.nikolairadke.de/NOKO/bootloader.png)
 4. Den UNO wieder mit dem PC verbinden. Unter ``` Werkzeuge > Port ``` ggf. wieder den verbundenen Port anpassen.
 5. Unter ``` Werkzeuge > Board > Arduino/Genuino UNO ``` einstellen.
@@ -22,4 +22,4 @@ Um Optiboot auf den Nano zu bringen, benötigt man einige Dinge: Neben dem Nano 
 
 Nach wenigen Sekunden sollte der Brennvorgang abgeschlossen sein. Nun können alle Verbindungen getrennt und der Arduino Nano am PC angeschlossen werden, dabei wieder den Port anpassen. Als Board muss nun stets **Arduino/Genuino UNO** angegeben werden. Zum Testen bietet sich der allseits beliebte Blink-Sketch an. Die IDE sollte u.a. ``` Das Maximum sind 32.256 Bytes. ``` ausgeben. Geschafft.
 
-Der Arduino kann nun mit [NOKOs Software](Software1) beschrieben werden.
+Der Arduino kann nun mit [NOKOs Software](Software1) beschrieben werden. Vorher ist es allerdings sinnvoll, zumindest das Sprachset auf die SD-Karte im MP3-Modul aufzuspielen, damit NOKO vernünftig getestet werden kann. Wie das geht, wird im [nächsten Kaptiel](SDKarte) beschrieben.
