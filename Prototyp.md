@@ -77,12 +77,12 @@ Auch der Sensor ist einfach anzuschließen:
 
 ###EEPROM (Optional)
 
-Das 24LC256-EEPROM wird auch über den I2C-Bus angesteuert. Pin 5-8 legen die Adresse fest, daher müssen alle Pins belegt werden:
-* **Pin 1** an **5V**
-* **Pin 2** an **GND**
-* **Pin 3** an **SCL**
-* **Pin 4** an **SDA**
-* **Pin 5, 6, 7, 8** an **GND**
+Das 24LC256-EEPROM wird auch über den I2C-Bus angesteuert. Pin 1-3 legen die Adresse fest, daher müssen alle Pins belegt werden. Pin 7 legt fest, ob das EEPROM schreibgeschützt sein soll. Nein. Also GND.:
+* **Pin 1, 2, 3,4** an **GND**
+* **Pin 5** an **SDA**
+* **Pin 6** an **SCL**
+* **Pin 7** an **GND**
+* **Pin 8** an **5V**
 
 ### Radio (Optional)
 
