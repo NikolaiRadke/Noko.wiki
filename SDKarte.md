@@ -27,7 +27,7 @@ Es sollte sich nun ein Fenster öffnen. In diesem sollte sich das Verzeichnis **
 Das konnte ich mangels Hardware leider noch nicht testen, sollte aber wie unter **Linux** ablaufen.
 
 ###Windows
-Hier ergibt sich eine Besonderheit: Sobald NOKO eingesteckt wird, öffnet das MP3-Modul eine Benutzeroberfläche, mit der einfach Dateien kopiert werden können. Sehr praktisch. Aber leider auf Chinesisch... 
+Hier ergibt sich eine Besonderheit: Sobald NOKO eingesteckt wird, öffnet das MP3-Modul eine Benutzeroberfläche, mit der einfach Dateien kopiert werden können. Sehr praktisch. Aber leider auf Chinesisch...   
 1. Zweiten Tabulator anwählen.  
 2. Den Knopf rechts drücken.  
 3. Im Auswahlmenü das Quellverzeichnis und anschließend die MP3s zum Aufspielen wählen.  
@@ -37,4 +37,5 @@ Hier ergibt sich eine Besonderheit: Sobald NOKO eingesteckt wird, öffnet das MP
 Nun werden die Dateien hochgeladen, was anhand eines Fortschrittsbalkens extrem eindrucksvoll dargestellt wird.
 Anschließend kann das Fenster geschlossen werden. Fertig.
 
-Dieser Abschnitt ist auch für den Endnutzer in der [Anleitung](https://github.com/NikolaiRadke/NOKO/blob/master/manual/NOKO_deutsch.pdf) beschrieben.
+Dieser Abschnitt ist auch für den Endnutzer in der [Anleitung](https://github.com/NikolaiRadke/NOKO/blob/master/manual/NOKO_deutsch.pdf) beschrieben. 
+[James Sleeman](https://github.com/sleemanj) hat ein [kurzes Video](http://sparks.gogo.co.nz/jq6500/index.html#sdcard) erstellt, um den chinesischen Kopiervorgang zu veranschaulichen.
