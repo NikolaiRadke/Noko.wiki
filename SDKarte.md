@@ -41,3 +41,5 @@ Dieser Abschnitt ist auch für den Endnutzer in der [Anleitung](https://github.c
 
 [James Sleeman](https://github.com/sleemanj) hat ein [kurzes Video](http://sparks.gogo.co.nz/jq650/index.html#sdcard) erstellt, um den chinesischen Kopiervorgang zu veranschaulichen.
 
+###SD-Karte ist beschrieben. Und nun?
+Jetzt kommt die Karte in das MP3-Modul. Dann wird ein Prototyp erstellt, um NOKO auszuprobieren. Vorher allerdings braucht NOKO noch seine [Software](Software1).
