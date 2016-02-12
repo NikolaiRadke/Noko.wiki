@@ -10,17 +10,21 @@ Wichtig ist dabei, die **Reihenfolge** einzuhalten. 021.mp3 muss auch tatsächli
 
 Nach dem Sprachset können nun Hörspiele kopiert werden. [40 freie Hörspiele](https://drive.google.com/folderview?id=0B0AV3RXmniqqaHRnMm5xd2pjTXc&usp=drive_web) können hier heruntergeladen werden. Wie sie eingebunden und zu einem festen Bestandteil NOKOs werden, wird im Kapitel [NOKOs Software 2](Software2) beschrieben. Wer also Lust auf 1,7 GB Hörspaß hat: Das ist die beste Gelegenheit, die Dateien auf die Karte zu kopieren.
 
-##mp3
+##MP3
 In diesen Ordner kommen die eigenen Dateien. Allerdings können diese zwar abgespielt, aber nicht direkt in NOKO eingebunden werden, wie die Hörspiele. Sofern es relevant ist, muss auch hier die Reihenfolge eingehalten werden. 
 
 NOKO kann alle gängigen MP3s abspielen. Stereo. Leider kann er nicht ID3-Tags auslesen, dafür jedoch den Dateinamen anzeigen. Aber auch hier gibt es Beschränkungen: Das **8.3-Format**. Maximal acht Zeichen, natürlich nur Großbuchstaben und keine Sonderzeichen und Umlaute, für den Namen und die drei Zeichen für die Endung .mp3 - mehr
 ist leider nicht möglich. Ein möglicher Dateiname wäre also **NOKOLIED.mp3**. 
 
+Die Dateien können also nun über den SD-Kartenleser kopiert werden. Es ist jedoch auch möglich, über die USB-Schnittstelle des MP3-Moduls direkt auf die eingelegte Karte zuzugreifen. Das ist deutlich langsamer, aber später umso sinnvoller, da NOKO ja ein Gehäuse und eine Monsterhülle bekommt. Das Modul wird hierzu zusammen mit dem Arduino an den internen Hub angeschlossen und ein Port nach außen geführt, der dann gleichzeitig als Ladebuchse, Schnittstelle zur Karte und zur Updatemöglichkeit des Arduino dienen soll.
+
+Soll NOKO nun über die **USB-Schnittstelle** beschrieben werden, gibt es folgendes zu beachten:
+
 ###Linux
-Es sollte sich nun ein Fenster öffnen. In diesem sollte sich das Verzeichnis **MP3** befinden. Dort können nun die neuen MP3-Dateien hineinkopiert oder alte gelöscht werden. Zum Schluss noch das Laufwerk auswerfen, fertig.
+Es sollte sich nun ein Fenster öffnen. In diesem sollte sich das Verzeichnis **MP3** befinden. Dort können nun die neuen MP3-Dateien hinein kopiert oder alte gelöscht werden. Zum Schluss noch das Laufwerk auswerfen, fertig.
 
 ####Mac
-Das konnte ich mangels Hardware leider noch nicht testen, sollte aber wie unter Linux ablaufen.
+Das konnte ich mangels Hardware leider noch nicht testen, sollte aber wie unter **Linux** ablaufen.
 
 ###Windows
 Hier ergibt sich eine Besonderheit: Sobald NOKO eingesteckt wird, öffnet das MP3-Modul eine Benutzeroberfläche, mit der einfach Dateien kopiert werden können. Sehr praktisch. Aber leider auf Chinesisch... 
@@ -30,5 +34,7 @@ Hier ergibt sich eine Besonderheit: Sobald NOKO eingesteckt wird, öffnet das MP
 4. Ersten Tabulator anwählen.  
 5. Den Knopf drücken.  
 
-Nun werden die Datein hochgeladen, was anhand eines Fortschrittbalkens extrem eindrucksvoll dargestellt wird.
+Nun werden die Dateien hochgeladen, was anhand eines Fortschrittsbalkens extrem eindrucksvoll dargestellt wird.
 Anschließend kann das Fenster geschlossen werden. Fertig.
+
+Dieser Abschnitt ist auch für den Endnutzer in der [Anleitung](https://github.com/NikolaiRadke/NOKO/blob/master/manual/NOKO_deutsch.pdf) beschrieben.
