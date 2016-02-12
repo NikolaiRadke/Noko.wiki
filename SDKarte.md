@@ -11,7 +11,7 @@ Wichtig ist dabei, die **Reihenfolge** einzuhalten. 021.mp3 muss auch tatsächli
 Nach dem Sprachset können nun Hörspiele kopiert werden. [40 freie Hörspiele](https://drive.google.com/folderview?id=0B0AV3RXmniqqaHRnMm5xd2pjTXc&usp=drive_web) können hier heruntergeladen werden. Wie sie eingebunden und zu einem festen Bestandteil NOKOs werden, wird im Kapitel [NOKOs Software 2](Software2) beschrieben. Wer also Lust auf 1,7 GB Hörspaß hat: Das ist die beste Gelegenheit, die Dateien auf die Karte zu kopieren.
 
 ##MP3
-In diesen Ordner kommen die eigenen Dateien. Allerdings können diese zwar abgespielt, aber nicht direkt in NOKO eingebunden werden, wie die Hörspiele. Sofern es relevant ist, muss auch hier die Reihenfolge eingehalten werden. 
+In diesen Ordner kommen die eigenen Dateien. Allerdings können diese zwar abgespielt, aber nicht direkt in NOKO eingebunden werden, wie die Hörspiele. Sofern es relevant ist, muss auch hier die Reihenfolge eingehalten werden. Eigene Dateien können jederzeit aufgespielt werden.
 
 NOKO kann alle gängigen MP3s abspielen. Stereo. Leider kann er nicht ID3-Tags auslesen, dafür jedoch den Dateinamen anzeigen. Aber auch hier gibt es Beschränkungen: Das **8.3-Format**. Maximal acht Zeichen, natürlich nur Großbuchstaben und keine Sonderzeichen und Umlaute, für den Namen und die drei Zeichen für die Endung .mp3 - mehr
 ist leider nicht möglich. Ein möglicher Dateiname wäre also **NOKOLIED.mp3**. 
@@ -38,4 +38,6 @@ Nun werden die Dateien hochgeladen, was anhand eines Fortschrittsbalkens extrem 
 Anschließend kann das Fenster geschlossen werden. Fertig.
 
 Dieser Abschnitt ist auch für den Endnutzer in der [Anleitung](https://github.com/NikolaiRadke/NOKO/blob/master/manual/NOKO_deutsch.pdf) beschrieben. 
-[James Sleeman](https://github.com/sleemanj) hat ein [kurzes Video](http://sparks.gogo.co.nz/jq6500/index.html#sdcard) erstellt, um den chinesischen Kopiervorgang zu veranschaulichen.
+
+[James Sleeman](https://github.com/sleemanj) hat ein [kurzes Video](http://sparks.gogo.co.nz/jq650/index.html#sdcard) erstellt, um den chinesischen Kopiervorgang zu veranschaulichen.
+
