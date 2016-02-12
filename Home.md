@@ -21,10 +21,10 @@ Zunächst einmal empfehle ich, alle relevanten Teile auf einem Steckbrett zusamm
 [Benötigtes Material](NOKOs-Material)  
 Einkaufsliste  
 [Optiboot auf dem Nano](Optiboot)  
+[MP3s und SD-Karte](SDKarte)  
 [NOKOs Software 1](Software1)  
 [Bauanleitung Prototyp](Prototyp)    
 NOKOs Software 2  
-[MP3s und SD Karte](SDKarte)  
 Bauanleitung Technik  
 Bauanleitung Monster  
 Fertig! 
