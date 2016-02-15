@@ -4,11 +4,11 @@ Soll NOKO **Hörspiele** und ein **externes EEPROM** für weitere Textausgaben b
 **Hinweis:** Diese Schritte können auch zu einem späteren Zeitpunkt nachgeholt werden.
 
 ## Hörspiele
-Bis zu **95** Hörspiele können mit Titel- und Autorenbeschriebung sowie Spieldauer individuell ausgewählt und eingebunden werden. Mehr Kapazität hat das AH24C32-EEPROM auf der Platine der Echtzeituhr nicht. Wem das nicht reicht, kann weitere Hörspiele als eigene MP3s aufspielen und muss dann halt auf die korrekte Beschreibung diese Hörspiele verzichten.
+Bis zu **95** Hörspiele können mit Titel- und Autorenbeschriebung sowie Spieldauer individuell ausgewählt und eingebunden werden. Mehr Kapazität hat das AH24C32-EEPROM auf der Platine der Echtzeituhr nicht. Wem das nicht reicht, kann weitere Hörspiele als *Eigene Dateien* (siehe Anleitung) aufspielen und muss dann halt auf die korrekte Beschreibung dieser Hörspiele verzichten.
 
-In diesem Repository sind die Texte für 40 vorgeschlagene Freeware-Hörspiele vorhanden, die, wie im Kapitel vorher vorgeschlagen, [hier](https://drive.google.com/folderview?id=0B0AV3RXmniqqaHRnMm5xd2pjTXc&usp=drive_web) heruntergeladen werden können. Wer sich mit meiner erlesenen Auswahl der Hörspiele zufrieden gibt, braucht diese Datei nicht zu verändern. Eine Liste der vorgeschlagenen Hörspiele befindet sich am Ende dieses Kapitels.  
+In diesem Repository sind die Texte für 40 vorgeschlagene Freeware-Hörspiele vorhanden, die, wie im Kapitel vorher vorgeschlagen, [hier](https://drive.google.com/folderview?id=0B0AV3RXmniqqaHRnMm5xd2pjTXc&usp=drive_web) heruntergeladen werden können. Wer sich mit dieser ganz erlesenen Auswahl der Hörspiele zufrieden gibt, braucht nichts weiter zu verändern. Eine Liste der vorgeschlagenen Hörspiele befindet sich am Ende dieses Kapitels.  
 
-Die Angaben zu den Hörspielen sind als **2x20** Zeichen-Blöcke in der Datei **Disk0** im Verzeichnis ` NOKO > write_eeprom` untergebracht.
+Die Angaben zu den Hörspielen sind als **2x20** Zeichen-Blöcke in der Datei **Disk0** im Verzeichnis ` NOKO > write_eeprom ` untergebracht.
 
 ### Disk0, NOKO_EEPROM_Disk0.ino und write_Disk0
 Jedem Hörspiel stehen nun 20 Zeichen für den **Titel** und weitere 20 Zeichen für den **Autoren** zur Verfügung. Es müssen genau 20 sein, nicht benötigte Zeichen werden durch Leerzeichen ersetzt. Nach den 20 Zeichen folgt sogleich der nächste Eintrag, ohne Return. Die Datei ist sozusagen eine einzige lange Zeichenkette. 
