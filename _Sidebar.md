@@ -13,7 +13,7 @@ Einkaufsliste
 [MP3s und SD-Karte](SDKarte)  
 [NOKOs Software 1](Software1)  
 [Bauanleitung Prototyp](Prototyp)    
-NOKOs Software 2  
+[NOKOs Software 2](Software2)    
 Bauanleitung Technik  
 Bauanleitung Monster  
 Fertig! 
