@@ -1,5 +1,7 @@
 # NOKOs Software 2
-Soll NOKO **Hörspiele** und ein **externes EEPROM** für weitere Textausgaben bekommen, müssen diese Elemente vorbereitet werden.
+Soll NOKO **Hörspiele** und ein **externes EEPROM** für weitere Textausgaben bekommen, müssen diese Elemente vorbereitet werden. 
+
+**Hinweis:** Diese Schritte können auch zu einem späteren Zeitpunkt nachgeholt werden.
 
 ## Hörspiele
 Bis zu **95** Hörspiele können mit Titel- und Autorenbeschriebung sowie Spieldauer individuell ausgewählt und eingebunden werden. Mehr Kapazität hat das AH24C32-EEPROM auf der Platine der Echtzeituhr nicht. Wem das nicht reicht, kann weitere Hörspiele als eigene MP3s aufspielen und muss dann halt auf die korrekte Beschreibung diese Hörspiele verzichten.
@@ -56,7 +58,7 @@ schreiben lassen. Möglicherweise ist NOKO an einem anderen **USB-Port** verbund
 
 ###SD-Karte
 
-Das EEPROM ist jetzt vorbereitet. Die Hörspiele sollten sich, wie im vorigen Kapitel beschrieben, im Verzeichnis **001** befinden und die Namen **112.mp3** bis maximal **207.mp3** tragen.
+Das EEPROM ist jetzt vorbereitet. Die Hörspiele sollten sich, wie im vorigen Kapitel beschrieben, im Verzeichnis **001** befinden und die Namen **112.mp3** bis maximal **207.mp3** tragen. Kopierreihenfolge beachten!
 
 ###NOKO.ino
 Zuletzt wird die eigentliche Software angepasst. Wurden die Hörspiele zuvor in der Zeile
