@@ -1,5 +1,5 @@
 # Was kann NOKO
-NOKO ist zu Hause. Von nun an wird alles anders. Er ist ein Kumpane fürs Leben und ein Begleiter am Tag und in der Nacht. Alles, was er braucht, ist ab und zu ein bisschen Strom. NOKO soll unterhalten und nützlich sein, wird sich aber auch einmischen, denn sonst wird ihm schnell langweilig.
+NOKO ist zu Hause. Von nun an wird alles anders. Er ist ein Kumpane für's Leben und ein Begleiter am Tag und in der Nacht. Alles, was er braucht, ist ab und zu ein bisschen Strom. NOKO soll unterhalten und nützlich sein, wird sich aber auch einmischen, denn sonst wird ihm schnell langweilig.
 
 NOKO steht für **NO**ras und ni**KO**s Monster und hat eine Vielzahl an Funktionen:
 
@@ -25,7 +25,7 @@ Fremde Botschaften von der Erde oder aus dem All sind für NOKO kein Problem. So
 Langeweile? NOKO kennt Hörspiele und kann viele Lieder in seinem Speicher ablegen, da ist für jeden etwas dabei. Es reicht jedenfalls für viele, viele Stunden. Und wird auch das langweilig: Mit Hilfe des AUX-Anschlusses gibt NOKO auch gerne andere Geräte wieder. Laut, wenn es sein soll.
 
 ##NOKO zum Anfassen
-NOKO hat neben seinem weichen Fell auch ein paar Dinge, um mit seinen Mitmenschen zu kommunizieren.
+NOKO hat neben seinem weichen Fell auch ein paar Dinge, um mit seinen Mitmenschen und Mitmonstern zu kommunizieren.
 
 **Leuchtnase**
 
@@ -43,7 +43,7 @@ Nicht nur die Uhrzeit wird hier angezeigt, auch fast die gesamte Bedienung wird 
 
 ![NOKO Sensor](http://www.nikolairadke.de/NOKO/noko_distanz.png)
 
-NOKO weiß, was um ihn herum geschieht. Wenn man sich ihm nähert, wird er sich äußern. Und in der Nacht macht er nach einem Wink das LIcht an. Wenn man will.
+NOKO weiß, was um ihn herum geschieht. Wenn man sich ihm nähert, wird er sich äußern. Und in der Nacht macht er nach einem Wink das Licht an. Wenn man will.
 
 **Lautsprecher**
 
@@ -61,4 +61,4 @@ Hier kann NOKO aufgeladen werden, zudem kann er dort eine neue Firmware bekommen
 Wie man NOKO im einzelnen bedient, wird in der [Anleitung](Anleitung) beschrieben. Die liegt als PDF vor.
 
 ###Weiter geht's
-Dieses Wiki soll jedoch keine Funktionsbeschreibung sein - dafür gibt es ja die Anleitung - hier soll Beschrieben werden, wie jeder NOKO selber bauen kann. Daher geht es an dieser Stelle weiter mit der Beschreibung der verwendeten [Module](NOKOs-Module).
+Dieses Wiki soll jedoch keine Funktionsbeschreibung sein - dafür gibt es ja die Anleitung - hier soll beschrieben werden, wie jeder NOKO selber bauen kann. Daher geht es an dieser Stelle weiter mit der Beschreibung der verwendeten [Module](NOKOs-Module).
