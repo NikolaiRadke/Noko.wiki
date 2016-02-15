@@ -13,7 +13,7 @@ Jedem Hörspiel stehen nun 20 Zeichen für den **Titel** und weitere 20 Zeichen 
 
 Die Datei kann nun mit weiteren Einträgen ergänzt oder auch komplett ersetzt werden. Dazu wird ein (vernünftiger!) Editor benötigt. Immer abwechselnd Titel und Autoren eintragen und die Anzahl der Hörspiele mit zählen. Speichern.
 
-Disk0 ist somit vorbereitet. Um die Texte in das EEPROM zu brennen, muss zunächst der Sketch **NOKO_EEPROM_Disk0.ino** auf den Arduino geladen werden. Der Datentransfer erfolgt plattformabhängig :+1: 
+Disk0 ist somit vorbereitet. Um die Texte in das EEPROM zu brennen, muss zunächst der Sketch **NOKO_EEPROM_Disk0.ino** auf den Arduino geladen werden. Der Datentransfer erfolgt plattformabhängig: 
 
 **Linux:**  
 
