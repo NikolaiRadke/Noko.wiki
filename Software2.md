@@ -58,7 +58,7 @@ schreiben lassen. Möglicherweise ist NOKO an einem anderen **USB-Port** verbund
 
 ###SD-Karte
 
-Das EEPROM ist jetzt vorbereitet. Die Hörspiele sollten sich, wie im vorigen Kapitel beschrieben, im Verzeichnis **001** befinden und die Namen **112.mp3** bis maximal **207.mp3** tragen. Kopierreihenfolge beachten!
+Das EEPROM ist jetzt vorbereitet. Die Hörspiele müssen sich im Verzeichnis **001** befinden und die Namen **112.mp3** bis maximal **207.mp3** tragen. Kopierreihenfolge beachten!
 
 ###NOKO.ino
 Zuletzt wird die eigentliche Software angepasst. Wurden die Hörspiele zuvor in der Zeile
