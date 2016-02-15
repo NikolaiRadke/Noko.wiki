@@ -4,9 +4,27 @@ Soll NOKO **Hörspiele** und ein **EEPROM** für weitere Textausgaben bekommen, 
 ## Hörspiele
 Bis zu **95** Hörspiele können mit Titel- und Autorenbeschriebung individuell ausgewählt und eingebunden werden. Mehr Kapazität hat das AT24H32-EEPROM auf der Platine der Echtzeituhr nicht. Wem das nicht reicht, kann weitere Hörspiele als eigene MP3s aufspielen und muss dann halt auf die korrekte Beschreibung diese Hörspiele verzichten.
 
-In diesem Repository sind die Texte für 40 vorgeschlagene Freeware-Hörspiele vorhanden, die, wie im Kapitel vorher vorgeschlagen, [hier](https://drive.google.com/folderview?id=0B0AV3RXmniqqaHRnMm5xd2pjTXc&usp=drive_web) heruntergeladen werden können.
+In diesem Repository sind die Texte für 40 vorgeschlagene Freeware-Hörspiele vorhanden, die, wie im Kapitel vorher vorgeschlagen, [hier](https://drive.google.com/folderview?id=0B0AV3RXmniqqaHRnMm5xd2pjTXc&usp=drive_web) heruntergeladen werden können. Wer sich mit meiner erlesenen Auswahl der Hörspiele zufrieden gibt, braucht diese Datei nicht zu verändern.
 
 Die Angaben zu den Hörspielen sind als **2x20** Zeichen-Blöcke in der Datei **Disk0** im Verzeichneis ` NOKO > write_eeprom` untergebracht.
+
+### Disk0
+Jedem Hörspiel stehen nun 20 Zeichen für den **Titel** und weitere 20 Zeichen für den **Autoren** zur Verfügung. Es müssen genau 20 sein, nicht benötigte Zeichen werden durch Leerzeichen ersetzt. Nach den 20 Zeichen folgt sogleich der nächste Eintrag, ohne Return. Die Datei ist sozusagen eine einzige lange Zeichenkette. 
+
+Die Datei kann nun mit weiteren Einträgen ergänzt oder auch komplett ersetzt werden. Dazu wird ein (vernünftiger!) Editor benötigt. Immer abwechselnd Titel und Autoren eintragen und die Anzahl der Hörspiele mit zählen. Speichern.
+
+Disk0 ist somit vorbereitet. Um die Texte in das EEPROM zu brennen, muss zunächst der Sketch **NOKO_EEPROM_Disk0.ino** auf den Arduino geladen werden. Der Datentransfer erfolgt plattformabhängig :+1: 
+
+**Linux:**  
+1. Ein Terminal öffnen.
+2. Um mit dem Arduino über eine serielle USB-Verbindung zu kommunizieren, muss der Benutzer in der Gruppe **Dialout** sein. Das muss einmalig mit folgendem Befehl festgelegt werden:  
+``` sudo usermod -aG dialout $(whoami) ```  
+3. Für die Verbindung müssen noch Parameter wie folgt gesetzt werden:  
+``` stty -F /dev/ttyUSB0 cs8 9600 ignbrk -brkint -imaxbel -opost -onlcr -isig -icanon -iexten -echo -echoe -echok -echoctl -echoke noflsh -ixon -crtscts ```   
+
+
+
+**Windows:**  
 
 
 
