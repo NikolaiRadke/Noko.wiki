@@ -1,15 +1,15 @@
 # NOKO-Monster
 
 **Hey Du! Komm mal her!**  
-So oder ähnlich begrüßt NOKO Menschen um ihn herum. Schön, dass er wohl gerade einen neuen Freund gefunden hat. NOKO ist ein multifunktionales Monster mit einem Arduino Nano als Mikrocontroller, Display, Uhr, Radio, MP3-Player, Bedienelementen, Akku, Sprachset und vielen Gimmicks, verpackt in ein knuffiges Monsterkostüm - stabil, liebenswert und manchmal auch lästig. Ganz, wie man ihn haben möchte. Ihn, Sie, Es - die Entscheidung hängt nur vom Sprachset ab. In diesem Repository ist NOKO ein Kerl, ein echter Racker! Ein Freund für's Leben und ein Begleigter durch Tag und Nacht. Alles was er braucht ist ab und zu ein bisschen Strom.<br /> 
+So oder ähnlich begrüßt NOKO Menschen um ihn herum. Schön, dass er wohl gerade einen neuen Freund gefunden hat. NOKO ist ein multifunktionales Monster mit einem Arduino Nano als Mikrocontroller, Display, Uhr, Radio, MP3-Player, Bedienelementen, Akku, Sprachset und vielen Gimmicks, verpackt in ein knuffiges Monsterkostüm - stabil, liebenswert und manchmal auch lästig. Ganz, wie man ihn haben möchte. Ihn, Sie, Es - die Entscheidung hängt nur vom Sprachset ab. In diesem Repository ist NOKO ein Kerl, ein echter Racker! Ein Freund für's Leben und ein Begleiter durch Tag und Nacht. Alles was er braucht ist ab und zu ein bisschen Strom.<br /> 
 ![NOKO stilisiert](http://www.nikolairadke.de/NOKO/noko.png)
 
 Auf den ersten Blick wirkt alles schrecklich kompliziert - so viele Bauteile, Dateien, Dinge zu tun - aber im Grunde ist alles recht einfach, was auch daran liegt, dass die technischen, handwerklichen und informatischen Fähigkeiten seines Schöpfers eher... begrenzt sind.
 
 ###Über dieses Wiki
-In diesem Wiki soll Schritt für Schritt erklärt werden, wie jeder zu seinem (oder seiner?) persönlichen NOKO gelangt. Programmierkenntnisse sind nicht erforderlich, allerdings müssen Lötkolben und Nähnadel geschwungen werden. Auch das ist aber alles halb so wild, denn auch in diesem Gebiet sind meine Fähigkeiten überschaubar. 
+In diesem Wiki soll Schritt für Schritt erklärt werden, wie jeder zu seinem (oder seiner?) persönlichen NOKO gelangt. Programmierkenntnisse sind nicht erforderlich, allerdings müssen Lötkolben und Nähnadel geschwungen werden. Auch das ist aber alles halb so wild, denn auch auf diesem Gebiet sind meine Fähigkeiten überschaubar. 
 
-Zunächst einmal empfehle ich, alle relevanten Teile auf einem Steckbrett zusammen zu setzen und den Arduino zu programmieren. Das sollte, sofern alles vorhanden ist, etwa eine Stunde in Anspruch nehmen. So kann NOKO erst einmal ausführlich getestet und den eigenen Wünschen nach modifiziert werden.
+Zunächst einmal empfehle ich, alle relevanten Teile auf einem Steckbrett zusammenzusetzen und den Arduino zu programmieren. Das sollte, sofern alles vorhanden ist, etwa eine Stunde in Anspruch nehmen. So kann NOKO erst einmal ausführlich getestet und den eigenen Wünschen nach modifiziert werden.
 
 ## Inhalt
 
