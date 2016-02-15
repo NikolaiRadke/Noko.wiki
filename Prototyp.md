@@ -1,6 +1,6 @@
 #Bauanleitung Prototyp
 
-Um überhaupt erst einmal ein sichtbares Ergebnis zu bekommen, ist es sinnvoll, NOKO nach und nach auf einem Steckbrett zusammen zu stellen. Mutige könnten diesen Schritt natürlich gerne überspringen.
+Um überhaupt erst einmal ein sichtbares Ergebnis zu bekommen, ist es sinnvoll, NOKO nach und nach auf einem Steckbrett zusammenzustellen. Mutige könnten diesen Schritt natürlich gerne überspringen.
 
 ## Minimale Konfiguration
 
@@ -14,7 +14,7 @@ Um NOKO lauffähig zu bekommen, werden, neben einem Steckbrett und Kabeln, minim
 
 ![Minimal NOKO](http://www.nikolairadke.de/NOKO/noko_minimal.png)
 
-Die nötige Stromversorgung stellt der Arduino über seinen 5V-Wandler her. Die Geräte des Steckbrett-NOKOs werden - mit Ausnahme des Radios - hierüber versorgt und daher entsprechen mit **5V** und **GND** verbunden.
+Die notwendige Stromversorgung stellt der Arduino über seinen 5V-Wandler her. Die Geräte des Steckbrett-NOKOs werden - mit Ausnahme des Radios - hierüber versorgt und daher entsprechend mit **5V** und **GND** verbunden.
 
 Uhr und Display werden über den I2C-Bus mit dem Arduino verbunden. Dieser liegt bei 
 * **A4 (SDA)** 
@@ -61,7 +61,7 @@ Das Modul auf der Zeichnung entspricht aus... nun ja... künstlerisch-technische
 Die serielle Kommunikation ist im Empfang von Statussignalen höchst unzuverlässig. Allerdings bietet das Modul einen Busy-Pin, um ablesen zu können, ob ein MP3 abgespielt wird. Das ist für die Steuerung des NOKOs höchst wichtig. Auch das ist nicht ganz unproblematisch, da dieser Pin kein klares HIGH produziert. Daher wird diese Leitung mit einem Widerstand zusätzlich an 5V gelegt, um ein eindeutiges Signal zu erhalten.
 * **Pin 23** (Busy) an **D4** mit **4,7 kOhm**-Widerstand an **5V**  
 
-Zum Testen soll zunächst auf den Verstärker verzichtet werden. Da NOKO laufend seinen Ladestand überprüft, ist es sinnvoll, zunächst auf lästige Warnhinweise zu verzichten.her wird direkt einer der beiden Lautsprecher an das Modul angeschlossen, das über einen kleinen Verstärker verfügt:
+Zum Testen soll zunächst auf den Verstärker verzichtet werden. Hierfür wird einer der beiden Lautsprecher direkt an das Modul angeschlossen, das über einen kleinen Verstärker verfügt:
 * **Pin 1** (SPK+) an **+**
 * **Pin 2** (SPK-) an **-**
 
@@ -103,6 +103,5 @@ am Anfang mit ``` // ``` auskommentiert, so können die Schrägstiche nun entfer
 
 ## Fertig. Fast.
 
-NOKO ist nun lauffähig. Jetzt fehlen nur noch der Stereo-Verstärker, der später zum Strom sparen über ein MOSFET an **D6** ausgeschaltet wird, Der AUX-Eingang, der über ein Relais an **D7** gesteuert wird und Signaltöne über **D11** - falls ein Piezo-Summer zur Hand ist, einfach mal probieren. Außerdem fehlen Hörspiele und die Inhalte des EEPROMs. Hörspiele und Inhalte werden im [nächsten Kapitel](Software2) beschrieben.  
-  
-FOLGT IN KÜRZE
+NOKO ist nun lauffähig. Jetzt fehlen nur noch der Stereo-Verstärker, der später zum Stromsparen über ein MOSFET an **D6** ausgeschaltet wird, Der AUX-Eingang, der über ein Relais an **D7** gesteuert wird und Signaltöne über **D11** - falls ein Piezo-Summer zur Hand ist, einfach mal probieren. Außerdem fehlen Hörspiele und die Inhalte des EEPROMs. Hörspiele und Inhalte werden im [nächsten Kapitel](Software2) beschrieben.  
+
