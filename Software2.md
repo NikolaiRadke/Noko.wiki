@@ -6,7 +6,7 @@ Bis zu **95** Hörspiele können mit Titel- und Autorenbeschriebung individuell 
 
 In diesem Repository sind die Texte für 40 vorgeschlagene Freeware-Hörspiele vorhanden, die, wie im Kapitel vorher vorgeschlagen, [hier](https://drive.google.com/folderview?id=0B0AV3RXmniqqaHRnMm5xd2pjTXc&usp=drive_web) heruntergeladen werden können. Wer sich mit meiner erlesenen Auswahl der Hörspiele zufrieden gibt, braucht diese Datei nicht zu verändern.
 
-Die Angaben zu den Hörspielen sind als **2x20** Zeichen-Blöcke in der Datei **Disk0** im Verzeichneis ` NOKO > write_eeprom` untergebracht.
+Die Angaben zu den Hörspielen sind als **2x20** Zeichen-Blöcke in der Datei **Disk0** im Verzeichnis ` NOKO > write_eeprom` untergebracht.
 
 ### Disk0
 Jedem Hörspiel stehen nun 20 Zeichen für den **Titel** und weitere 20 Zeichen für den **Autoren** zur Verfügung. Es müssen genau 20 sein, nicht benötigte Zeichen werden durch Leerzeichen ersetzt. Nach den 20 Zeichen folgt sogleich der nächste Eintrag, ohne Return. Die Datei ist sozusagen eine einzige lange Zeichenkette. 
@@ -24,7 +24,7 @@ Disk0 ist somit vorbereitet. Um die Texte in das EEPROM zu brennen, muss zunäch
 
 3. Für die Verbindung müssen noch Parameter wie folgt gesetzt werden:  
 ``` stty -F /dev/ttyUSB0 cs8 9600 ignbrk -brkint -imaxbel -opost -onlcr -isig -icanon -iexten -echo -echoe -echok -echoctl -echoke noflsh -ixon -crtscts ```   
-Möglicherweise ist NOKO an einem anderen **USB-Port** verbunden. Das kann leicht unter ` Werkzeuge > Ports` herausgefunden werden. Ggf. muss also **/dev/ttyUSB0** durch **/dev/TTYUSB1** o.ä. ersetzt werden.
+Möglicherweise ist NOKO an einem anderen **USB-Port** verbunden. Das kann leicht unter ` Werkzeuge > Ports` herausgefunden werden. Ggf. muss also **/dev/ttyUSB0** durch **/dev/ttyUSB1** o.ä. ersetzt werden.
 
 4. In das Verzeichnis ` /NOKO/write_eeprom ` wechseln.
 
@@ -41,7 +41,7 @@ in das EEPROM geschrieben. Dabei sollten die RX- und TX-LED das Arduinos hektisc
 Diese Hörspiele sind Freeware und können frei in meinem [Google Drive](https://drive.google.com/folderview?id=0B0AV3RXmniqqaHRnMm5xd2pjTXc&usp=drive_web) heruntergeladen werden (1.7 GB).
 
 
-|Datei   |Author  |Titel |
+|Datei   |Autor  |Titel |
 |--------|--------|------|
 |112.mp3 | Tatort | 13 |
 |113.mp3 | Tatort | Anatomie des Todes|
