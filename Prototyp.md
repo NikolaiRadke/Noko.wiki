@@ -84,6 +84,10 @@ Das 24LC256-EEPROM wird auch über den I2C-Bus angesteuert. Pin 1-3 legen die Ad
 * **Pin 7** an **GND**
 * **Pin 8** an **5V**
 
+Wurde das EEPROM vorher mit 
+``` #define def_external_eeprom 1 // Using external EEPROM? ```  
+am Anfang mit ``` // ``` auskommentiert, können die Schrägstiche nun entfernt werden.
+
 ### Radio (Optional)
 
 Zu guter Letzt kommt das Radio an die Reihe. Auch das wird über den I2C-Bus gesteuert. Zusätzlich benötigt es einen Pin am Arduino und, als Besonderheit, **3,3V Spannung**, die praktischer Weise ebenfalls vom Arduino bereit gestellt werden. Also aufpassen beim Anschließen:
