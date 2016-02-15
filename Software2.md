@@ -4,7 +4,7 @@ Soll NOKO **Hörspiele** und ein **EEPROM** für weitere Textausgaben bekommen, 
 ## Hörspiele
 Bis zu **95** Hörspiele können mit Titel- und Autorenbeschriebung individuell ausgewählt und eingebunden werden. Mehr Kapazität hat das AH24C32-EEPROM auf der Platine der Echtzeituhr nicht. Wem das nicht reicht, kann weitere Hörspiele als eigene MP3s aufspielen und muss dann halt auf die korrekte Beschreibung diese Hörspiele verzichten.
 
-In diesem Repository sind die Texte für 40 vorgeschlagene Freeware-Hörspiele vorhanden, die, wie im Kapitel vorher vorgeschlagen, [hier](https://drive.google.com/folderview?id=0B0AV3RXmniqqaHRnMm5xd2pjTXc&usp=drive_web) heruntergeladen werden können. Wer sich mit meiner erlesenen Auswahl der Hörspiele zufrieden gibt, braucht diese Datei nicht zu verändern.
+In diesem Repository sind die Texte für 40 vorgeschlagene Freeware-Hörspiele vorhanden, die, wie im Kapitel vorher vorgeschlagen, [hier](https://drive.google.com/folderview?id=0B0AV3RXmniqqaHRnMm5xd2pjTXc&usp=drive_web) heruntergeladen werden können. Wer sich mit meiner erlesenen Auswahl der Hörspiele zufrieden gibt, braucht diese Datei nicht zu verändern. Eine Liste der vorgeschlagenen Hörspiele befindet sich am Ende dieses Kapitels.  
 
 Die Angaben zu den Hörspielen sind als **2x20** Zeichen-Blöcke in der Datei **Disk0** im Verzeichnis ` NOKO > write_eeprom` untergebracht.
 
