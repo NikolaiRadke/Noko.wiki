@@ -50,7 +50,7 @@ in das EEPROM geschrieben. Dabei sollten die RX- und TX-LED das Arduinos hektisc
 
 1. Eine Kommandozeile öffnen. Dazu *Start* drücken und in das Textfeld ` cmd ` eingeben und mit Return bestätigen.
 
-2. 4. In das Verzeichnis ` /NOKO/write_eeprom ` wechseln.
+2. In das Verzeichnis ` /NOKO/write_eeprom ` wechseln.
 
 3. Die Datei Disk0 nun mit dem Kommando  
 ``` write_EEPROM > COM1 ```
