@@ -1,5 +1,5 @@
 # NOKOs Software 2
-Soll NOKO **Hörspiele** und ein **EEPROM** für weitere Textausgaben bekommen, müssen diese Elemente vorbereitet werden.
+Soll NOKO **Hörspiele** und ein **externes EEPROM** für weitere Textausgaben bekommen, müssen diese Elemente vorbereitet werden.
 
 ## Hörspiele
 Bis zu **95** Hörspiele können mit Titel- und Autorenbeschriebung sowie Spieldauer individuell ausgewählt und eingebunden werden. Mehr Kapazität hat das AH24C32-EEPROM auf der Platine der Echtzeituhr nicht. Wem das nicht reicht, kann weitere Hörspiele als eigene MP3s aufspielen und muss dann halt auf die korrekte Beschreibung diese Hörspiele verzichten.
@@ -8,7 +8,7 @@ In diesem Repository sind die Texte für 40 vorgeschlagene Freeware-Hörspiele v
 
 Die Angaben zu den Hörspielen sind als **2x20** Zeichen-Blöcke in der Datei **Disk0** im Verzeichnis ` NOKO > write_eeprom` untergebracht.
 
-### Disk0
+### Disk0, NOKO_EEPROM_Disk0.ino und write_Disk0
 Jedem Hörspiel stehen nun 20 Zeichen für den **Titel** und weitere 20 Zeichen für den **Autoren** zur Verfügung. Es müssen genau 20 sein, nicht benötigte Zeichen werden durch Leerzeichen ersetzt. Nach den 20 Zeichen folgt sogleich der nächste Eintrag, ohne Return. Die Datei ist sozusagen eine einzige lange Zeichenkette. 
 
 Die Datei kann nun mit weiteren Einträgen ergänzt oder auch komplett ersetzt werden. Dazu wird ein (vernünftiger!) Editor benötigt. Immer abwechselnd Titel und Autoren eintragen und die Anzahl der Hörspiele mit zählen. Speichern.
@@ -23,7 +23,7 @@ Darüber hinaus müssen die Spiellängen der einzelnen Hörspiele eingegeben wer
 // Length of stories - mm:ss
 const byte laenge[]={53,6, 45,6, 53,23,...
 ```
-Jeweils zwei Zahlen Beschrieben die Spieldauer der Hörspiele. Die erste Zahl enthält die **Minuten**, die zweite die **Sekunden**. In der Datei sind bereits die Daten für die 40 vorausgewälten Hörspiele eingetragen.
+Jeweils zwei Zahlen beschreiben die Spieldauer der Hörspiele. Die erste Zahl enthält die **Minuten**, die zweite die **Sekunden**. In der Datei sind bereits die Daten für die 40 vorausgewählten Hörspiele eingetragen.
 
 Der Datentransfer erfolgt plattformabhängig: 
 
@@ -46,7 +46,26 @@ in das EEPROM geschrieben. Dabei sollten die RX- und TX-LED das Arduinos hektisc
 
 **Windows:**  
 
+1. Eine Kommandozeile öffnen. Dazu *Start* drücken und in das Textfeld ` cmd ` eingeben und mit Return bestätigen.
 
+2. 4. In das Verzeichnis ` /NOKO/write_eeprom ` wechseln.
+
+3. Die Datei Disk0 nun mit dem Kommando  
+``` write_EEPROM > COM1 ```
+schreiben lassen. Möglicherweise ist NOKO an einem anderen **USB-Port** verbunden. Das kann leicht unter ` Werkzeuge > Ports` herausgefunden werden. Ggf. muss also **COM1** durch **COM2** o.ä. ersetzt werden. Wird das Programm nun gestartet, sollten die RX- und TX-LED das Arduinos hektisch blinken. Nach einer kurzen Weile ist das Programm beendet und das EEPROM beschrieben.  
+
+###SD-Karte
+
+Das EEPROM ist jetzt vorbereitet. Die Hörspiele sollten sich, wie im vorigen Kapitel beschrieben, im Verzeichnis **001** befinden und die Namen **112.mp3** bis maximal **207.mp3** tragen.
+
+###NOKO.ino
+Zuletzt wird die eigentliche Software angepasst. Wurden die Hörspiele zuvor in der Zeile
+``` #define def_stories 1         // Stories on SD card? ```  
+mit ` // ` auskommentiert, müssen diese Schrägstriche nun wieder entfernt werden.
+
+### Externes EEPROM
+
+FOLGT IN KÜRZE
 
 ### Liste der Hörspiele
 
