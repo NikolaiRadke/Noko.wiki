@@ -8,11 +8,11 @@ NOKO benötigt einige Module und elektronische sowie mechanische Teile, die hier
 
 ![Arduino Nano](http://www.nikolairadke.de/NOKO/arduino.png)
 
-Die beliebte Entwicklungsplattform mit ATMEL **ATMEGA328**-Microcontroller. Einfach zu programmieren, robust, stromsparend und klein. Und ganz besonders: als Nachbau (da OpenSource) günstig zu haben, als China-Clone bereits ab **2,50€.** In diesem Fall ist aber zu beachten, dass diese Arduinos nicht mit einem FTDI-Chip, sondern mit der günstigen Variante CH340g bestückt sind. Das ist nicht weiter tragisch - zumindest unter Linux und IOS. Windows hingegen benötigt einen Treiber, den es z.B. [hierher](http://www.arduined.eu/files/CH341SER.zip) gibt. Selbstverständlich geht meine Empfehlung zum [Original-Arduino Nano](https://www.arduino.cc/en/Main/ArduinoBoardNano) von Gravitech. Diese Frage sollte ein einfacher Blick ins Portemonnaie klären.
+Die beliebte Entwicklungsplattform mit ATMEL **ATMEGA328**-Microcontroller. Einfach zu programmieren, robust, stromsparend und klein. Und ganz besonders: als Nachbau (da OpenSource) günstig zu haben, als China-Clone bereits ab **2,50€.** In diesem Fall ist aber zu beachten, dass diese Arduinos nicht mit einem FTDI-Chip, sondern mit der günstigen Variante CH340g bestückt sind. Das ist nicht weiter tragisch - zumindest unter Linux und IOS. Windows hingegen benötigt einen Treiber, den es z.B. [hier](http://www.arduined.eu/files/CH341SER.zip) gibt. Selbstverständlich ist meine Empfehlung der [Original-Arduino Nano](https://www.arduino.cc/en/Main/ArduinoBoardNano) von Gravitech. Diese Frage sollte ein einfacher Blick ins Portemonnaie klären.
 
 Arduinos verfügen über den I2C-Bus, um eine Vielzahl von Geräten mit wenig PINs anzusteuern. Für die meisten verwendeten Geräte gibt es bereits gute Bibliotheken im Netz, was die Programmierung stark vereinfacht.
 
-Programmiert wird der Arduino über die [Arduino IDE](https://www.arduino.cc/en/Main/Software). Bisher passt mit 29k der NOKO-Sketch in den 30.5k Flash-Speicher, dennoch empfehle ich, mit Blick auf die Zukunft, [OptiBoot](https://github.com/Optiboot/optiboot) als Bootloader aufzuspielen. So erhöht sich der Flash-Speicher um weitere 1.5k, zudem ist die Upload-Geschwindigkeit schneller und der Watchdog arbeitet fehlerfrei. Eine Anleitung zum Flashen das Bootloaders ist im Wiki enthalten.
+Programmiert wird der Arduino über die [Arduino IDE](https://www.arduino.cc/en/Main/Software). Bisher passt mit 29k der NOKO-Sketch in den 30.5k Flash-Speicher, dennoch empfehle ich, mit Blick auf die Zukunft, [OptiBoot](https://github.com/Optiboot/optiboot) als Bootloader aufzuspielen. So erhöht sich der Flash-Speicher um weitere 1.5k, zudem ist die Upload-Geschwindigkeit schneller und der Watchdog arbeitet fehlerfrei. Eine Anleitung zum Flashen des Bootloaders ist im Wiki enthalten.
 
 Für dieses Wiki gilt: **Es sind keine Programmierkenntnisse nötig**. Die Kompilierung der NOKO-Software wird ausführlich auch für Programmierunkundige beschrieben.
 
@@ -28,7 +28,7 @@ Zur Programmierung verwende ich die Library von [F Malpartida](https://bitbucket
 
 ![NOKO RTC](http://www.nikolairadke.de/NOKO/echtzeituhr.png)
 
-Als Uhr und Wecker ist NOKO natürlich auf eine zuverlässige Zeitquelle angewiesen. Dieses Modul ist Batteriegepuffert, was viele Jahre halten sollte - angeblich zehn Jahre, vorausgesetzt, NOKO bleibt auch zehn Jahre aus... Die ohnehin preiswerte CR2032 ist bereits dabei. 
+Als Uhr und Wecker ist NOKO natürlich auf eine zuverlässige Zeitquelle angewiesen. Dieses Modul ist batteriegepuffert, was viele Jahre halten sollte - angeblich zehn Jahre, vorausgesetzt, NOKO bleibt auch zehn Jahre aus... Die ohnehin preiswerte CR2032 ist bereits dabei. 
 
 Als RTC wird ein **DS3231** verwendet, der auch mit einem Temperatursensor ausgestattet ist - zur korrekten Zeitmessung. Den kann man aber auch wunderbar zur Überwachung der Innentemperatur zweckentfremden. Zudem verfügt das Modul über ein **AH23C32** EEPROM mit 4k Speicher, in dem einige Nutzerdaten sicher(er) vor äußeren Einflüssen geschützt liegen, als im Arduino-EEPROM. Wenn NOKO Geschichten abspielen soll, so werden dort die Titel und Autoren gespeichert. Dieses tolle Modul habe ich für **1€** gekauft.
 
@@ -38,13 +38,13 @@ Zur Programmierung verwende ich die Library von [Jack Christensen](https://githu
 
 ![NOKO MP3](http://www.nikolairadke.de/NOKO/mp3modul.png)
 
-Zugegeben, man kann es NOKO und mir nicht recht machen. Das **JQ6500-28P** für ca. **8€** ist das vierte Modul, dass ich ausprobiert habe. Die letzten drei NOKOs wurden alle mit einem WT5001m02-28P gebaut, was aber nicht die Möglichkeit hat, die MP3s zu ändern, wenn es einmal verbaut ist. Dafür verfügt es über einen guten Stromsparmodus. Den hat das JQ6500 auch, aber der funktioniert nicht. War ja klar. Dafür aber alles andere: Dieses Modul kann auf eine eingeschobene microSD-Karte bis 32GB zugreifen und von dort ausgewählte Lieder in mehreren Ordnern abspielen, hat eine Pause-Funktion und verbraucht relativ wenig Strom. Aber wichtigste: Es kann via USB auf die Karte zugreifen, um NOKO mit MP3s zu bestücken.
+Zugegeben, man kann es NOKO und mir nicht recht machen. Das **JQ6500-28P** für ca. **8€** ist das vierte Modul, dass ich ausprobiert habe. Die letzten drei NOKOs wurden alle mit einem WT5001m02-28P gebaut, was aber nicht die Möglichkeit hat, die MP3s zu ändern, wenn es einmal verbaut ist. Dafür verfügt es über einen guten Stromsparmodus. Den hat das JQ6500 auch, aber der funktioniert nicht. War ja klar. Dafür aber alles andere: Dieses Modul kann auf eine eingeschobene microSD-Karte bis 32GB zugreifen und von dort ausgewählte Lieder in mehreren Ordnern abspielen, hat eine Pause-Funktion und verbraucht relativ wenig Strom. Aber das Wichtigste: Es kann via USB auf die Karte zugreifen, um NOKO mit MP3s zu bestücken.
 
-Das Modul kann nicht über den VIN-PIN betrieben werden. Die Stromaufnahme ist zu gering, warum auch immer. Der Strom kommt nun ebenfalls über den USB-Port, dort gibt es keine Probleme. Es wird nicht über den I2C-Bus angesteuert, hier ist also etwas Lötarbeit gefragt. Keine Sorge, nur wenige Pins werden benötigt.
+Das Modul kann nicht über den VIN-Pin betrieben werden. Die Stromaufnahme ist zu gering, warum auch immer. Der Strom kommt nun ebenfalls über den USB-Port, dort gibt es keine Probleme. Es wird nicht über den I2C-Bus angesteuert, hier ist also etwas Lötarbeit gefragt. Keine Sorge, nur wenige Pins werden benötigt.
 
 Als **microSD-Karte** verwende ich preisgünstige 8GB-Modelle. Bisher funktioniert jede **SanDisk**-Karte. 
 
-Probleme - wenn auch eher humoresker Natur - macht der Zugriff auf die SD-Karte unter Windows: Während sich unter Linux und IOS ein Fenster, wie von USB-Geräten gewöhnt, öffnet, startet das Modul unter Windows eine Oberfläche, um dort leicht Dateien aufspielen zu können. Praktisch. Aber leider auf Chinesisch :-)
+Probleme - wenn auch eher humoresker Natur - macht der Zugriff auf die SD-Karte unter Windows: Während sich unter Linux und IOS ein Fenster, wie von USB-Geräten gewöhnt, öffnet, startet das Modul unter Windows eine Oberfläche, um dort leicht Dateien aufspielen zu können. Praktisch. Aber leider auf Chinesisch. :-)
 
 Programmiert wird das Modul anhand der Library von [James Sleeman](https://github.com/sleemanj/JQ6500_Serial). Über seine großartigen Anleitungen habe ich gelernt, dieses Modul zu verwenden, da es bisher kaum im Netz dokumentiert wird und das Datenblatt auf Chinesisch ist. ***Thanks, James! Good work!***
 
@@ -88,7 +88,7 @@ Wem das zu viel Arbeit ist, dem kann ich nur den deutlich schwächeren **TDA2822
 
 ![NOKO Lautsprecher](http://www.nikolairadke.de/NOKO/lautsprecher.png)
 
-Kein Modul im eigentlichen Sinn, aber dennoch sind sie essentielle Bestandteile, die sorgfältig ausgewählt wurden. Diese **2W 4Ohm** Lautsprecher haben für ihre geringe Maße von **20x40x7,5mm** einen erstaunlich satten Klang und passen im Duett prima zum Verstärker. Bauform und Tiefe machen den Einbau in den NOKO besonders einfach. Preis pro Stück: **3,50€**, also **7€** für beide. Hab ich einfach mal ausgerechnet.
+Kein Modul im eigentlichen Sinn, aber dennoch sind sie essentielle Bestandteile, die sorgfältig ausgewählt wurden. Diese **2W 4Ohm** Lautsprecher haben für ihre geringen Maße von **20x40x7,5mm** einen erstaunlich satten Klang und passen im Duett prima zum Verstärker. Bauform und Tiefe machen den Einbau in den NOKO besonders einfach. Preis pro Stück: **3,50€**, also **7€** für beide. Hab ich einfach mal ausgerechnet.
 
 ### USB-Hub
 
@@ -112,7 +112,7 @@ Dieses Modul verwendet eine Library, die von Simon Monks geschrieben und von Gar
 
 Der Speicher auf dem Arduino ist sehr begrenzt. Jede Textzeile müsste in den ohnehin knapp bemessenen 32kb-Flashspeicher, der mit der eigentlichen Software beinahe voll ist. Abhilfe schafft ein **24LC256** EEPROM, das sozusagen als Speichererweiterung mit weiteren **32kb** dient. Dieser Chip lässt sich bequem über den I2C-Bus ansteuern und enthält momentan ca. 20kb an Sprüchen, Gedichten und anderen Schnickschnack. 
 
-Wem das beschreiben dieses Chips zu kompliziert oder der Preis von ca **1,50€** zu hoch ist, der kann ihn auch einfach weglassen.
+Wem das Beschreiben dieses Chips zu kompliziert oder der Preis von ca **1,50€** zu hoch ist, der kann ihn auch einfach weglassen.
 
 ## Weiter...
 Das waren alle verwendeten Module. Erhältlich sind sie beim Elektronikhändler des Vertrauens oder allesamt bei einschlägigen Internet-Auktionshäusern.
