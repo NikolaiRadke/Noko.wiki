@@ -16,7 +16,7 @@ DIE LISTE IST NOCH NICHT VOLLSTÄNDIG!
 - USB-Hub, klein, mit kabelgebundenen Ports  
 - EEPROM 24LC256 (optional)  
 - microSD-Karte, min. 2GB  
-- **2** Lautsprecher 4Ohm, rechteckig, 20x40x7,5mm  
+- 2 Lautsprecher 4Ohm, rechteckig, 20x40x7,5mm  
 
 ### NOKO
 
