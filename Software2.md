@@ -16,13 +16,21 @@ Die Datei kann nun mit weiteren Einträgen ergänzt oder auch komplett ersetzt w
 Disk0 ist somit vorbereitet. Um die Texte in das EEPROM zu brennen, muss zunächst der Sketch **NOKO_EEPROM_Disk0.ino** auf den Arduino geladen werden. Der Datentransfer erfolgt plattformabhängig :+1: 
 
 **Linux:**  
+
 1. Ein Terminal öffnen.
+
 2. Um mit dem Arduino über eine serielle USB-Verbindung zu kommunizieren, muss der Benutzer in der Gruppe **Dialout** sein. Das muss einmalig mit folgendem Befehl festgelegt werden:  
 ``` sudo usermod -aG dialout $(whoami) ```  
+
 3. Für die Verbindung müssen noch Parameter wie folgt gesetzt werden:  
 ``` stty -F /dev/ttyUSB0 cs8 9600 ignbrk -brkint -imaxbel -opost -onlcr -isig -icanon -iexten -echo -echoe -echok -echoctl -echoke noflsh -ixon -crtscts ```   
+Möglicherweise ist NOKO an einem anderen **USB-Port** verbunden. Das kann leicht unter ` Werkzeuge > Ports` herausgefunden werden. Ggf. muss also **/dev/ttyUSB0** durch **/dev/TTYUSB1** o.ä. ersetzt werden.
 
+4. In das Verzeichnis ` /NOKO/write_eeprom ` wechseln.
 
+5. Die Datei Disk0 wird nun mit dem Kommando
+``` write_EEPROM > /dev/ttyUSB0 ```
+in das EEPROM geschrieben. Dabei sollten die RX- und TX-LED das Arduinos hektisch blinken. Nach einer kurzen Weile ist das Programm beendet und das EEPROM beschrieben.  
 
 **Windows:**  
 
