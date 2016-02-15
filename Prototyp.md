@@ -84,7 +84,7 @@ Das 24LC256-EEPROM wird auch über den I2C-Bus angesteuert. Pin 1-3 legen die Ad
 * **Pin 7** an **GND**
 * **Pin 8** an **5V**
 
-Wurde das EEPROM vorher mit 
+Wurde das EEPROM vorher in der Zeile 
 ``` #define def_external_eeprom 1 // Using external EEPROM? ```  
 am Anfang mit ``` // ``` auskommentiert, können die Schrägstiche nun entfernt werden.
 
@@ -102,8 +102,6 @@ Zum Testen muss nun noch ein Kopfhörer in die Buchse gesteckt werden, der auch 
 Ist das Radio vorhanden, kann der die Datei *NOKO.ino* ohne Modifikation auf den Arduino geladen werden, die ohne das Radio sonst nicht lauffähig ist. Ist die Zeile  
 ``` #define def_radio 1           // Using Radio? ```  
 am Anfang mit ``` // ``` auskommentiert, so können die Schrägstiche nun entfernt und das Radio aktiviert werden.
-
-
 
 ## Fertig. Fast.
 
