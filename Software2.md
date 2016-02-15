@@ -2,7 +2,7 @@
 Soll NOKO **Hörspiele** und ein **EEPROM** für weitere Textausgaben bekommen, müssen diese Elemente vorbereitet werden.
 
 ## Hörspiele
-Bis zu **95** Hörspiele können mit Titel- und Autorenbeschriebung individuell ausgewählt und eingebunden werden. Mehr Kapazität hat das AH24C32-EEPROM auf der Platine der Echtzeituhr nicht. Wem das nicht reicht, kann weitere Hörspiele als eigene MP3s aufspielen und muss dann halt auf die korrekte Beschreibung diese Hörspiele verzichten.
+Bis zu **95** Hörspiele können mit Titel- und Autorenbeschriebung sowie Spieldauer individuell ausgewählt und eingebunden werden. Mehr Kapazität hat das AH24C32-EEPROM auf der Platine der Echtzeituhr nicht. Wem das nicht reicht, kann weitere Hörspiele als eigene MP3s aufspielen und muss dann halt auf die korrekte Beschreibung diese Hörspiele verzichten.
 
 In diesem Repository sind die Texte für 40 vorgeschlagene Freeware-Hörspiele vorhanden, die, wie im Kapitel vorher vorgeschlagen, [hier](https://drive.google.com/folderview?id=0B0AV3RXmniqqaHRnMm5xd2pjTXc&usp=drive_web) heruntergeladen werden können. Wer sich mit meiner erlesenen Auswahl der Hörspiele zufrieden gibt, braucht diese Datei nicht zu verändern. Eine Liste der vorgeschlagenen Hörspiele befindet sich am Ende dieses Kapitels.  
 
@@ -13,7 +13,19 @@ Jedem Hörspiel stehen nun 20 Zeichen für den **Titel** und weitere 20 Zeichen 
 
 Die Datei kann nun mit weiteren Einträgen ergänzt oder auch komplett ersetzt werden. Dazu wird ein (vernünftiger!) Editor benötigt. Immer abwechselnd Titel und Autoren eintragen und die Anzahl der Hörspiele mit zählen. Speichern.
 
-Disk0 ist somit vorbereitet. Um die Texte in das EEPROM zu brennen, muss zunächst der Sketch **NOKO_EEPROM_Disk0.ino** auf den Arduino geladen werden. Der Datentransfer erfolgt plattformabhängig: 
+Disk0 ist somit vorbereitet. Um die Texte in das EEPROM zu brennen, muss zunächst der Sketch **NOKO_EEPROM_Disk0.ino** auf den Arduino geladen werden. Diese Datei muss, sofern die Anzahl der Hörspiele geändert wurde, in folgender Weise angepasst werden:
+```
+// Number of Stories
+const byte geschichten=40; // Max 95
+```  
+Darüber hinaus müssen die Spiellängen der einzelnen Hörspiele eingegeben werden:
+```
+// Length of stories - mm:ss
+const byte laenge[]={53,6, 45,6, 53,23,...
+```
+Jeweils zwei Zahlen Beschrieben die Spieldauer der Hörspiele. Die erste Zahl enthält die **Minuten**, die zweite die **Sekunden**. In der Datei sind bereits die Daten für die 40 vorausgewälten Hörspiele eingetragen.
+
+Der Datentransfer erfolgt plattformabhängig: 
 
 **Linux:**  
 
