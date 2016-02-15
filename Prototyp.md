@@ -84,7 +84,7 @@ Das 24LC256-EEPROM wird auch über den I2C-Bus angesteuert. Pin 1-3 legen die Ad
 * **Pin 7** an **GND**
 * **Pin 8** an **5V**
 
-Wurde das EEPROM vorher in *NOKO.ino* in der Zeile 
+Wurde das EEPROM vorher in *NOKO.ino* in der Zeile  
 ``` #define def_external_eeprom 1 // Using external EEPROM? ```  
 am Anfang mit ``` // ``` auskommentiert, können die Schrägstiche nun entfernt werden.
 
