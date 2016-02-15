@@ -39,7 +39,7 @@ Anschließend kann das Fenster geschlossen werden. Fertig.
 
 Dieser Abschnitt ist auch für den Endnutzer in der [Anleitung](https://github.com/NikolaiRadke/NOKO/blob/master/manual/NOKO_deutsch.pdf) beschrieben. 
 
-[James Sleeman](https://github.com/sleemanj) hat ein [kurzes Video](http://sparks.gogo.co.nz/jq650/index.html#sdcard) erstellt, um den chinesischen Kopiervorgang zu veranschaulichen.
+[James Sleeman](https://github.com/sleemanj) hat ein [kurzes Video](http://sparks.gogo.co.nz/jq6500/index.html) erstellt, um den chinesischen Kopiervorgang zu veranschaulichen.
 
 ###SD-Karte ist beschrieben. Und nun?
 Jetzt kommt die Karte in das MP3-Modul. Dann wird ein Prototyp erstellt, um NOKO auszuprobieren. Vorher allerdings braucht NOKO noch seine [Software](Software1).
