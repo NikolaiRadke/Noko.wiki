@@ -63,7 +63,8 @@ Zuletzt wird die eigentliche Software angepasst. Wurden die Hörspiele zuvor in 
 ``` #define def_stories 1         // Stories on SD card? ```  
 mit ` // ` auskommentiert, müssen diese Schrägstriche nun wieder entfernt werden.
 
-### Externes EEPROM
+
+## Externes EEPROM
 
 FOLGT IN KÜRZE
 
