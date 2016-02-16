@@ -91,8 +91,8 @@ am Anfang mit ``` // ``` auskommentiert, können die Schrägstiche nun entfernt 
 ### Radio (Optional)
 
 Zu guter Letzt kommt das Radio an die Reihe. Auch das wird über den I2C-Bus gesteuert. Zusätzlich benötigt es einen Pin am Arduino und, als Besonderheit, **3,3V Spannung**, die praktischer Weise ebenfalls vom Arduino bereit gestellt werden. Also aufpassen beim Anschließen:
-* **SDA** an **A4** (SDA)
-* **SCL** an **A5** (SCL)
+* **SDIO** an **A4** (SDA)
+* **SCLK** an **A5** (SCL)
 * **3,3V* an **3,3V**
 * **GND** an **GND**
 * **RST** an **D5**
