@@ -60,7 +60,7 @@ DIE LISTE IST NOCH NICHT VOLLSTÄNDIG!
 **1** AUX-Buchse, 3,5mm Klinke  
 
 ### Und natürlich...
-**1** Netzteil, 5V 1A mit USB-Kabel.
+- Netzteil, 5V 1A mit USB-Kabel.
 
 ...WIRD IN KÜRZE ERGÄNZT.
  
