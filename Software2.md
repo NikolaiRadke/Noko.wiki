@@ -105,6 +105,10 @@ Auch hier wird die eigentliche Software angepasst. Wurde das EEPROM zuvor in der
 ``` #define def_external_eeprom 1 // Using external EEPROM? ```  
 mit ` // ` auskommentiert, müssen diese Schrägstriche nun wieder entfernt werden.
 
+##Die Software ist fertig
+Nun kann *NOKO.ino* auf den Arduino aufgespielt werden. Der Bau kann beginnen! 
+Weiter geht es mit der [Bauanleitung](NOKO_Technik).
+
 
 ## Liste der Hörspiele
 
