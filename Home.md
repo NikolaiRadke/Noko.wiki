@@ -25,6 +25,6 @@ Einkaufsliste
 [NOKOs Software 1](Software1)  
 [Bauanleitung Prototyp](Prototyp)    
 [NOKOs Software 2](Software2)  
-Bauanleitung Technik  
+[Bauanleitung](NOKO_Technik)  
 Bauanleitung Monster  
 Fertig! 
