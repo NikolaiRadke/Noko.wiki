@@ -82,14 +82,16 @@ Analog zu den Hörspielen liegen die Daten in der Datei *Disk1*. Wer mag, kann m
   **1000-1999** 10 Zeichen für den ersten Teil des Nomens.  
   **2000-2999** 10 Zeichen für ein männliches Nomen.  
   **3000-3999** 10 Zeichen für ein weibliches Nomen.  
-*  **4000-9999** Für die Phrasen:  
-    Every phrase starts with Wusstest Du, dass... in German and Did you know that... in English. So each item has 3x20 characters.
 
-    10000-17999 are for the quotations:
-    Just 4x20 chars. NOKO pretends to be sophisticated.
+*  **4000-9999** für die Phrasen:  
+   Da jede Phrase mit "Wusstest Du schon beginnt", sind es hier **3x20** Zeichen.  
 
-    18000-20079 are for the poems:
-    Again 4x20. Try to be lyrical.
+*  **10000-17999** für die Zitate:  
+   NOKO tut intellektuell. Auf **4x20** Zeichen.  
+
+*  **18000-20079** für die Gedichte:  
+   Auch hier wieder **4x20** Zeichen. Seid lyrisch!
+
 
 
 
