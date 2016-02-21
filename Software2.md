@@ -72,7 +72,7 @@ Im 24LC256-EEPROM befinden sich Texte, die NOKO ab und an auf seinem Display aus
 
 * Schimpfwortgenerator mit 100 * 100 * 100 (männlich) + 100 (weiblich) = 2.000.000 Varianten.
 * 24 "Alle Kinder..."-Gedichte.
-* 100 "Wusstest Du schon, dass..."-Phrasen.
+* 100 *Wusstest Du schon, dass...*-Phrasen.
 * 100 Zitate. Leider ohne Quelle. Aus Platzgründen auf dem Display. Schande über mich.
 
 Analog zu den Hörspielen liegen die Daten in der Datei *Disk1*. Wer mag, kann meine Texte übernehmen oder einfach neue schreiben. Auch hier gilt: Disk1 ist eine einzige lange Zeichenkette, Leerzeichen müssen gesetzt werden, die Return-Taste ist tabu. Die einzelnen Blöcke befinden sich wie folgt in der Datei:
@@ -84,7 +84,7 @@ Analog zu den Hörspielen liegen die Daten in der Datei *Disk1*. Wer mag, kann m
   **3000-3999** 10 Zeichen für ein weibliches Nomen.  
 
 *  **4000-9999** für die Phrasen:  
-   Da jede Phrase mit "Wusstest Du schon beginnt", sind es hier **3x20** Zeichen.  
+   Da jede Phrase mit *Wusstest Du schon, dass...* beginnt, sind es hier **3x20** Zeichen.  
 
 *  **10000-17999** für die Zitate:  
    NOKO tut intellektuell. Auf **4x20** Zeichen.  
@@ -92,8 +92,7 @@ Analog zu den Hörspielen liegen die Daten in der Datei *Disk1*. Wer mag, kann m
 *  **18000-20079** für die Gedichte:  
    Auch hier wieder **4x20** Zeichen. Seid lyrisch!
 
-
-
+Wenn es weniger Elemente sein sollen, müssen entsprechend die Startadressen in *NOKO.ino* angepasst werden. Momentan benötigt der Schimpfwortgenerator 4000 Zeichen, daher ist die Phrasenadresse immer bei 4000. Die Adressen für Zitate und Gedichte müssen also in Zeile **99 und 100**  angepasst werden.
 
 
 ## Liste der Hörspiele
