@@ -27,9 +27,9 @@ const byte laenge[]={53,6, 45,6, 53,23,...
 ```
 Jeweils zwei Zahlen beschreiben die Spieldauer der Hörspiele. Die erste Zahl enthält die **Minuten**, die zweite die **Sekunden**. In der Datei sind bereits die Daten für die 40 vorausgewählten Hörspiele eingetragen.
 
-Der Datentransfer erfolgt plattformabhängig: 
+Der Datentransfer erfolgt plattformabhängig. Die Hilfsprogramme wurden für x86_64-Systeme kompilliert. der Quellcode ist im selben Verzeichnis zu finden.  
 
-**Linux:**  
+**Linux (64Bit):**  
 
 1. Ein Terminal öffnen.
 
@@ -68,7 +68,13 @@ mit ` // ` auskommentiert, müssen diese Schrägstriche nun wieder entfernt werd
 
 ## Externes EEPROM
 
-FOLGT IN KÜRZE
+Im 24LC256-EEPROM befinden sich Texte, die NOKO ab und an auf seinem Display ausgibt. Diese nehmen etwa 20kb von 32kb in Anspruch. Hier ist also noch Luft nach oben. NOKO kennst vier verschiedene Inhalte:
+* Schimpfwortgenerator mit 100 * 100 * 100 (männlich)+ 100 (weiblich) = 2.000.000 möglichen Varianten.
+* 24 "Alle Kinder..."-Gedichte.
+* 100 "Wusstest Du schon, dass..."-Phrasen.
+* 100 Zitate. Leider ohne Quelle. Aus Platzgründen auf dem Display. Schande über mich.
+
+
 
 ## Liste der Hörspiele
 
