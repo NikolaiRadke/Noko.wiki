@@ -4,7 +4,7 @@ Soll NOKO **Hörspiele** und ein **externes EEPROM** für weitere Textausgaben b
 **Hinweis:** Diese Schritte können auch zu einem späteren Zeitpunkt nachgeholt werden.
 
 ## Hörspiele
-Bis zu **95** Hörspiele können mit Titel- und Autorenbeschriebung sowie Spieldauer individuell ausgewählt und eingebunden werden. Mehr Kapazität hat das AH24C32-EEPROM auf der Platine der Echtzeituhr nicht. Wem das nicht reicht, kann weitere Hörspiele in den Ordner *MP3* kopieren und unter *Eigenes hören* (siehe Anleitung) hören. Dabei muss halt auf die korrekte Beschreibung dieser Hörspiele verzichtet werden.
+Bis zu **95** Hörspiele können mit Titel- und Autorenbeschreibung sowie Spieldauer individuell ausgewählt und eingebunden werden. Mehr Kapazität hat das AH24C32-EEPROM auf der Platine der Echtzeituhr nicht. Wem das nicht reicht, der kann weitere Hörspiele in den Ordner *MP3* kopieren und unter *Eigenes hören* (siehe Anleitung) hören. Dabei muss auf die korrekte Beschreibung dieser Hörspiele verzichtet werden.
 
 In diesem Repository sind die Texte für 40 vorgeschlagene Freeware-Hörspiele vorhanden, die, wie im Kapitel vorher vorgeschlagen, [hier](https://drive.google.com/folderview?id=0B0AV3RXmniqqaHRnMm5xd2pjTXc&usp=drive_web) heruntergeladen werden können. Wer sich mit dieser ganz erlesenen Auswahl der Hörspiele zufrieden gibt, braucht nichts weiter zu verändern. Eine Liste der vorgeschlagenen Hörspiele befindet sich am Ende dieses Kapitels.  
 
@@ -13,7 +13,7 @@ Die Angaben zu den Hörspielen sind als **2x20** Zeichen-Blöcke in der Datei **
 ### Disk0, NOKO_EEPROM_Disk0.ino und write_Disk0
 Jedem Hörspiel stehen nun 20 Zeichen für den **Titel** und weitere 20 Zeichen für den **Autoren** zur Verfügung. Es müssen genau 20 sein, nicht benötigte Zeichen werden durch Leerzeichen ersetzt. Nach den 20 Zeichen folgt sogleich der nächste Eintrag, ohne Return. Die Datei ist sozusagen eine einzige lange Zeichenkette. 
 
-Die Datei kann nun mit weiteren Einträgen ergänzt oder auch komplett ersetzt werden. Dazu wird ein (vernünftiger!) Editor benötigt. Immer abwechselnd Titel und Autoren eintragen und die Anzahl der Hörspiele mit zählen. Speichern.
+Die Datei kann nun mit weiteren Einträgen ergänzt oder auch komplett ersetzt werden. Dazu wird ein (vernünftiger!) Editor benötigt. Immer abwechselnd Titel und Autoren eintragen und die Anzahl der Hörspiele mitzählen. Speichern.
 
 Disk0 ist somit vorbereitet. Um die Texte in das EEPROM zu brennen, muss zunächst der Sketch **NOKO_EEPROM_Disk0.ino** auf den Arduino geladen werden. Diese Datei muss, sofern die Anzahl der Hörspiele geändert wurde, in folgender Weise angepasst werden:
 ```
@@ -98,7 +98,7 @@ Wenn es weniger Elemente sein sollen, müssen entsprechend die Startadressen in 
 
 Um die Texte auf das EEPROM zu brennen, wird analog zu den Hörspielen vorgegangen, siehe oben. Der passende Skech ist **NOKO_Disk1.ino**, Das Kommando für die Hilfsprogramme heißt entsprechend  
 ` ./write_Disk1 > ttyUSB0` bzw. `write_Disk1 > COM1`.  
-Das brennen dauert ca. 20 Minuten. Geduld. EEPROMs sind langsam.  
+Das Brennen dauert ca. 20 Minuten. Geduld. EEPROMs sind langsam.  
 
 ###NOKO.ino
 Auch hier wird die eigentliche Software angepasst. Wurde das EEPROM zuvor in der Zeile  
