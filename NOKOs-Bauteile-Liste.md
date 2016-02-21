@@ -26,8 +26,8 @@ DIE LISTE IST NOCH NICHT VOLLSTÄNDIG!
 **4** Taster, flach und breit!  
 **1** LED, Farbe beliebig  
 **1** Elko 220µ  
-**4** Elko 100µ  
-**1** C 0,01µ  
+**3** Elko 100µ  
+**2** C 0,1µ  
 **1** R 4,7k  
 **3** R 2,2k  
 **1** R 1k  
