@@ -94,11 +94,17 @@ Analog zu den Hörspielen liegen die Daten in der Datei *Disk1*. Wer mag, kann m
 *  **18000-20079** für die Gedichte:  
    Auch hier wieder **4x20** Zeichen. Seid lyrisch!
 
-Wenn es weniger Elemente sein sollen, müssen entsprechend die Startadressen in *NOKO.ino* angepasst werden. Momentan benötigt der Schimpfwortgenerator 4000 Zeichen, daher ist die Phrasenadresse immer bei 4000. Die Adressen für Zitate und Gedichte müssen also in Zeile **99 und 100**  angepasst werden.
+Wenn es weniger Elemente sein sollen, müssen entsprechend die Startadressen in *NOKO.ino* angepasst werden. Momentan benötigt der Schimpfwortgenerator 4000 Zeichen, daher ist die Phrasenadresse immer bei 4000. Die Adressen für Zitate und Gedichte müssen also in Zeile **95 und 96** angepasst werden.
 
-Um die Texte auf das EEPROM zu brennen, wird analog zu den Hörspielen vorgegangen, siehe oben. Der passende Skech ist *NOKO_Disk1.ino*, Das Kommando für die Hilfsprogramme heißt entsprechend  
+Um die Texte auf das EEPROM zu brennen, wird analog zu den Hörspielen vorgegangen, siehe oben. Der passende Skech ist **NOKO_Disk1.ino**, Das Kommando für die Hilfsprogramme heißt entsprechend  
 ` ./write_Disk1 > ttyUSB0` bzw. `write_Disk1 > COM1`.  
 Das brennen dauert ca. 20 Minuten. Geduld. EEPROMs sind langsam.  
+
+###NOKO.ino
+Auch hier wird die eigentliche Software angepasst. Wurde das EEPROM zuvor in der Zeile  
+``` #define def_external_eeprom 1 // Using external EEPROM? ```  
+mit ` // ` auskommentiert, müssen diese Schrägstriche nun wieder entfernt werden.
+
 
 ## Liste der Hörspiele
 
