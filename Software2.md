@@ -69,10 +69,28 @@ mit ` // ` auskommentiert, müssen diese Schrägstriche nun wieder entfernt werd
 ## Externes EEPROM
 
 Im 24LC256-EEPROM befinden sich Texte, die NOKO ab und an auf seinem Display ausgibt. Diese nehmen etwa 20kb von 32kb in Anspruch. Hier ist also noch Luft nach oben. NOKO kennst vier verschiedene Inhalte:
-* Schimpfwortgenerator mit 100 * 100 * 100 (männlich)+ 100 (weiblich) = 2.000.000 möglichen Varianten.
+
+* Schimpfwortgenerator mit 100 * 100 * 100 (männlich) + 100 (weiblich) = 2.000.000 Varianten.
 * 24 "Alle Kinder..."-Gedichte.
 * 100 "Wusstest Du schon, dass..."-Phrasen.
 * 100 Zitate. Leider ohne Quelle. Aus Platzgründen auf dem Display. Schande über mich.
+
+Analog zu den Hörspielen liegen die Daten in der Datei *Disk1*. Wer mag, kann meine Texte übernehmen oder einfach neue schreiben. Auch hier gilt: Disk1 ist eine einzige lange Zeichenkette, Leerzeichen müssen gesetzt werden, die Return-Taste ist tabu. Die einzelnen Blöcke befinden sich wie folgt in der Datei:
+
+* **0000-3999** für den Schimpfwortgenerator:  
+  **0000-0999** 10 Zeichen für ein Adjektiv. Ist es männlich, wird ein "r" angehängt.  
+  **1000-1999** 10 Zeichen für den ersten Teil des Nomens.  
+  **2000-2999** 10 Zeichen für ein männliches Nomen.  
+  **3000-3999** 10 Zeichen für ein weibliches Nomen.  
+*  **4000-9999** Für die Phrasen:  
+    Every phrase starts with Wusstest Du, dass... in German and Did you know that... in English. So each item has 3x20 characters.
+
+    10000-17999 are for the quotations:
+    Just 4x20 chars. NOKO pretends to be sophisticated.
+
+    18000-20079 are for the poems:
+    Again 4x20. Try to be lyrical.
+
 
 
 
