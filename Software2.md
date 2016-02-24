@@ -123,7 +123,7 @@ Diese Hörspiele sind Freeware und können frei in meinem [Google Drive](https:/
 |115.mp3 | Tatort | Calibra |
 |116.mp3 | Tatort | Currykill |
 |117.mp3 | Tatort | Dancing Queen |
-|118.mp3 | Tatort | Das gruene Zimmer |
+|118.mp3 | Tatort | Das grüne Zimmer |
 |119.mp3 | Tatort | Die Katze des Libanesen |
 |120.mp3 | Tatort | Exit |
 |121.mp3 | Tatort | Geisterstunde |
@@ -154,6 +154,6 @@ Diese Hörspiele sind Freeware und können frei in meinem [Google Drive](https:/
 |146.mp3 | Rainer Schildberger | Ich bin Du |
 |147.mp3 | Rainer Schildberger | Nervenkostüm |
 |148.mp3 | Richard Faber | Dracula und der Nerd |
-|149.mp3 | Schroeppel/Karau | Conan Baby |
-|150.mp3 | Stefan Ripplinger | Die Graeber leeren sich |
-|151.mp3 | Stuart Kummer | 300% und die Scheisse mit dem Schulgarten |
+|149.mp3 | Schröppel/Karau | Conan Baby |
+|150.mp3 | Stefan Ripplinger | Die Gräber leeren sich |
+|151.mp3 | Stuart Kummer | 300% und die Scheiße mit dem Schulgarten |
