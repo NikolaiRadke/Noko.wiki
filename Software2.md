@@ -71,7 +71,7 @@ mit ` // ` auskommentiert, müssen diese Schrägstriche nun wieder entfernt werd
 Im 24LC256-EEPROM befinden sich Texte, die NOKO ab und an auf seinem Display ausgibt. Diese nehmen etwa 20kb von 32kb in Anspruch. Hier ist also noch Luft nach oben. NOKO kennst vier verschiedene Inhalte:
 
 * Schimpfwortgenerator mit 100 * 100 * 100 (männlich) + 100 (weiblich) = 2.000.000 Varianten.
-* 26 "Alle Kinder..."-Gedichte (von A-Z).
+* 26 *Alle Kinder...*-Gedichte (von A-Z).
 * 100 *Wusstest Du schon, dass...*-Phrasen.
 * 100 Zitate. Leider ohne Quelle. Aus Platzgründen auf dem Display. Schande über mich.
 
