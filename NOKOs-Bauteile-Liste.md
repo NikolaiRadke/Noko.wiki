@@ -41,11 +41,10 @@ DIE LISTE IST NOCH NICHT VOLLSTÄNDIG!
 **1** Printrelais ST3 001 H5W  
 **1** Poti 100k logarithmisch mit Schalter  
 **1** Elko 220µ  
-**1** Elko 47µ  
-**6** Elko 1µ  
-**1** C 0,22µ  
+**3** Elko 0,47µ   
 **1** C 0,01µ  
 **1** R 10k  
+**7** R 2,7k
 
 ### Lademodul
 
