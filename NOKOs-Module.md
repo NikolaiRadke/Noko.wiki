@@ -74,6 +74,8 @@ Die meisten Module laufen mit 5V. Der Arduino und der Verstärker benötigen jed
 
 Dieses Modul kostet ebenfalls ab **1€**.
 
+**ACHTUNG! DIESES MODUL NICHT VERWENDEN! ES FUNKTIONIERT NICHT! ERSATZ FOLGT IN KÜRZE**
+
 ### Verstärker
 
 FOTO FOLGT IN KÜRZE.
