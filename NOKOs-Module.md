@@ -22,7 +22,7 @@ Für dieses Wiki gilt: **Es sind keine Programmierkenntnisse nötig**. Die Kompi
 
 Das Display dient der Bedienung, als Uhr und auch als Lichtquelle. Verwendet wird ein 20x4-zeiliges LC-Display mit einem Adapter zur seriellen Kommunikation über den I2C-Bus. Diese Displays sind bereits ab **6,50€** mit aufgelötetem Adapter in den Farben Schwarz auf Gelb, Blau auf Weiß und seltener Schwarz auf Weiß zu haben. 
 
-Zur Programmierung verwende ich die Library von [F Malpartida](https://bitbucket.org/fmalpartida/new-liquidcrystal/wiki/Home).
+Zur Programmierung verwende ich die Library von [F. Malpartida](https://bitbucket.org/fmalpartida/new-liquidcrystal/wiki/Home).
 
 ### Echtzeituhr DS3231
 
