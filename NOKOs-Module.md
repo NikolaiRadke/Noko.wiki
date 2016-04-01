@@ -70,10 +70,7 @@ NOKOs Akku wird über dieses Lademodul mit **5V, 1A** aufgeladen. Der USB-Anschl
 
 ![NOKO Stepup](http://www.nikolairadke.de/NOKO/step_up.png)
 
-
-**ACHTUNG! DAS MODUL AUF DIESEM FOTO NICHT VERWENDEN! ES FUNKTIONIERT NICHT! ERSATZ FOLGT IN KÜRZE!**
-
-Die meisten Module laufen mit 5V. Der Arduino und der Verstärker benötigen jedoch etwa **6,2V**. Die Spannung aus dem Akku wird mit Hilfe dieses Spannungswandlers auf 6,2V erhöht und stellt bis zu **2A** bereit. Das genügt, um auch hohe Lastspitzen zu stemmen. 5V und 3,3V stellt der Spannungswandler im Arduino bereit. 
+Die meisten Module laufen mit 5V. Der Arduino und der Verstärker benötigen jedoch etwa **6,2V**. Die Spannung aus dem Akku wird mit Hilfe dieses XL6009-Spannungswandlers auf 6,2V erhöht und stellt bis zu **3** bereit. Das genügt, um auch hohe Lastspitzen zu stemmen. 5V und 3,3V stellt der Spannungswandler im Arduino bereit. 
 
 Dieses Modul kostet ebenfalls ab **1€**.
 
