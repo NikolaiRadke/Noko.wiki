@@ -76,7 +76,7 @@ Dieses Modul kostet ebenfalls ca. **1€**.
 
 ### Verstärker
 
-FOTO FOLGT IN KÜRZE.
+![NOKO Verstaerker](http://www.nikolairadke.de/NOKO/verstaerker.png)
 
 Ein leidiges Thema. So viele habe ich getestet. Angefangen mit einem altbewährten LM386. Der lieferte zu wenig Leistung und zu viele Einstreuungen. Dann kam ein Selbstbauverstärker mit TDA7052. Der war laut genug, hatte aber ähnliche Probleme mit Störgeräuschen. Als nächstes wurde ein Verstärker mit TDA7052a gebaut. Der war gut. Aber leider nur Mono - und zu schwach, da ich ihn (aus purer Unwissenheit) nur mit 5V betrieb. Nr. 4 war ein PAM8304-Verstärker, sehr günstig, guter Klang, kräftig, keine Nebengeräusche... aber in seiner Eigenschaft als Klasse D Digitalverstärker eine enorme Störquelle für den Radioempfang, der im dritten NOKO nur eingeschränkt möglich ist. Leider habe ich bis heute keinen geeigneten Verstärker als fertiges Modul gefunden.
 
