@@ -14,7 +14,7 @@ DIE LISTE IST NOCH NICHT VOLLSTÄNDIG!
 - Step Up-Modul XL6009 3A  
 - USB-Hub, klein, mit kabelgebundenen Ports  
 - microSD-Karte, min. 2GB  
-- 2 Lautsprecher 4Ohm, rechteckig, 20x40x7,5mm  
+- 2 Lautsprecher 8Ohm, rechteckig, ca. 20x40x7,5mm  
 - (optional) Radio Si4703 
 - (optional) EEPROM 24LC256  
 
