@@ -1,1 +1,1 @@
-Das Wiki wird derzeit noch erstellt und erweitert. Sobald es etwas wärmer und die Werkstatt beheizbar ist, wird der nächste NOKO gebaut und reichlich fotografiert, um das Wiki fertig zu stellen. Geduld. NOKO hat dich lieb.
+Das Wiki wird derzeit noch erstellt und erweitert. Die einfach(er) zu bauende NOKO-für-alle-Variante (der Vierte, den ich baute) ist beinahe fertig und wird zur Zeit getestet. Danach wird das WIKI weiter fortgesetzt. Bitte Geduld. NOKO hat Euch lieb.
