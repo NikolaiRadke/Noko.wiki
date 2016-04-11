@@ -20,46 +20,48 @@ DIE LISTE IST NOCH NICHT VOLLSTÄNDIG!
 
 ### NOKO
 
-**1** Lochstreifenplatine 160x100mm, 2,54mm Rastermass  
-**1** Hartpapierplatine ohne Kupferauflage, ca. 100x50mm (als Schutz für die Lautsprecher)  
+**2** Lochstreifenplatinen 160x100mm, 2,54mm Rastermass  
+**2** Hartpapierplatine ohne Kupferauflage, ca. 40x20mm (als Schutz für die Lautsprecher)  
 **2** Micro-USB-Kabel mit Winkel rechts (Stecker sind schwer zu löten)  
 **4** Taster, flach und breit!  
 **1** LED, Farbe beliebig - oder 3 Taster und eine Taster-LED für die Nase (empfohlen)   
 **1** Elko 220µ  
-**3** Elko 100µ  
-**2** C 0,1µ  
+**5** Elko 100µ  
+**1** C 0,1µ  
 **1** R 4,7k  
 **3** R 2,2k  
-**1** R 1k  
-**1** R 300 (LED-Vorwiderstand)  
-**1** L4940V5 Spannungsregulator
-
+**2** R 1k  
+**1** R 330 (LED-Vorwiderstand)   
+**1** L4940V5 Spannungsregulator  
+**2** Stiftbuchse mit Stecker, 16-polig  
+**1** Stiftbuchse mit Stecker, 10-polig  
+**1** Flachbandkabel 16-polig, ca. 0,5m  
+**1** Flachbandkabel 10-polig, ca. 0,5m  
+**1** Kabel mit Abschirmung, 2-polig, 0,5m   
+**+** Schaltlitze in diversen Farben, 0,22mm², ggf. starres Kabel für feste Brücken  
+  
 ### Verstärker
-
+  
 **1** TDA7053a DIP (kein Sockel!)
+**2** Lautsprecher 8Ohm, 40x20mmm
 **1** MOSFET IRF5305  
 **1** Printrelais ST3 001 H5W  
 **1** Poti 470k logarithmisch mit Schalter  
-**1** Elko 220µ  
-**3** Elko 0,47µ   
-**1** C 0,01µ  
-**1** R 10k  
-**7** R 2,7k
-
-### Lademodul
-
-**1** Elko 1000µ  
-**1** C 0,01µ  
-**1** R 1k
+**1** Elko 220µ
+**7** Elko 1µ 
+**3** C 0,47µ   
+**1** C 0,1µ
+**1** R1 100k
+**1** R 10k
+**1** R 2,7k  
 
 ### Weitere Bauteile
 **2** Abdeckungen für die Lautsprecher, Lochplatine  
 **1** Potiknopf, schlicht oder extravagant  
-**1** USB-Port, evtl. recycled vom USB-Hub  
-**1** AUX-Buchse, 3,5mm Klinke  
+**1** USB-Buchse, evtl. recycled vom USB-Hub, isoliert, mit Anschlusskabel
+**1** AUX-Buchse, 3,5mm Klinke, isoliert, mit Anschlusskabel
 
 ### Und natürlich...
 - Netzteil, 5V 1A mit USB-Kabel.
 
-...WIRD IN KÜRZE ERGÄNZT.
  
