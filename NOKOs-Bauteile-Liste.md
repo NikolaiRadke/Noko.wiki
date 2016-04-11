@@ -11,20 +11,20 @@ DIE LISTE IST NOCH NICHT VOLLSTÄNDIG!
 - Ultraschallsensor HC-SR04  
 - Akku 1800mAh, 81x50x4mm  
 - Lademodul TP4056  
-- Step Up-Modul XL6009 3A  
+- Step Up-Modul MP3608, 2A  
 - USB-Hub, klein, mit kabelgebundenen Ports  
 - microSD-Karte, min. 2GB  
-- 2 Lautsprecher 8Ohm, rechteckig, ca. 20x40x7,5mm  
+- 2 Lautsprecher 8Ohm, rechteckig, ca. 20x40mm  
 - (optional) Radio Si4703 
 - (optional) EEPROM 24LC256  
 
 ### NOKO
 
-**1** Lochstreifenplatine 160x100mm, 2,54mm Rastermaß  
+**1** Lochstreifenplatine 160x100mm, 2,54mm Rastermass  
 **1** Hartpapierplatine ohne Kupferauflage, ca. 100x50mm (als Schutz für die Lautsprecher)  
 **2** Micro-USB-Kabel mit Winkel rechts (Stecker sind schwer zu löten)  
 **4** Taster, flach und breit!  
-**1** LED, Farbe beliebig  
+**1** LED, Farbe beliebig - oder 3 Taster und eine Taster-LED für die Nase (empfohlen)   
 **1** Elko 220µ  
 **3** Elko 100µ  
 **2** C 0,1µ  
@@ -36,10 +36,10 @@ DIE LISTE IST NOCH NICHT VOLLSTÄNDIG!
 
 ### Verstärker
 
-**1** TDA7053a DIP  
+**1** TDA7053a DIP (kein Sockel!)
 **1** MOSFET IRF5305  
 **1** Printrelais ST3 001 H5W  
-**1** Poti 100k logarithmisch mit Schalter  
+**1** Poti 470k logarithmisch mit Schalter  
 **1** Elko 220µ  
 **3** Elko 0,47µ   
 **1** C 0,01µ  
