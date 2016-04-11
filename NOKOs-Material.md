@@ -7,14 +7,16 @@ All die Module und Komponenten brauchen ein Gehäuse, welches natürlich noch in
 
 Nach sorgfältiger Betrachtung verschiedener Gehäuse fiel die Entscheidung auf eine **Plastikbrotdose** aus dem 1€-Laden meines Vertrauens. Stabil, leicht zu bearbeiten, ideale Maße mit **170x131x34mm** und für (Trommelwirbel) **1€** sehr günstig.
 
-In dieses Gehäuse werden nun in die untere Schale die NOKO-Platine und das Lademodul eingebaut. In die obere Schale kommt die Schnittstelleneinheit, die mit einem Flachbandkabel mit der NOKO-Platine verbunden wird. 
+In dieses Gehäuse werden nun in die untere Schale die NOKO-Platine und der Akku eingebaut. In die obere Schale kommt die obere Platine, die mit einem Flachbandkabel mit der NOKO-Platine verbunden wird. USB, AUX und das Potentiometer werden über ein selbstgefertigtes Kabel fest mit der oberen und gesteckt mit der unteren Platine verbunden. Dadurch lässt sich die untere Platine jederzeit leicht entnehmen.  
 
 Für den Einbau werden folgende Dinge benötigt:  
 * **10-20** kurze Kabelbinder  
 * **13** M3-Senkkopf-Schrauben, diverse Längen  
-* **30** M3-Muttern (die meisten als Abstandhalter)
-* Evtl. Klebeklettband  
-* Schrumpfschlauch, verschiedene Durchmesser
+* **30** M3-Muttern (die meisten als Abstandhalter)  
+* Evtl. Klebeklettband   
+* Evtl. 1 Kabelschelle  
+* Schrumpfschlauch, verschiedene Durchmesser  
+* Starke Nerven  
 
 ## Material zum Nähen   
 ![NOKO Stoff](http://www.nikolairadke.de/NOKO/stoff.png)
