@@ -1,7 +1,5 @@
 # Benötigtes Material
 
-DIE LISTE IST NOCH NICHT VOLLSTÄNDIG!  
-
 All die Module und Komponenten brauchen ein Gehäuse, welches natürlich noch in einen Monster-Bezug eingesetzt wird. Die verwendeten Materialien werden nun hier vorgestellt. Die Farben sind natürlich individuell wählbar. Es liegt im Gusto des Schöpfers, ob NOKO ein, zwei oder drei Augen, einen Schwanz, Zähne oder Flecken bekommen soll.
 
 ## Gehäuse
@@ -12,11 +10,11 @@ Nach sorgfältiger Betrachtung verschiedener Gehäuse fiel die Entscheidung auf 
 In dieses Gehäuse werden nun in die untere Schale die NOKO-Platine und das Lademodul eingebaut. In die obere Schale kommt die Schnittstelleneinheit, die mit einem Flachbandkabel mit der NOKO-Platine verbunden wird. 
 
 Für den Einbau werden folgende Dinge benötigt:  
-* **6** kurze Kabelbinder  
-* **8** M3-Senkkopf-Schrauben  
-* **12** M3-Muttern  
-* Montageband  
-* Schrumpfschlauch - alternativ Isolierband
+* **10-20** kurze Kabelbinder  
+* **13** M3-Senkkopf-Schrauben, diverse Längen  
+* **30** M3-Muttern (die meisten als Abstandhalter)
+* Evtl. Klebeklettband  
+* Schrumpfschlauch, verschiedene Durchmesser
 
 ## Material zum Nähen   
 ![NOKO Stoff](http://www.nikolairadke.de/NOKO/stoff.png)
