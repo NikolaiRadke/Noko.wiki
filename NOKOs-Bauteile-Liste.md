@@ -43,7 +43,6 @@ DIE LISTE IST NOCH NICHT VOLLSTÄNDIG!
 ### Verstärker
   
 **1** TDA7053a DIP (kein Sockel!)
-**2** Lautsprecher 8Ohm, 40x20mmm
 **1** MOSFET IRF5305  
 **1** Printrelais ST3 001 H5W  
 **1** Poti 470k logarithmisch mit Schalter  
