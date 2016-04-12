@@ -69,3 +69,5 @@ Klebe(klett)band
 Schrumpfschlauch  
 Kabelbinder, kurz  
 Kaffee und starke Nerven  
+
+Alles zur Hand? Nein? Macht nichts, denn Angefangen wird mit [Optiboot auf dem Nano](Optiboot).
