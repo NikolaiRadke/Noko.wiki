@@ -6,10 +6,10 @@ NOKOs Innenleben ist wenig attraktiv. Wichtig ist nur, dass es stabil und (so gu
 
 ![Innenleben](http://www.nikolairadke.de/NOKO/innenleben.png)  
 
-Gehäuse:
+Gehäuse:  
 ![Gehäuse](http://www.nikolairadke.de/NOKO/zeichnung_gehaeuse.png);  
 
 
-Grundplatine:
+Grundplatine:  
 ![Mainboard](http://www.nikolairadke.de/NOKO/noko_raw_wiki.png)  
 [Vergrößern](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_raw.png)
