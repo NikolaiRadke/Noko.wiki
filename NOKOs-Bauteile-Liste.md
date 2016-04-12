@@ -42,23 +42,23 @@ DIE LISTE IST NOCH NICHT VOLLSTÄNDIG!
   
 ### Verstärker
   
-**1** TDA7053a DIP (kein Sockel!)
+**1** TDA7053a DIP (kein Sockel!)  
 **1** MOSFET IRF5305  
 **1** Printrelais ST3 001 H5W  
 **1** Poti 470k logarithmisch mit Schalter  
-**1** Elko 220µ
-**7** Elko 1µ 
+**1** Elko 220µ  
+**7** Elko 1µ   
 **3** C 0,47µ   
-**1** C 0,1µ
-**1** R1 100k
-**1** R 10k
-**1** R 2,7k  
+**1** C 0,1µ  
+**1** R1 100k  
+**1** R 10k  
+**1** R 2,7k   
 
 ### Weitere Bauteile
 **2** Abdeckungen für die Lautsprecher, Lochplatine  
 **1** Potiknopf, schlicht oder extravagant  
-**1** USB-Buchse, evtl. recycled vom USB-Hub, isoliert, mit Anschlusskabel
-**1** AUX-Buchse, 3,5mm Klinke, isoliert, mit Anschlusskabel
+**1** USB-Buchse, evtl. recycled vom USB-Hub, isoliert, mit Anschlusskabel  
+**1** AUX-Buchse, 3,5mm Klinke, isoliert, mit Anschlusskabel  
 
 ### Und natürlich...
 - Netzteil, 5V 1A mit USB-Kabel.
