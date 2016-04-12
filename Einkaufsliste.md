@@ -1,5 +1,7 @@
 #Einkaufsliste
 
+Gibt es auch zum [Runterladen](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_Einkaufsliste.pdf)
+
 ###Technik
 
 **1** Arduino Nano  
