@@ -15,5 +15,6 @@
 [Bauanleitung Prototyp](Prototyp)    
 [NOKOs Software 2](Software2)    
 [Bauanleitung Technik](NOKO_Technik)    
+[Teil 1: Gehäuse](1_Gehaeuse)  
 Bauanleitung Monster  
 Fertig! 
