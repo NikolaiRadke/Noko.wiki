@@ -3,7 +3,7 @@
 ##Teil 1: Gehäuse
 
 Gehäuse:  
-![Gehäuse](http://www.nikolairadke.de/NOKO/zeichnung_gehaeuse.png);  
+![Gehäuse](http://www.nikolairadke.de/NOKO/schema_gehaeuse.png);  
 
 
 Grundplatine:  
