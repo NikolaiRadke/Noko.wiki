@@ -6,6 +6,8 @@ NOKOs Innenleben ist wenig attraktiv. Wichtig ist nur, dass es stabil und (so gu
 
 ![Innenleben](http://www.nikolairadke.de/NOKO/innenleben.png)  
 
+Oben befindet sich zunächst die LED-Tasterkombination, links und rechts daneben die beiden Lautsprecher. Unter der LED ist ein Klebestreifen, um das durchscheinen der LED auf der Platine der Echtzeituhr zu verhindern, die sich darunter befindet. Das wäre renitent. Zwischen den Boxen befindet sich der Ultraschallsensor mit seinen beiden "Augen". Deutlich erkennbar ist auch die Platine, auf der er angebracht wurde. Im Unteren Drittel ist schließlich das Display, bis zur endgültigen Fertigstellung des NOKOs mit einer professionellen Tesafilm-Schutzfolienkombination. Darunter ist der Bauchtaster. Links und rechts gehen die Taster für NOKOs Arme ab. Unten rechts schließlich befinden sich der USB-Port und der AUX-Anschluss.  
+
 Gehäuse:  
 ![Gehäuse](http://www.nikolairadke.de/NOKO/zeichnung_gehaeuse.png);  
 
