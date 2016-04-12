@@ -1,7 +1,5 @@
 #Liste der elektronischen Bauteile
 
-DIE LISTE IST NOCH NICHT VOLLSTÄNDIG!
-
 ### Module
 
 - Arduino Nano 
@@ -51,7 +49,7 @@ DIE LISTE IST NOCH NICHT VOLLSTÄNDIG!
 **3** C 0,47µ   
 **1** C 0,1µ  
 **1** R1 100k  
-**1** R 10k  
+**2** R 10k  
 **1** R 2,7k   
 
 ### Weitere Bauteile
