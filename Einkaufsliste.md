@@ -1,4 +1,7 @@
-**Technik**  
+#Einkaufsliste
+
+###Technik
+
 **1** Arduino Nano  
 **1** Serielles (I2C) LC-Display, 20x04 Zeilen  
 **1** Echtzeituhr DS3231 mit EEPROM AH24C32  
