@@ -47,3 +47,25 @@ Gibt es auch zum [Runterladen](https://github.com/NikolaiRadke/NOKO/blob/master/
 **2** Stiftbuchsen mit Stecker, 16-polig  
 **1** Stiftbuchse mit Stecker, 10-polig  
 **1** Kabel mit Abschirmung, ca. 0,5m  
+
+###Hülle
+
+**1** Gehäuse ca. 170x131x34mm  
+**1** Fleecestoff Meterware, ca. 40cm
+**2** Filzplatten 170x131x5mm  
+**1** Filzstoff weiß (Augen, Zähne)  
+**1** Filzstoff farbig (Nase)  
+**1** Packung Füllwatte  
+**1** Rolle Nähgarn  
+**1** Tube Textilkleber  
+**1** (Optional) Reißverschluss, 26cm, nicht teilbar  
+
+###Weiteres
+**1** Netzteil, USB, 5V 1A  
+**13** M3 Senkkopf-Schrauben, diverse Längen  
+**30** M3 Muttern  
+Klebe(klett)band  
+1 Kabelschelle  
+Schrumpfschlauch  
+Kabelbinder, kurz  
+Kaffee und starke Nerven  
