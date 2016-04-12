@@ -8,7 +8,7 @@
 [Benötige Module](NOKOs-Module)  
 [Liste der elekt. Bauteile](NOKOs-Bauteile-Liste)  
 [Benötigtes Material](NOKOs-Material)  
-[Einkaufsliste](Einkaufsliste)
+[Einkaufsliste](Einkaufsliste)  
 [Optiboot auf dem Nano](Optiboot)  
 [MP3s und SD-Karte](SDKarte)  
 [NOKOs Software 1](Software1)  
