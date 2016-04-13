@@ -25,4 +25,6 @@ Bevor die Bestückung beginnen kann, müssen nun noch die **Unterbrechungen** mi
 
 ###Bestückung der Platine
 
-Werden alle Komponenten hinzugefüg
+* **Ultraschallsensor:** Den Sensor in die Platine einlassen, er sollte ja dank der Aussparungen passgenau sitzen. Fest verbunden wird er mit zwei abisolierten **Kupferdrähten**, die durch die vorgegebenen Löcher auf der Sensorplatine und durch durch Löcher in der eigentlichen Platine geführt und **zusammengedreht** werden. Anschließend kürzen und umbiegen. Dabei natürlich darauf achten, dass keine Leiterbahn berührt wird, die genutzt wird. Dazu wurden vorab Unterbrechungen gemacht. Der Sensor hält nun bombenfest.
+
+* **Echtzeituhr** 
