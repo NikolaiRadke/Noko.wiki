@@ -27,5 +27,6 @@ Zunächst einmal empfehle ich, alle relevanten Teile auf einem Steckbrett zusamm
 [NOKOs Software 2](Software2)  
 [Bauanleitung](NOKO_Technik)  
 [Teil 1: Gehäuse](1_Gehaeuse)  
+[Teil 2: Obere Platine](1_Obere_Platine)  
 Bauanleitung Monster  
 Fertig! 
