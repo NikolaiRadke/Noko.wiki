@@ -6,7 +6,7 @@ WIRD GERADE ERSTELLT!
 
 Diese Platine beherbergt, mit Ausnahme des Potis, die Benutzerschnittstellen sowie einige aus Platzgründen ausgelagerte Komponenten, als da wären die **Echtzeituhr** und das optionale **EEPROM**. 
 
-Als Schnittstellen sind dort der **Ultraschallsensor**, die **(Taster-)LED**, das **Display** sowie die Anschlüsse für die weiteren **Taster** untergebracht. Verbunden wird diese Platine mit der Hauptplatine in der unteren Gehäuseschale über ein Flachbandkabel, dass oben einen **16-poligen Sockel** benötigt. Von dem gehen zudem die Leitungen für **USB** und **AUX** nach unten.
+Als Schnittstellen sind dort der **Ultraschallsensor**, die **(Taster-)LED**, das **Display** sowie die Anschlüsse für die weiteren **Taster** untergebracht. Verbunden wird diese Platine mit der Hauptplatine in der unteren Gehäuseschale über ein Flachbandkabel mit **Stecker S1**, dass oben einen **16-poligen Sockel** benötigt. Von dem gehen zudem die Leitungen für **USB** und **AUX** nach unten.
 
 Eingebaut soll das ganze einmal ungefähr so aussehen:  
 ![Obere Platine](http://www.nikolairadke.de/NOKO/obere_platine.png)  
@@ -36,7 +36,7 @@ Mit der Batterie nach oben wird die Platine mit der Echtzeituhr und dem kleinere
 * **EEPROM**  
 Das IC wird auf die Platine gesteckt und kann mit jedem Bein verlötet werden. Dabei wird die untere Reihe mit einer Brücke versehen, da alle vier Pins auf **GND** gezogen werden. Neben dem eigentlichen Ground wird somit die Adresse im I2C-Bus definiert.
 
-* **Wannensteckerbuchse**  
+* **Wannensteckerbuchse S1**  
 Hier werden ebenfalls alle Pins mit der Platine verlötet.  
 
 ###Beschaltung
