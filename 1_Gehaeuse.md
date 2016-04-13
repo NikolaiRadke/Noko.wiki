@@ -12,8 +12,15 @@ Da das Gehäuse später mit einer 5mm dicken Filzplatte beklebt wird, muss die L
 * **Lautsprecher**  
 Die Aussparungen für die Lautsprecher müssen einige Millimeter kürzer und schmaler sein, damit die 20x40-Lautsprecher gut hineinpassen. Die Ränder werden danach mit Silikon verklebt, damit sie nicht verrutschen oder Fremdkörper ins innere des Gehäuses gelangen.  
 
-* **Ultraschallsensor**
-Kreisrund und passend - mit einem Kegelbohrer immer wieder nachbohren, bis sie mit nicht zu viel Spannung sitzen. Da der Sensor eh auf einer darunter liegenden Platine angebracht wird, die dann an die Unterseite des Deckels geschraubt wird, sollen die passenden Löcher auch hier eher Fussel verhindern.  
+* **Ultraschallsensor**  
+Kreisrund und passend - mit einem Kegelbohrer immer wieder nachbohren, bis sie mit nicht zu viel Spannung sitzen. Da der Sensor eh auf einer darunter liegenden Platine angebracht wird, die dann an die Unterseite des Deckels geschraubt wird, sollen die passenden Löcher auch hier eher Fussel verhindern. Der Sensor wird dann später samt Platine eingebaut.  
+
+* **Display**  
+Eine rechteckige 94x40mm-Aussparung, gesägt z.B. mit einem Multitool, wird für das Display benötigt. Von innen können nun auch die Bohrlöcher für die Schrauben angezeichnet und anschließend gebohrt werden. Das Display wird nun mit 4 M3 Senkkopfschrauben und Muttern befestigt. Die Köpfe sollten nicht allzu erhaben sein, allerdings verzeiht NOKOs Gehäuse viel, da eh eine Filzplatte aufgeklebt wird.  
+
+Die Muttern sollten nicht zu fest angezogen werden, damit sich das Plastikgehäuse nicht verzieht oder gar bricht!  
+
+
 
 Grundplatine:  
 ![Mainboard](http://www.nikolairadke.de/NOKO/noko_raw_wiki.png)  
