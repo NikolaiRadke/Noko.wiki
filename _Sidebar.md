@@ -16,5 +16,6 @@
 [NOKOs Software 2](Software2)    
 [Bauanleitung Technik](NOKO_Technik)    
 [Teil 1: Gehäuse](1_Gehaeuse)  
+[Teil 2: Obere Platine](1_Obere_Platine)  
 Bauanleitung Monster  
 Fertig! 
