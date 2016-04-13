@@ -39,4 +39,5 @@ Das IC wird auf die Platine gesteckt und kann mit jedem Bein verlötet werden. D
 * **Wannensteckerbuchse**  
 Hier werden ebenfalls alle Pins mit der Platine verlötet.  
 
+Als nächstes
 
