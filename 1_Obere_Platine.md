@@ -27,10 +27,10 @@ Bevor die Bestückung beginnen kann, müssen nun noch die **Unterbrechungen** mi
 
 Diese Platine wurde zuerst entworfen, das Layout ist sukzessive entstanden und daher etwas... eigenwillig. Aber es funktioniert. Bessere Entwürfe sind jederzeit willkommen!
 
-* **Ultraschallsensor:**   
+* **Ultraschallsensor**   
 Den Sensor in die Platine einlassen, er sollte ja dank der Aussparungen passgenau sitzen. Fest verbunden wird er mit zwei abisolierten **Kupferdrähten**, die durch die vorgegebenen Löcher auf der Sensorplatine und durch durch Löcher in der eigentlichen Platine geführt und **zusammengedreht** werden. Anschließend kürzen und umbiegen. Dabei natürlich darauf achten, dass keine Leiterbahn berührt wird, die genutzt wird. Dazu wurden vorab Unterbrechungen gemacht. Der Sensor hält nun bombenfest.
 
-* **Echtzeituhr** 
+* **Echtzeituhr**  
 Mit der Batterie nach oben wird die Platine mit der Echtzeituhr und dem kleineren EEPROM auf die Platine gesteckt. Die Beine wurden kreuzweise gebogen, um mehr Platz für Unterbrechungen zu haben und sich leichter verlöten zu lassen. Es werden aber nur **VCC** und **GND** benötigt. Am rechten Ende wurden zwei Pins nach oben bei **SDA** und **SCL** angelötet, um dort die Verbindung zum I2C-Bus leichter befestigen zu können. Anhand der oben eingezeichneten Lötbrücke kann **GND** schon mit der Platine verlötet werden, um das Modul zu fixieren.
 
 * **EEPROM**  
