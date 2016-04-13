@@ -14,6 +14,8 @@ Spätestens bei den ersten Lötarbeiten ist es sinnvoll, die Schaltpläne zur Ha
 [Schaltplan Verstärker](https://github.com/NikolaiRadke/NOKO/tree/master/schematics/NOKO_Amp.png)  
 [Schaltplan USB](https://github.com/NikolaiRadke/NOKO/tree/master/schematics/NOKO_USB.png)  
 
+*Zur Vollständigen Anzeige oben rechts auf "Raw" klicken.)
+
 Dann mal los! 
 Zunächst wird das Gehäuse vorbereitet:  
 [Teil 1: Gehäuse](1_Gehaeuse)  
