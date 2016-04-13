@@ -18,6 +18,7 @@ Kreisrund und passend - mit einem Kegelbohrer immer wieder nachbohren, bis sie m
 * **Display**  
 Eine rechteckige 94x40mm-Aussparung, gesägt z.B. mit einem Multitool, wird für das Display benötigt. Von innen können nun auch die Bohrlöcher für die Schrauben angezeichnet und anschließend gebohrt werden. Das Display wird nun mit **4 M3-Senkkopfschrauben** und Muttern befestigt. Die Köpfe sollten nicht allzu erhaben sein, allerdings verzeiht NOKOs Gehäuse viel, da eh eine Filzplatte aufgeklebt wird.  
 
-###3 Grundsätzlich:
+### Grundsätzlich:
 Die Muttern sollten nicht zu fest angezogen werden, damit sich das Plastikgehäuse nicht verzieht oder gar bricht!  
 
+Nach dieser mechanischen Vorabreit ist es nur Zeit für die erste, obere Platine. Dazu geht es weiter im [Teil 2: Obere Platine](1_Obere_Platine).
