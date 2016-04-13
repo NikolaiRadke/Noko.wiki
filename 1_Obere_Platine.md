@@ -49,7 +49,7 @@ Als nächstes folgt die eigentliche Verlötung der Komponenten untereinander, wi
 
 * Der **Ultraschallsensor** wird mit **5V** und **GND** versehen, hinzu kommen **Echo** und **Trigger**. 
 
-**LED** und **Lautsprecher** können direkt verlötet werden.  
+* **LED** und **Lautsprecher** können direkt verlötet werden.  
 
 * Die **Taster** werden über eine Kette mit **3 R2,2kOhm-Widerständen** angesteuert. Die Taster selbst werden samt Anschlusskabel auf eine kleine Platine gelötet. Zur Sicherung dient ein Kleks Heißkleber. Die Kabel werden durch kleine Löcher im Gehäuse nach außen geführt, wie auf Bild unter [Bauanleitung Technik](NOKO_Technik) zu sehen ist. Ein Knoten oder ein Kabelbinder dient zur Zugentlastung. Der Bauchtaster wurde mit Heißkleber angeklebt.
 
