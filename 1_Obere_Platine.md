@@ -34,3 +34,5 @@ Den Sensor in die Platine einlassen, er sollte ja dank der Aussparungen passgena
 Mit der Batterie nach oben wird die Platine mit der Echtzeituhr und dem kleineren EEPROM auf die Platine gesteckt. Die Beine wurden kreuzweise gebogen, um mehr Platz für Unterbrechungen zu haben und sich leichter verlöten zu lassen. Es werden aber nur **VCC** und **GND** benötigt. Am rechten Ende wurden zwei Pins nach oben bei **SDA** und **SCL** angelötet, um dort die Verbindung zum I2C-Bus leichter befestigen zu können. Anhand der oben eingezeichneten Lötbrücke kann **GND** schon mit der Platine verlötet werden, um das Modul zu fixieren.
 
 * **EEPROM**  
+Das IC wird auf die Platine gesteckt und kann mit jedem Bein verlötet werden. Dabei wird die untere Reihe mit einer Brücke versehen, da alle vier Pins auf **GND** gezogen werden. Neben dem eigentlichen Ground wird somit die Adresse im I2C-Bus definiert.
+
