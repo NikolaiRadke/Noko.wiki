@@ -39,6 +39,8 @@ Das IC wird auf die Platine gesteckt und kann mit jedem Bein verlötet werden. D
 * **Wannensteckerbuchse**  
 Hier werden ebenfalls alle Pins mit der Platine verlötet.  
 
+###Beschaltung
+
 Als nächstes folgt die eigentliche Verlötung der Komponenten untereinander, wie auf der folgenden Grafik vorgesehen:
 
 ![Obere Platine Beschaltung](http://www.nikolairadke.de/NOKO/noko_layout_small_2_wiki.png)  
