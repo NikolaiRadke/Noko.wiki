@@ -11,11 +11,11 @@ Als Schnittstellen sind dort der **Ultraschallsensor**, die **(Taster-)LED**, da
 
 ###Vorbereitung  
 
-Die **XXxXXmm** große Platine mit **26x20** Pinlöchern wird aus einer Streifenplatine gesägt. Dann werden die Löcher für **M3-Schrauben** zur Befestigung am Deckel und die kreisrunden Aussparungen für den **Ultraschallsensor**, analog zum Gehäuse ca. 17mm, (z.B. mit einem Kegelbohrer) gebohrt. Damit der Sensor richtig passt, braucht die Platine noch eine weitere Aussparung für den Quarz, der am besten mit einem Multitool gefräst wird.  
+Die **XXxXXmm** große Platine mit **26x20** Pinlöchern wird aus einer Streifenplatine gesägt. Dann werden die Löcher für **M3-Schrauben** zur Befestigung am Deckel und die kreisrunden Aussparungen für den **Ultraschallsensor**, analog zum Gehäuse ca. 17mm, (z.B. mit einem Kegelbohrer) gebohrt. Damit der Sensor richtig passt, braucht die Platine noch eine weitere Aussparung für den Quarz, die am besten mit einem Multitool gefräst wird.  
 
-**Hinweis:** Wenig Löterfahrung? Hier sind einige [Tipps](http://www.hobby-bastelecke.de/basteltips/loeten_platinen.htm).  
+**Hinweis:** Wenig Löterfahrung? Hier sind einige [Tipps](http://www.hobby-bastelecke.de/basteltips/loeten_platinen.htm). Ständiges Nachmessen mit dem Multimeter ist mehr als hilfreich und sollte obligatorisch sein, ebenso genug Werkstoffe und Bohrer zu haben. Bohrer brechen grundsätzlich Sonntags...  
 
-
+Bevor die Bestückung beginnen kann, müssen nun noch die **Unterbrechungen** mit einem Unterbrecherwerkzeug, Bohrer oder Fräse wie im oberen Teil der folgenden Grafik eingezeichnet und die blau dargestellten **Lötbrücken** erstellt werden:
 
 ![Obere Platine](http://www.nikolairadke.de/NOKO/NOKO_layout_small_wiki.png)  
 [Vergrößern](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_layout_small.png)  
