@@ -45,4 +45,12 @@ Als nächstes folgt die eigentliche Verlötung der Komponenten untereinander, wi
 
 ![Obere Platine Beschaltung](http://www.nikolairadke.de/NOKO/noko_layout_small_2_wiki.png)  
 
+* **Display, EEPROM und Echtzeituhr** werden mit **5V, GND, SDA** und SCL** verbunden. Das Display wurde, wie auf dem Foto, mit einem Stecker displayseitig verbunden, kann aber auch direkt angelötet werden. 
+
+* Der **Ultraschallsensor** wird mit **5V** und **GND** versehen, hinzu kommen **Echo** und **Trigger**. 
+
+**LED** und **Lautsprecher** können direkt verlötet werden.
+
+*Die **Taster werden über eine Kette mit **3 R2,2kOhm-Widerständen** angesteuert.
+
 
