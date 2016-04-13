@@ -19,3 +19,6 @@ Bevor die Bestückung beginnen kann, müssen nun noch die **Unterbrechungen** mi
 
 ![Obere Platine](http://www.nikolairadke.de/NOKO/NOKO_layout_small_wiki.png)  
 [Vergrößern](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_layout_small.png)  
+
+###Bestückung der Platine
+
