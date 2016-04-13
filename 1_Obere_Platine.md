@@ -18,4 +18,4 @@ Die **XXxXXmm** große Platine mit **26x20** Pinlöchern wird aus einer Streifen
 
 
 ![Obere Platine](http://www.nikolairadke.de/NOKO/NOKO_layout_small_wiki.png)  
-[Vergrößern](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/noko_layout_small.png)  
+[Vergrößern](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_layout_small.png)  
