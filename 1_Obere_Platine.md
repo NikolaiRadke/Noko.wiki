@@ -1,5 +1,7 @@
 #Bauanleitung Technik
 
+WIRD GERADE ERSTELLT!
+
 ##Teil 2: Obere Platine
 
 Diese Platine beherbergt, mit Ausnahme des Potis, die Benutzerschnittstellen sowie einige aus Platzgründen ausgelagerte Komponenten, als da wären die **Echtzeituhr** und das optionale **EEPROM**. 
