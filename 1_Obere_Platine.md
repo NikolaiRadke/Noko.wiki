@@ -36,3 +36,7 @@ Mit der Batterie nach oben wird die Platine mit der Echtzeituhr und dem kleinere
 * **EEPROM**  
 Das IC wird auf die Platine gesteckt und kann mit jedem Bein verlötet werden. Dabei wird die untere Reihe mit einer Brücke versehen, da alle vier Pins auf **GND** gezogen werden. Neben dem eigentlichen Ground wird somit die Adresse im I2C-Bus definiert.
 
+* **Wannensteckerbuchse**  
+Hier werden ebenfalls alle Pins mit der Platine verlötet.  
+
+
