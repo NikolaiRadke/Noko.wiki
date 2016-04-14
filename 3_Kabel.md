@@ -21,7 +21,7 @@ Gleiches gilt für das **Poti**, dass ebenfalls an das Flachbandkabel angelötet
 * **110k-Widersand** - 10k+100k in Reihe
 * **1μ Elko** - um ein Knacken beim Einschalten des Verstärkers über das MOSFET zu verhindern.
 
-Der **USB-Anschluß** liegt natürlich außerhalb und kann durch dasselbe Loch des AUX-Kabels hinausgeführt werden. Das Kabel wird zusätzlich mit einer **Kabelschelle** und einer **M3-Schraube** samt Mutter am Gehäuse gesichert.
+Der **USB-Anschluss** liegt natürlich außerhalb und kann durch dasselbe Loch des AUX-Kabels hinausgeführt werden. Das Kabel wird zusätzlich mit einer **Kabelschelle** und einer **M3-Schraube** samt Mutter am Gehäuse gesichert.
 
 ![Stecker S2](http://www.nikolairadke.de/NOKO/NOKO_layout_s2_wiki.png)  
 [Vergrößern](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_layout_s2.png)  
@@ -29,10 +29,9 @@ Der **USB-Anschluß** liegt natürlich außerhalb und kann durch dasselbe Loch d
 ![Poti und S2](http://www.nikolairadke.de/NOKO/kabel2.png)  
 So soll es dann aussehen. Auch hier beim Verbinden die **Schleife** nicht vergessen. Für das Poti kann schon ein entsprechendes Loch in der Unterseite vorbereitet werden. Allerdings sollte es erst **ganz zum Schluss** eingebaut werden, da es schrecklich im Weg ist.  
 
-
-
 **Durchmessen nicht vergessen!**
 
+Nun ist es Zeit für NOKOs Hauptplatine im [Teil 4: Hauptplatine](4_Hauptplatine).
 
 
 
