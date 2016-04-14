@@ -37,4 +37,8 @@ sowie
 ![Layout oben](http://www.nikolairadke.de/NOKO/NOKO_layout_up_wiki.png)  
 [Vergrößern](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_layout_up.png)   
 
+###Step-up-Modul einstellen  
+Vor dem Einbau ist es wichtig, am Modul die Spannung auf **6,5V** einzustellen. Dazu schließt man die **Batterie** an und verstellt am kleinen *blauen Poti* die Spannung, bis das Multimeter den gewünschten Wert anzeigt.  
+**Hinweis:** Das Modul lässt sich scheinbar nur im hinteren Einstellungsbereich des Potis tatsächlich einstellen. Hier ist also Fingerspitzengefühl gefragt.  
+
 Nun kann mit er Bestückung begonnen werden. Das passiert gleichzeitig mit dem Legen der Spannungsleitungen in [Teil 4.1: Stromversorgung](4_1_Stromversorgung).  
