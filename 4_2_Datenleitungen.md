@@ -26,13 +26,16 @@ Jetzt noch alles **Nachmessen**, nochmal **nachmessen** und wieder **prüfen**. 
 
 Eine gute Gelegenheit, die **vier Taster** zu testen und durch die Menüs zu gehen. Dort kann auch gleich die **LED** ausprobiert werden.
 
-Zeit für ein Gimmick: Im Menü *NOKO stellen* anwählen, dann *weiter...* und anschließend *Mein NOKO* wählen. Nun werden die Besitzerinformationen angezeigt. Einmal auf die *Bauchtaste* drücken, und NOKO zeigt seine Programmversion. Jetzt kommt's: Einmal *rechte Hand*, einmal *linke Hand* drücken, und es erscheint eine Wartungsanzeige, in der Firmware, Batteriespannung in Volt, Innentemperatur, Zeitzone,  freier Speicher in Bytes sowie alle Adressen der Geräte am I2C-Bus stehen:
+Zeit für ein Gimmick: Im Menü *NOKO stellen* anwählen, dann *weiter...* und anschließend *Mein NOKO* wählen. Nun werden die Besitzerinformationen angezeigt. Einmal auf die **Bauchtaste** drücken, und NOKO zeigt seine Programmversion. Jetzt kommt's: Einmal **rechte Hand**, einmal **linke Hand** drücken, und es erscheint eine Wartungsanzeige, in der Firmware, Batteriespannung in Volt, Innentemperatur, Zeitzone,  freier Speicher in Bytes sowie alle Adressen der Geräte am I2C-Bus stehen:
 
 ```
 x10x27x50x57x68
 
 ```
-Stimmt diese Zeichenkette mit der Anzeige überein, so wurden alle I2C-Geräte gefunden und sollten funktionieren.
+Stimmt diese Zeichenkette mit der Anzeige überein, so wurden alle I2C-Geräte gefunden und sollten funktionieren.  
+
+###Und weiter
+Nun ist es Zeit für den guten Ton. Der Verstärker wird in [Teil 4.3: Verstärker](4_3_Verstärker) beschrieben. Zeit für einen Kaffee.  
 
 
 
