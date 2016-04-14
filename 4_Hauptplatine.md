@@ -21,6 +21,19 @@ Fertig gelötet und verdrahtet sollte die Platine ungefähr so aussehen:
 
 ###Vorbereitung  
 
+NOKOs Hauptplatine wird aus einer Lochstreifenplatine geschnitten und misst **144x100mm**, mit **59x39 Pins**. Oben gesehen links unten muss zudem eine **49x20mm** große Aussparung gesägt werden, was **15x8 Pins** entspricht. An diese Stelle kommt später das Poti. Nun folgen noch die vier Löcher für die **langen M3** Schrauben.
+
+Die Platine kann nun in das Gehäuse mit **Bestückungsseite oben** gelegt werden, um die Bohrlöcher an die Innenseite der Gehäuseunterseite anzuzeichnen. Platine wieder herausnehmen, Löcher bohren, Schrauben hindurch und innen mit Jeweils **zwei Muttern** befestigen. Handfest. Die zweite Mutter dient als Abstandhalter zum Gehäuse.  
+
+Anschießend können die **Unterbrechungen** erstellt werden. Die **Lötbrücken** können gleich angebracht werden, wer sich traut kann diese erst während der Bestückung anbringen, was etwas Arbeit spart, die sie so nicht wieder erhitzt werden müssen.  In der unteren Grafik sind die Lötbrücken wieder blau dargestellt. 
+
+Vorab ist es auch sinnvoll gleich die **Siebkondensatoren** einzulöten. Gemäß Grafik wären das
+* **1 220μ Elkos**
+* **4 100μ Elkos**
+* **1 100nF Kondensator**
+sowie
+* **1 1.0kOhm Widerstand**  
+
 ![Layout unten](http://www.nikolairadke.de/NOKO/NOKO_layout_down_wiki.png)  
 [Vergrößern](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_layout_down.png)   
 ![Layout oben](http://www.nikolairadke.de/NOKO/NOKO_layout_up_wiki.png)  
