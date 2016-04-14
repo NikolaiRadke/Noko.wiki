@@ -12,7 +12,7 @@ Das Kabel ist eine entsetzliche Flickschusterei, aber es lohnt sich doch sehr, d
 
 Der **AUX**-Anschluss ist eigentlich ein separates Kabel, dass mit dem USB-Stecker verbunden wird. Dazu kann eines der Schraublöcher in der Portverkleidung aufgebohrt werden. Ein wenig Gaffa und Kabelbinder tun es aber auch. Natürlich muss noch ein passendes Loch in die obere Gehäuseschale gebohrt oder mit dem Lötkolben geschmolzen werden. Zur Zugentlastung bieten sich wieder Kabelbinder an.
 
-![Verbindungskabel mit S2](http://www.nikolairadke.de/NOKO/kabel.png)  
+![Verbindungskabel mit S2](http://www.nikolairadke.de/NOKO/kabel1.png)  
 
 Das USB-Kabel wird aufgetrennt und mit den Enden das Flachbandkabels gemäß der folgenden Grafik verbunden. Gleiches gilt für das Poti, dass über ein 
 
