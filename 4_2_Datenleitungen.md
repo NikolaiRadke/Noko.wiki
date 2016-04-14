@@ -10,3 +10,6 @@ Nun wird die eigentliche Kommunikation mit den Modulen hergestellt und die Gerä
 [Vergrößern](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_layout_up_data.png)   
 
 * **Arduino**  
+**D12** wird mit der **Trigger-Leitung**, **D13** mit der **Echo-Leitung** verbunden. Diese sind für den **Ultraschallsensor wichtig. **A4** geht an **SDA**, **A5** an **SCL**, somit ist der I2C-Bus angeschlossen. **A0** geht an die **A0-Leitung**, an diesem Port werden die **Tasten** ausgelesen.
+
+* **MP3-Modul**  
