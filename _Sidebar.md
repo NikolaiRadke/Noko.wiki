@@ -19,5 +19,6 @@
 [Teil 2: Obere Platine](1_Obere_Platine)  
 [Teil 3: Kabel](3_Kabel)  
 [Teil 4: Hauptplatine](4_Hauptplatine)  
+[Teil 4.1: Stromversorgung](4_1_Stromversorgung)  
 Bauanleitung Monster  
 Fertig! 
