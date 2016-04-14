@@ -51,7 +51,9 @@ Als nächstes folgt die eigentliche Verlötung der Komponenten untereinander, wi
 
 * Die **Taster** werden über eine Kette mit **3 2,2kOhm-Widerständen** auf der Platine angesteuert und samt Anschlusskabel auf jeweils eine kleine Platine gelötet. Zur Sicherung dient ein Kleks Heißkleber. Die Kabel werden durch kleine Löcher im Gehäuse nach außen geführt, wie auf Bild unter [Bauanleitung Technik](NOKO_Technik) zu sehen ist. Ein Knoten oder ein Kabelbinder dient zur Zugentlastung. Der Bauchtaster wurde mit Heißkleber angeklebt. Neben **GND** sind die Taster mit **A0** verbunden.
 
-* Der **AUX**-Anschluss wird durch ein abgeschirmtes Kabel zur Platine geführt. Die Abschirmung wird am nächst gelegenen **GND** angelötet. Das Kabel wird in [Teil 3: Kabel](3_Kabel) behandelt.  
+* Der **AUX**-Anschluss wird durch ein abgeschirmtes Kabel zur Platine geführt. Die Abschirmung wird am nächst gelegenen **GND** angelötet. 
+
+Das Kabel wird in [Teil 3: Kabel](3_Kabel) behandelt. Dort geht es weiter.  
 
 
 
