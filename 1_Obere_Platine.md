@@ -45,7 +45,7 @@ Als nächstes folgt die eigentliche Verlötung der Komponenten untereinander, wi
 ![Obere Platine Beschaltung](http://www.nikolairadke.de/NOKO/NOKO_layout_small_2_wiki.png)  
 [Vergrößern](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_layout_small_2.png) 
 
-* **Display, EEPROM und Echtzeituhr** werden mit **5V, GND, SDA** und SCL** verbunden. Das Display wurde, wie auf dem Foto, mit einem Stecker displayseitig verbunden, kann aber auch direkt angelötet werden. 
+* **Display, EEPROM und Echtzeituhr** werden mit **5V, GND, SDA** und SCL** verbunden. Das Display wurde, wie auf dem Foto, mit einem Stecker displayseitig verbunden, kann aber auch direkt angelötet und mit Schrumpfschlauch versehen werden. Keine Dupont-Stecker verwenden, da diese leicht brechen. NOKO soll ja stabil werden.
 
 * Der **Ultraschallsensor** wird mit **5V** und **GND** versehen, hinzu kommen **Echo** und **Trigger**. 
 
