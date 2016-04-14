@@ -25,7 +25,8 @@ Der L4940V5 wird, wie kann es anders sein, an der **6,5V-Leiste** und an der **G
 * **Arduino Nano**  
 Endlich! NOKOs Herz! NOKOs Hirn! Und in Anbetracht dessen, was er so von sich gibt, offenbar auch ein wesentlicher Bestandteil seines Verdauungstraktes.  
 Seine Spannung erhält er über die **5V-Leiste** ganz unten, die wiederum an den **5V**-Pin angeschlossen wird. Dieser Pin ist nicht nur, entgegen weitläufiger Meinung, ein Ausgang, sondern auch ein Eingang, sofern regulierte 5V angelegt werden. Über den eigenen Regulator bei VIN wären 5V zu wenig, dort würde zu viel abfallen, und mit den 6,5V über VIN erzeugt das MP3-Modul entsetzliche Störgeräusche. **GND** wird am an der unteren **GND-Leiste** angelegt. Auf der von oben gesehen linken Seite wird eine Verbindung von der unteren **GND**-Leite zur oberen **GND**-Leiste gelegt.  
-**3,3V** soll an die **3,3V**-Leiste in der Mitte. Von dort wird einmal das Radio versorgt.  
+**3,3V** soll an die **3,3V**-Leiste in der Mitte. Von dort wird einmal das Radio versorgt.
+Über **Lötbrücken** ist **A7** mit Der Batteriespannung verbunden. So kann NOKO den Akkustand errechnen.  
 
 * **MP3-Modul**  
 Das JQ6500-28p bekommt die Spannung am **VIN-Pin** über die **5V-Leiste** und **GND** über die obere **GND-Leiste**. Alle GND-Anschlüsse sind verbunden, durch die Kupferstreifen und durch eine zuvor angebrachte **Lötbrücke**.
