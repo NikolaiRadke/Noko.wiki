@@ -37,6 +37,7 @@
 **1** Flachbandkabel 10-polig, ca. 0,5m  
 **1** Kabel mit Abschirmung, 2-polig, 0,5m   
 **+** Schaltlitze in diversen Farben, 0,22mm², ggf. starres Kabel für feste Brücken  
+**10** Pins einer Stiftleiste
   
 ### Verstärker
   
