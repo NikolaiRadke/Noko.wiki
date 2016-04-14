@@ -19,7 +19,7 @@ Das zuvor eingestellte Modul wird ebenfalls mit **vier Pins** versehen und auf d
 Ladespannung und Ein-/Ausschalter über das Poti werden hierüber gelegt. **Alle Pins** werden verlötet. Von hier führt auch ein Kabel über ein weiteres, kurzes Kabel zum **1,0K-Widerstand**. Die Pinbelegung wurde bereits im [Teil 3: Kabel](3_Kabel) vorgestellt.    
 
 * **USB-Hub**  
-Das vordere Anschlusskabel wird von der Buchse befreit und aufgetrennt. **USB+, D- weiß, D+ grün** werden mit **S2** verbunden, **GND** unten auf die GND-Leiste, wo auch ein Siebkondensator sitzt.  
+Das vordere Anschlusskabel wird von der Buchse befreit und aufgetrennt. **USB+, D- weiß, D+ grün** werden mit **S2** verbunden, **GND** unten auf die GND-Leiste, wo auch ein Siebkondensator sitzt. Festgemacht wird der Hub durch zwei starre Kabel, die hinter der Unterbrechung auf der Platine verlötet werden. Schön straff, dann sitzt er für die Ewigkeit.  
 
 * **Regulator**
 Der L4940V5 wird, wie kann es anders sein, an der **6,5V-Leiste** und an der **GND-Leiste** angeschlossen. Der Ausgang mit den regulierten **5V** kommt an die **5V-Leiste**, ganz unten an der Platine. Von dort werden dann die anderen Module mit Spannung versorgt.  
@@ -33,3 +33,26 @@ Seine Spannung erhält er über die **5V-Leiste** ganz unten, die wiederum an de
 Das JQ6500-28p bekommt die Spannung am **VIN-Pin** über die **5V-Leiste** und **GND** über die obere **GND-Leiste**. Alle GND-Anschlüsse sind verbunden, durch die Kupferstreifen und durch eine zuvor angebrachte **Lötbrücke**.
 
 * **Stecker S1**  
+Hier werden alle Pins verlötet. Die Module im oberen Modul beziehen über S2 Ihre Stromversorgung. Die kommt aus der **5V-Leiste** und aus der oberen **GND-Leiste**.  
+
+* **MOSFET**  
+Das IRF5305 soll die Stromversorgung für den Verstärker schalten. An **Source** liegen entsprechend **6,5V**, die direkt neben dem Regulator abgegriffen werden. 
+
+* **Verstärker**  
+Der TDA7053a wird mit allen Pins an der Platine verlötet. Die Spannung erhält er aus dem **Drain** des **MOSFET**. **GND** ist schon vorhanden, er sitzt auf der **GND-Leiste**.  
+
+* **Relais**
+Das Relais wird ebenfalls mit allen Pins verlötet. **GND** kommt über zuvor erstellte **Lötbrücken**.  
+
+* **Radio**  
+Zu guter Letzt wird das Radio mit **3,3V** von der **3,3V-Leiste** verbunden, aus Platzgründen am hinteren Ende. Gleiches gilt für **GND**, dass von der oberen **GND-Leiste** kommt.
+
+Damit ist die Stromversorgung verdrahtet. Nachdem alles ca. 36 Mal **durchgemessen** wurde, kann nun die Platine getestet werden. Ein Zwischentesten ist natürlich auch möglich, bleibt aber jedem selbst überlassen. 
+
+Wird der **Stecker S2** in die Buchse gesteckt, kann NOKO über das Poti eingeschaltet werden. Geht das rote Licht am Arduino an, ist dies ein gutes Zeichen. Bei allen anderen Modulen kann nun die Spannung mit dem Multimeter geprüft werden. 
+
+###Kabel für Stecker S1  
+Um die obere Platine vernünftig zu testen, sollte nun das Kabel zwischen den Buchsen S1 wie unten im Bild erstellt werden. Es kann Anfangs ruhig länger sein, damit NOKO ganz aufgeklappt bleiben kann. Kürzen geht später immer.
+![Kabel S1](http://www.nikolairadke.de/NOKO/kabels1.png)  
+
+Selbstverständlich hat alles auf Anh
