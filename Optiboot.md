@@ -4,7 +4,7 @@ Unter Linux kann der Nano direkt verwendet werden. Unter Windows geht das leider
 
 Wird auf das **Radio** verzichtet, ist Optiboot nicht nötig. Aber das wird natürlich nicht empfohlen.  
   
-Generell und plattformunabhängig empfehle ich jeder Verwendung des Nanos, den Optiboot-Bootloader zu brennen, da er viele weitere Vorteile bietet. Nähere Informationen gibt es im hier im Github [Optiboot-Repository](https://github.com/Optiboot/optiboot).  
+Generell und plattformunabhängig empfehle ich jeder Verwendung des Nanos, den Optiboot-Bootloader zu brennen, da er viele weitere Vorteile bietet. Nähere Informationen gibt es im hier im Github [Optiboot-Repository](https://github.com/Optiboot/optiboot). Der einzige (mir bekannte) Nachteil liegt darin, während das Flashen nicht das interne EEPROM beschreiben zu können. Das wird aber von der IDE ohnehin nicht unterstützt und NOKO hat dafür ein eigenes Programm. 
   
 Unter Windows ist noch zu beachten, dass viele Nanos der 2,50€-Klasse nicht mit einem FTDI-Chip, sondern einem CH340 bestückt sind. Windows benötigt hierfür Treiber, die [hier](http://www.arduined.eu/files/CH341SER.zip) erhältlich sind.
 
