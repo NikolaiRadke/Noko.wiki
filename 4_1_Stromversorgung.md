@@ -23,4 +23,4 @@ Das vordere Anschlusskabel wird von der Buchse befreit und aufgetrennt. **USB+, 
 
 * **Arduino Nano**  
 Endlich! NOKOs Herz! NOKOs Hirn! Und in Anbetracht dessen, was er so von sich gibt, offenbar auch ein wesentlicher Bestandteil seines Verdauungstraktes.  
-Seine Spannung erhält er über die **5V**-Leiste ganz unten, die wiederum an den **5V**-Pin angeschlossen wird. Dieser Pin ist nicht nur, entgegen weitläufiger Meinung, ein Ausgang, sondern auch ein Eingang, sofern regulierte 5V angelegt werden. Über den eigenen Regulator bei VIN wären 5V zu wenig, dort würde zu viel abfallen, und mit den 6,5V über VIN erzeugt das MP3-Modul entsetzliche Störgeräusche. **GND** wird am an der unteren GND-Leiste angelegt.
+Seine Spannung erhält er über die **5V-Leiste** ganz unten, die wiederum an den **5V**-Pin angeschlossen wird. Dieser Pin ist nicht nur, entgegen weitläufiger Meinung, ein Ausgang, sondern auch ein Eingang, sofern regulierte 5V angelegt werden. Über den eigenen Regulator bei VIN wären 5V zu wenig, dort würde zu viel abfallen, und mit den 6,5V über VIN erzeugt das MP3-Modul entsetzliche Störgeräusche. **GND** wird am an der unteren **GND-Leiste** angelegt.
