@@ -21,7 +21,7 @@ Fertig gelötet und verdrahtet sollte die Platine ungefähr so aussehen:
 
 ###Vorbereitung  
 
-NOKOs Hauptplatine wird aus einer Lochstreifenplatine geschnitten und misst **144x100mm**, mit **59x39 Pins**. Oben gesehen links unten muss zudem eine **49x20mm** große Aussparung gesägt werden, was **15x8 Pins** entspricht. An diese Stelle kommt später das Poti. Nun folgen noch die vier Löcher für die **langen M3** Schrauben.
+NOKOs Hauptplatine wird aus einer Lochstreifenplatine geschnitten und misst **144x100mm**, mit **59x39 Pins**. Oben gesehen links unten muss zudem eine **49x20mm** große Aussparung gesägt werden, was **15x8 Pins** entspricht. An diese Stelle kommt später das Poti. Nun folgen noch die vier Löcher für **vier lange M3-Schrauben**.
 
 Die Platine kann nun in das Gehäuse mit **Bestückungsseite oben** gelegt werden, um die Bohrlöcher an die Innenseite der Gehäuseunterseite anzuzeichnen. Platine wieder herausnehmen, Löcher bohren, Schrauben hindurch und innen mit Jeweils **zwei Muttern** befestigen. Handfest. Die zweite Mutter dient als Abstandhalter zum Gehäuse.  
 
