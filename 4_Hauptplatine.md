@@ -39,4 +39,4 @@ sowie
 ![Layout oben](http://www.nikolairadke.de/NOKO/NOKO_layout_up_wiki.png)  
 [Vergrößern](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_layout_up.png)   
 
-Nun kann mit er Bestückung begonnen werden. Das passiert gleichzeitig mit dem Legen der Spannungsversorgung in [Teil 4.1: Stromversorgung].  
+Nun kann mit er Bestückung begonnen werden. Das passiert gleichzeitig mit dem Legen der Spannungsleitungen in [Teil 4.1: Stromversorgung](4_1_Stromversorgung).  
