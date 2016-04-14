@@ -29,5 +29,6 @@ Zunächst einmal empfehle ich, alle relevanten Teile auf einem Steckbrett zusamm
 [Teil 1: Gehäuse](1_Gehaeuse)  
 [Teil 2: Obere Platine](1_Obere_Platine)  
 [Teil 3: Kabel](3_Kabel)  
+[Teil 4: Hauptplatine](4_Hauptplatine) 
 Bauanleitung Monster  
 Fertig! 
