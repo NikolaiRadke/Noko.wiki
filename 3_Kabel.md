@@ -14,7 +14,7 @@ Der **AUX**-Anschluss ist eigentlich ein separates Kabel, dass mit dem USB-Steck
 
 ![Verbindungskabel mit S2](http://www.nikolairadke.de/NOKO/kabel.png)  
 
-Das USB-Kabel wird aufgetrennt und mit den Enden das Flachbandkabels gemäß der folgenden Grafik verbunden:  
+Das USB-Kabel wird aufgetrennt und mit den Enden das Flachbandkabels gemäß der folgenden Grafik verbunden. Gleiches gilt für das Poti, dass über ein 
 
 ![Stecker S2](http://www.nikolairadke.de/NOKO/NOKO_layout_s2_wiki.png)  
 [Vergrößern](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_layout_s2.png)  
