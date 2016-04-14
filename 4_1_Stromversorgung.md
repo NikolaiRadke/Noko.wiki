@@ -10,7 +10,7 @@ Nun werden die Module an der Platine angebracht und deren Stromversorgung gemach
 [Vergrößern](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_layout_up_power.png)   
 
 * **Lademodul TP4056**  
-Zuerst wird das Lademodul angebracht. Dazu müssen zuvor **vier Pins** eingelötet werden. **IN+** und **IN-** kommen vom USB-Port, der über den Stecker **S2** verbunden ist. **BAT+** und **BAT-** werden mit der *Batterie** sowie dem **Step-up-Modul** an **VIN+** und **VIN-** verlötet.  
+Zuerst wird das Lademodul angebracht. Dazu müssen zuvor **vier Pins** eingelötet werden. **IN+** und **IN-** kommen vom USB-Port, der über den Stecker **S2** verbunden ist. **BAT+** und **BAT-** werden mit der **Batterie** sowie dem **Step-up-Modul** an **VIN+** und **VIN-** verlötet.  
 
 * **Step-up-Modul MP3608**  
 
