@@ -46,4 +46,5 @@ Wird das Radio verwendet, so kann es für einen besseren Empfang mit einer **ext
 Hierzu muss eine Unterbrechung zwischen **C5** und **L1** gemacht werden:
 ![Si4704 tuning](http://www.nikolairadke.de/NOKO/si4703_mod.png)  
 
+###Und weiter  
 Nun kann mit er Bestückung begonnen werden. Das passiert gleichzeitig mit dem Legen der Spannungsleitungen in [Teil 4.1: Stromversorgung](4_1_Stromversorgung).  
