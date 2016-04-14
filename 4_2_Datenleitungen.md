@@ -29,7 +29,6 @@ Im Menü *NOKO stellen* anwählen, dann *weiter...* und anschließend *Mein NOKO
 
 ```
 x10x27x50x57x68
-
 ```
 Stimmt diese Zeichenkette mit der Anzeige überein, so wurden alle I2C-Geräte gefunden und sollten funktionieren.  
 
