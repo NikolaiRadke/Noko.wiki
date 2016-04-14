@@ -23,4 +23,7 @@ Fertig gelötet und verdrahtet sollte die Platine ungefähr so aussehen:
 
 ![Layout unten](http://www.nikolairadke.de/NOKO/NOKO_layout_down_wiki.png)  
 [Vergrößern](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_layout_down.png)   
+![Layout oben](http://www.nikolairadke.de/NOKO/NOKO_layout_up_wiki.png)  
+[Vergrößern](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_layout_up.png)   
+
 
