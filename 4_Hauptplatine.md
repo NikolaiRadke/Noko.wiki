@@ -1,7 +1,5 @@
 #Bauanleitung Technik
 
-WIRD GERADE ERSTELLT
-
 ##Teil 4: Hauptplatine  
 
 Auf dieser Platine ist das Herzstück NOKOs, der **Arduino Nano**, untergebracht. 
