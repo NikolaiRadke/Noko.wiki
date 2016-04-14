@@ -41,4 +41,8 @@ sowie
 Vor dem Einbau ist es wichtig, am Modul die Spannung auf **6,5V** einzustellen. Dazu schließt man die **Batterie** an und verstellt am kleinen *blauen Poti* die Spannung, bis das Multimeter den gewünschten Wert anzeigt.  
 **Hinweis:** Das Modul lässt sich scheinbar nur im hinteren Einstellungsbereich des Potis tatsächlich einstellen. Hier ist also Fingerspitzengefühl gefragt.  
 
+###Radio tuning
+Wird das Radio verwendet, so kann es für einen besseren Empfang mit einer externen Antenne vorbereitet werden.
+LINK FOLGT IN KÜRZE  
+
 Nun kann mit er Bestückung begonnen werden. Das passiert gleichzeitig mit dem Legen der Spannungsleitungen in [Teil 4.1: Stromversorgung](4_1_Stromversorgung).  
