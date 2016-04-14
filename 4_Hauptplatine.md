@@ -30,7 +30,7 @@ Anschießend können die **Unterbrechungen** erstellt werden. Die **Lötbrücken
 Vorab ist es auch sinnvoll gleich die **Siebkondensatoren** einzulöten. Gemäß Grafik wären das
 * **1 220μ Elkos**
 * **4 100μ Elkos**
-* **1 100nF Kondensator**
+* **1 100nF Kondensator**  
 sowie  
 * **1 1.0kOhm Widerstand**. An diesem wird ermittelt, ob am USB-Port eine Spannung anliegt.    
 
