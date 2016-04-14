@@ -32,5 +32,6 @@ Zunächst einmal empfehle ich, alle relevanten Teile auf einem Steckbrett zusamm
 [Teil 4: Hauptplatine](4_Hauptplatine)  
 [Teil 4.1: Stromversorgung](4_1_Stromversorgung).  
 [Teil 4.2: Datenleitungen](4_2_Datenleitungen)  
+[Teil 4.3: Verstärker](4_3_Verstärker)  
 Bauanleitung Monster  
 Fertig! 
