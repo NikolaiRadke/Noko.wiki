@@ -46,7 +46,7 @@ Gibt es auch zum [Runterladen](https://github.com/NikolaiRadke/NOKO/blob/master/
 **1** Flachbandkabel, 10-polig, ca. 0,5m  
 **2** Stiftbuchsen mit Stecker, 16-polig  
 **1** Stiftbuchse mit Stecker, 10-polig  
-**1** Kabel mit Abschirmung, ca. 0,5m  
+**1** Kabel mit Abschirmungm zweiadrig, ca. 0,5m  
 
 ###Hülle
 
@@ -61,11 +61,12 @@ Gibt es auch zum [Runterladen](https://github.com/NikolaiRadke/NOKO/blob/master/
 **1** (Optional) Reißverschluss, 26cm, nicht teilbar  
 
 ###Weiteres
+**+** Schaltlitze in diversen Farben, 0,22mm², ggf. starres Kabel für feste Brücken
+**1** Kabelschelle  
 **1** Netzteil, USB, 5V 1A  
 **13** M3 Senkkopf-Schrauben, diverse Längen  
 **30** M3 Muttern  
 Klebe(klett)band  
-1 Kabelschelle  
 Schrumpfschlauch  
 Kabelbinder, kurz  
 Kaffee und starke Nerven  
