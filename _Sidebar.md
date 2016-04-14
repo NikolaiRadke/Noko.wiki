@@ -17,5 +17,6 @@
 [Bauanleitung Technik](NOKO_Technik)    
 [Teil 1: Gehäuse](1_Gehaeuse)  
 [Teil 2: Obere Platine](1_Obere_Platine)  
+[Teil 3: Kabel](3_Kabel)  
 Bauanleitung Monster  
 Fertig! 
