@@ -31,8 +31,8 @@ Vorab ist es auch sinnvoll gleich die **Siebkondensatoren** einzulöten. Gemäß
 * **1 220μ Elkos**
 * **4 100μ Elkos**
 * **1 100nF Kondensator**
-sowie
-* **1 1.0kOhm Widerstand**  
+sowie  
+* **1 1.0kOhm Widerstand**. An diesem wird ermittelt, ob am USB-Port eine Spannung anliegt.    
 
 ![Layout unten](http://www.nikolairadke.de/NOKO/NOKO_layout_down_wiki.png)  
 [Vergrößern](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_layout_down.png)   
