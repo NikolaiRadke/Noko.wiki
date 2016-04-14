@@ -19,4 +19,5 @@ Das zuvor eingestellte Modul wird ebenfalls mit **vier Pins** versehen und auf d
 Ladespannung und Ein-/Ausschalter über das Poti werden hierüber gelegt. **Alle Pins** werden verlötet. Von hier führt auch ein Kabel über ein weiteres, kurzes Kabel zum **1,0K-Widerstand**. Die Pinbelegung wurde bereits im [Teil 3: Kabel](3_Kabel) vorgestellt.    
 
 * **USB-Hub**  
-Das vordere Anschlusskabel wird von der Buchse befreit und aufgetrennt. 
+Das vordere Anschlusskabel wird von der Buchse befreit und aufgetrennt. **USB+, D- weiß, D+ grün** werden mit **S2** verbunden, **GND** unten auf die GND-Leiste, wo auch ein Siebkondensator sitzt.  
+
