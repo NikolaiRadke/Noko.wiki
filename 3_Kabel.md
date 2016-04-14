@@ -20,6 +20,6 @@ Das **USB-Kabel** wird aufgetrennt und mit den Enden das **Flachbandkabels** gem
 [Vergrößern](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_layout_s2.png)  
 
 ![Poti und S2](http://www.nikolairadke.de/NOKO/kabel2.png)  
-So soll es dann aussehen. Für das Poti kann schon ein entsprechendes Loch in der Unterseite vorbereitet werden. Allerdings sollte es erst ganz zum Schluss eingebaut werden, da es schrecklich im Weg ist.
+So soll es dann aussehen. Für das Poti kann schon ein entsprechendes Loch in der Unterseite vorbereitet werden. Allerdings sollte es erst **ganz zum Schluss** eingebaut werden, da es schrecklich im Weg ist.
 
 
