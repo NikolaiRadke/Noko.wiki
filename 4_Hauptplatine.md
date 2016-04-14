@@ -19,4 +19,6 @@ Des weiteren sind einige **Siebkondensatoren** auf der Hauptplatine untergebrach
 Fertig gelötet und verdrahtet sollte die Platine ungefähr so aussehen:  
 ![NOKO Hauptplatine](http://www.nikolairadke.de/NOKO/untere_platine.png)  
 
+###Vorbereitung  
+
 
