@@ -11,7 +11,6 @@ Als Schnittstellen sind dort der **Ultraschallsensor**, die **(Taster-)LED**, da
 Eingebaut soll das ganze einmal ungefähr so aussehen:  
 ![Obere Platine](http://www.nikolairadke.de/NOKO/obere_platine.png)  
 
-
 ###Vorbereitung  
 
 Die **XXxXXmm** große Platine mit **26x20** Pinlöchern wird aus einer Streifenplatine gesägt. Dann werden die Löcher für **M3-Schrauben** zur Befestigung am Deckel und die kreisrunden Aussparungen für den **Ultraschallsensor**, analog zum Gehäuse ca. 17mm, (z.B. mit einem Kegelbohrer) gebohrt. Damit der Sensor richtig passt, braucht die Platine noch eine weitere Aussparung für den Quarz, die am besten mit einem Multitool gefräst wird.  
@@ -20,7 +19,7 @@ Die **XXxXXmm** große Platine mit **26x20** Pinlöchern wird aus einer Streifen
 
 Bevor die Bestückung beginnen kann, müssen nun noch die **Unterbrechungen** mit einem Unterbrecherwerkzeug, Bohrer oder Fräse wie im oberen Teil der folgenden Grafik eingezeichnet und die blau dargestellten **Lötbrücken** erstellt werden:
 
-![Obere Platine](http://www.nikolairadke.de/NOKO/noko_layout_small_1_wiki.png)  
+![Obere Platine](http://www.nikolairadke.de/NOKO/NOKO_layout_small_wiki.png)  
 [Vergrößern](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_layout_small.png)  
 
 ###Bestückung der Platine
@@ -43,7 +42,7 @@ Hier werden ebenfalls alle Pins mit der Platine verlötet.
 
 Als nächstes folgt die eigentliche Verlötung der Komponenten untereinander, wie auf den folgenden Grafiken vorgesehen:
 
-![Obere Platine Beschaltung](http://www.nikolairadke.de/NOKO/noko_layout_small_2_wiki.png)  
+![Obere Platine Beschaltung](http://www.nikolairadke.de/NOKO/NOKO_layout_small_2_wiki.png)  
 [Vergrößern](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_layout_small_2.png) 
 
 * **Display, EEPROM und Echtzeituhr** werden mit **5V, GND, SDA** und SCL** verbunden. Das Display wurde, wie auf dem Foto, mit einem Stecker displayseitig verbunden, kann aber auch direkt angelötet werden. 
