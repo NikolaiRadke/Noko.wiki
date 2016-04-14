@@ -14,7 +14,7 @@ Zuerst wird das Lademodul angebracht. Dazu müssen zuvor **vier Pins** eingelöt
 Das zuvor eingestellte Modul wird ebenfalls mit **vier Pins** versehen und auf die Platine gelötet. Der Verstärker wird über die erstellte Lötbrücke versorgt, die untere 6,5V-Bahn mit **VOUT+** verbunden.  
 
 * **Stecker S2**  
-Ladespannung und Ein-/Ausschalter über das Poti werden hierüber gelegt. **Alle Pins** werden verlötet. Von hier führt auch ein Kabel über ein weiteres, kurzes Kabel zum **1,0K-Widerstand**. Die Pinbelegung wurde bereits im [Teil 3: Kabel](3_Kabel) vorgestellt.    
+Ladespannung und Ein-/Ausschalter über das Poti werden hierüber gelegt. **Alle Pins** werden verlötet. Von hier führt auch ein Kabel über ein weiteres, kurzes Kabel zum **1,0K-Widerstand**, der am Arduino mit **A7** verbunden wird. So kann NOKO feststellen, ob er geladen wird. Die Pinbelegung wurde bereits im [Teil 3: Kabel](3_Kabel) vorgestellt.    
 
 * **USB-Hub**  
 Das vordere Anschlusskabel wird von der Buchse befreit und aufgetrennt. **USB+, D- weiß, D+ grün** werden mit **S2** verbunden, **GND** unten auf die GND-Leiste, wo auch ein Siebkondensator sitzt. Festgemacht wird der Hub durch zwei starre Kabel, die hinter der Unterbrechung auf der Platine verlötet werden. Schön straff, dann sitzt er für die Ewigkeit.  
