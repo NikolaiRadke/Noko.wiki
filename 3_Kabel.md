@@ -1,7 +1,5 @@
 #Bauanleitung Technik
 
-WIRD GERADE ERSTELLT
-
 ##Teil 3: Kabel
 
 NOKO wird seine Ladespannung über **USB** beziehen. Ebenso werden die Datenleitungen verwendet, um auf den Arduino und das MP3-Modul über den HUB zugreifen zu können. Des weiteren wird die Verbindung der **oberen** mit der **unteren** Platine über den 16-poligen Stecker **S1** hergestellt. Auch das **Poti** soll im unteren Gehäuseteil liegen. Das wiederum wird über dem 10-poligen Stecker **S2** mit der Hauptplatine verbunden.
