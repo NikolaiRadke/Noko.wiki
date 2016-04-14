@@ -6,7 +6,7 @@ WIRD GERADE ERSTELLT
 
 Nun werden die **Module** an der Platine angebracht und deren **Stromversorgung** gemacht. Die Lötbrücken auf der Rückseite werden hier gold dargestellt. Aus Gründen der Übersichtlichkeit werden hier und in den folgenden Grafiken (wie schon bei der oberen Platine) eher schematisch dargestellt. Für ordentliche Verlegung ist jeder selbst verantwortlich :-)  
 
-![Layout unten](http://www.nikolairadke.de/NOKO/NOKO_layout_up_power_wiki.png)  
+![Layout unten](http://www.nikolairadke.de/NOKO/NOKO_layout_up_power_wiki2.png)  
 [Vergrößern](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_layout_up_power.png)   
 
 * **Lademodul TP4056**  
