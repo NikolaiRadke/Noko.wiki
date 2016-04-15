@@ -39,7 +39,7 @@ sowie
 
 ###Step-up-Modul einstellen  
 Vor dem Einbau ist es wichtig, am Modul die Spannung auf **6,5V** einzustellen. Dazu schließt man die **Batterie** an und verstellt am kleinen *blauen Poti* die Spannung, bis das Multimeter den gewünschten Wert anzeigt.  
-**Hinweis:** Das Modul lässt sich scheinbar nur im hinteren Einstellungsbereich des Potis tatsächlich einstellen. Hier ist also Fingerspitzengefühl gefragt.  
+**Hinweis:** Das Modul lässt sich scheinbar nur im hinteren Einstellungsbereich des Potis tatsächlich einstellen. Hier ist also Fingerspitzengefühl gefragt. Ein kleiner Tropfen **Nagellack** auf der Stellschraube verhindert ein versehentliches nachstellen.    
 
 ###Radio tuning
 Wird das Radio verwendet, so kann es für einen besseren Empfang mit einer **externen Antenne** vorbereitet werden.
