@@ -1,7 +1,5 @@
 #Bauanleitung Technik
 
-WIRD GERADE ERSTELLT
-
 ##Teil 4.3: Verstärker  
 
 Etwas Aufwändiger wird der Verstärker, da es für NOKO ja keine geeignete Modul-Lösung auf dem Markt gibt - oder mit Blick in eine schöne Zukunft: gab. Zum Glück kommt der TDA7053a mit nur wenig Komponenten aus. Ein Blick auf die [Schaltung](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_Amp.png) zeigt, dass der Verstärker über das **MOSFET** ein- und ausgeschaltet wird, um Strom zu sparen.  
@@ -61,6 +59,6 @@ Damit wäre die Hauptplatine soweit fertig. Auch **Stecker S1** ist somit vollst
 Nach einem weiteren **Prüf- und Messmarathon** kann NOKO nun eingeschaltet werden. Er sollte sich mit zwei Tönen melden. Ist der Sensor nahe genug, wird sich NOKO auch sprachlich melden. Ansonsten einfach die Nase gedrückt halten. Wie NOKO nun ausführlich auf Radio, Hörspiele und MP3s getestet werden kann, wird in der [Anleitung](https://github.com/NikolaiRadke/NOKO/wiki/Anleitung) beschrieben.  
 
 ###Und weiter
-Fast geschafft. Nun noch einige Handgriffe in [Teil 4.5: abschließende Arbeiten](4_5_Abschliessende_Arbeiten und NOKOs Innenleben ist fertig!  
+Fast geschafft. Nun noch einige Handgriffe in [Teil 4.5: abschließende Arbeiten](4_5_Abschliessende_Arbeiten) und NOKOs Innenleben ist fertig!  
 Wer es bis hier geschafft hat ohne ein einziges Mal zu fluchen, bekommt eine **Tafel Schokolade**. Kein Witz.  
 
