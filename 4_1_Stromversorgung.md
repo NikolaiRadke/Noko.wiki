@@ -40,7 +40,7 @@ Das IRF5305 soll die Stromversorgung für den Verstärker schalten. An **Source*
 * **Verstärker**  
 Der TDA7053a wird mit allen Pins an der Platine verlötet. Die Spannung erhält er aus dem **Drain** des **MOSFET**. **GND** ist schon vorhanden, er sitzt auf der **GND-Leiste**.  
 
-* **Relais**
+* **Relais**  
 Das Relais wird ebenfalls mit allen Pins verlötet. **GND** kommt über zuvor erstellte **Lötbrücken**.  
 
 * **Radio**  
