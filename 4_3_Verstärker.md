@@ -2,14 +2,15 @@
 
 ##Teil 4.3: Verstärker  
 
-Etwas aufwändiger wird der Verstärker, da es für NOKO ja keine geeignete Modul-Lösung auf dem Markt gibt - oder mit Blick in eine schöne Zukunft: gab. Zum Glück kommt der TDA7053a mit nur wenig Komponenten aus. Ein Blick auf die [Schaltung](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_Amp.png) zeigt, dass der Verstärker über das **MOSFET** ein- und ausgeschaltet wird, um Strom zu sparen.  
+Etwas aufwändiger wird der Verstärker, da es für NOKO ja keine geeignete Modul-Lösung auf dem Markt gibt - oder mit Blick in eine schöne Zukunft: gab. Zum Glück kommt der TDA7053a mit nur wenig Komponenten aus. Ein Blick auf die [Schaltung](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_Amp.png) zeigt, dass der Verstärker über das **MOSFET** ein- und ausgeschaltet wird, um Strom zu sparen und völlige Geräuschfreiheit im Ruhezustand zu sichern.  
 
-Das Weiteren liegen seine **Eingänge** hinter dem **Relais**, das 2x2 Kanäle schaltet:  
+Das Weiteren werden seine Eingänge über das Relais geschaltet, das  im Normalzustand
 * **Links MP3, Radio, Piepton**  
 * **Rechts MP3, Radio**  
-und  
+und bei angewähltem AUX-Eingang  
 * **Links AUX**  
 * **Rechts AUX**  
+mit den Verstärkereingängen verbindet.  
 
 So kann NOKO gleichzeitig Radio spielen, sich dabei über unsachgemäße Bedienung seiner Nase beschweren und Alarmtöne ausgeben. AUX hingegen bleibt separat, da soll er mal brav seine Klappe halten.  
 
