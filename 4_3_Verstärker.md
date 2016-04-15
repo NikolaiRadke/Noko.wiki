@@ -13,7 +13,7 @@ und
 
 So kann NOKO gleichzeitig Radio spielen, sich dabei über unsachgemäße Bedienung seiner Nase beschweren und Alarmtöne ausgeben. AUX hingegen bleibt separat, da soll er mal brav seine Klappe halten.  
 
-Die Kanäle der Module werden vor dem Relais summiert und mit **1µ Siebkondensatoren** (bzw. **0,1µ und R2,7k** für den Piepton) versehen, bevor sie hinter den Relaisausgängen über weitere **0,47µ Kondensatoren** in den Verstärkereingang gehen. Die **Ausgänge** des Verstärkers werden dann über **Stecker S1** nach oben zu den **Lautsprechern** geführt. Die **Lautstärkeregelung** erfolgt über das **Poti**. Die **Zuleitungen** von MP3, Radio und AUX erfolgt über **abgeschirmte Leitungen**.
+Die Kanäle der Module werden vor dem Relais summiert und mit **1µ Siebkondensatoren** (bzw. **0,1µ und R2,7k** für den Piepton) versehen, bevor sie hinter den Relaisausgängen über weitere **0,47µ Kondensatoren** in den Verstärkereingang gehen. Die **Ausgänge** des Verstärkers werden dann über **Stecker S1** nach oben zu den **Lautsprechern** geführt. Die **Lautstärkeregelung** erfolgt über das **Poti**. Die **Zuleitungen** von MP3, Radio und AUX erfolgen über **abgeschirmte Leitungen**.
 
 ###passiven Elemente
 
