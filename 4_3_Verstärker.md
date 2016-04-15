@@ -31,4 +31,10 @@ Die Elkos werden aufgrund fehlender geeigneter Symbole (und fauler Ausreden) als
 Nun werden die nicht-abgeschirmten Zuleitungen verlegt. 
 
 * **Arduino** 
-**D6** liegt am **Gate** des **MOSFET**, um die Stromzufuhr mit 6,5V zum Verstärker zu schalten. **ACHTUNG:** LOW bedeutet EIN, HIGH bedeutet aus. **D7** schaltet das Relais.  
+**D6** liegt am **Gate** des **MOSFET**, um die Stromzufuhr mit 6,5V zum Verstärker zu schalten, wobei LOW=EIN und HIGH=AUS bedeuten. **D7** schaltet das Relais. **D11** liefert die Pieptöne.  
+
+* **Stecker S2**  
+Eine Leitung nach S2, die über eine weitere Leitung in den Verstärker führt, regelt die Lautstärke über das Poti.  
+
+* **Stecker S1**  
+Hier werden die Ausgänge **L+, L-, R+ und R-** über S1 nach oben zu den Lautsprechern geführt.  
