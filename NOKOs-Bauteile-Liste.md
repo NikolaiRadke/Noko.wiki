@@ -19,12 +19,12 @@
 ### NOKO
 
 **2** Lochstreifenplatinen 160x100mm, 2,54mm Rastermass  
-**2** Hartpapierplatine ohne Kupferauflage, ca. 40x20mm (als Schutz für die Lautsprecher)  
+**2** Hartpapierplatinen ohne Kupferauflage, ca. 40x20mm (als Schutz für die Lautsprecher)  
 **2** Micro-USB-Kabel mit Winkel rechts (Stecker sind schwer zu löten)  
 **4** Taster, flach und breit!  
-**1** LED, Farbe beliebig - oder 3 Taster und eine Taster-LED für die Nase (empfohlen)   
+**1** LED, Farbe beliebig - oder 3 Taster und eine Taster-LED-Kombination für die Nase (empfohlen)   
 **1** Elko 220µ  
-**5** Elko 100µ  
+**5** Elkos 100µ  
 **1** C 0,1µ  
 **1** R 4,7k  
 **3** R 2,2k  
@@ -46,7 +46,7 @@
 **1** Printrelais ST3 001 H5W  
 **1** Poti 470k logarithmisch mit Schalter  
 **1** Elko 220µ  
-**7** Elko 1µ   
+**7** Elkos 1µ   
 **3** C 0,47µ   
 **1** C 0,1µ  
 **1** R1 100k  
