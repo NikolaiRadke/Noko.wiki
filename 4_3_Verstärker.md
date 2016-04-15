@@ -17,7 +17,7 @@ Die Kanäle der Module werden vor dem Relais summiert und mit **1µ Siebkondensa
 
 ###passive Elemente
 
-* **6** 1µ Elko  
+* **6** 1µ Elkos  
 * **2** 0,47µ Kondensatoren
 * **1** 0,1µ Kondensator
 * **1** 2,7k Widerstand  
