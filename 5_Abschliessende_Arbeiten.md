@@ -14,11 +14,11 @@ Die beiden USB-Kabel mit dem **Winkelstecker** werden zunächst vom großen USB-
 
 ###Akku
 
-Bevor die Platine im Gehäuse verschraubt wird, muss zuvor der **Akku** auf ihrer Rückseite befestigt werden. Das geht z.B. mit **klebenden Klettstreifen**. Alternativ kann auch **Montageband** verwendet werden. Dazu sollte aber NOKO zuvor wirklich auf Herz und Nieren geprüft werden, das Zeug klebt teuflisch!  
+Bevor die Hauptplatine im Gehäuse verschraubt wird, muss zuvor der **Akku** auf ihrer Rückseite befestigt werden. Das geht z.B. mit **klebenden Klettstreifen**. Alternativ kann auch **Montageband** verwendet werden. Dazu sollte aber NOKO zuvor wirklich auf Herz und Nieren geprüft werden, das Zeug klebt teuflisch!  
 
 ###Hauptplatine
 
-Die Hauptplatine wird auf die Muttern der **M3-Schrauben** im unteren Gehäuseteil gelegt und mit jeweils einer weiteren Mutter **handfest** verschraubt. Beide **Flachbandkabel** können nun noch auf eine angenehme Länge gekürzt werden, es wird bestimmt arg voll im Gehäuse. Kabel **S1** sollte zudem vorgefaltet werden. Das geht am Besten, indem es mit einem Fön erwärmt wird.  
+Die Hauptplatine wird auf die Muttern der **M3-Schrauben** im unteren Gehäuseteil gelegt und mit jeweils einer weiteren Mutter **handfest** verschraubt. Beide **Flachbandkabel** können nun noch auf eine angenehme Länge gekürzt werden, es wird bestimmt arg voll im Gehäuse. Dabei werden jedoch die Stecker unbrauchbar. Kabel **S1** sollte zudem vorgefaltet werden. Das geht am Besten, indem es mit einem Fön erwärmt wird.  
 
 ###Gehäuse
 
@@ -32,4 +32,4 @@ Zu guter Letzt können noch offene Stellen mit etwas **Silikon** abgedichtet wer
 ###Und weiter
 Gratulation! NOKO ist soweit fertig und sollte nun einige Zeit, evtl. Tage, umfangreich getestet werden. Aber ist er wirklich fertig? Nein. NOKO wäre nicht NOKO ohne ein **monströses Kostüm!**  
 
-Wird NOKO als läuf- bzw. lebensfähig befunden, kann nun seine Hülle angefertigt werden. Damit geht es hier weiter mit der [Bauanleitung Monster](NOKO_Huelle).
+Wird NOKO als lauf- bzw. lebensfähig befunden, kann nun seine Hülle angefertigt werden. Damit geht es hier weiter mit der [Bauanleitung Monster](NOKO_Huelle).
