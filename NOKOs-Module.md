@@ -66,11 +66,11 @@ Als netzunabhängige Stromversorgung dient ein Lithium-Polymer Akku mit **3,7V**
 
 NOKOs Akku wird über dieses Lademodul mit **5V, 1A** aufgeladen. Der USB-Anschluss bleibt ungenutzt. Ein einzelnes Modul kostet **1€**, zehn davon **3,50€**. 
 
-### Step Up-Modul
+### Step Up-Modul MP3608  
 
 ![NOKO Stepup](http://www.nikolairadke.de/NOKO/new_step-up.png)
 
-Die meisten Module laufen mit 5V. Der Verstärker benötigt jedoch etwa **6,5V**. Die Spannung aus dem Akku wird mit Hilfe dieses MP3608-Spannungswandlers auf 6,5V erhöht und stellt bis zu **2A** bereit. Das genügt, um auch hohe Lastspitzen zu stemmen. 3,3V für das optionale Radio liefert der Spannungswandler im Arduino. Die anderen Module werden mit Hilfe eines L5940V5-Regulators mit 5V versorgt.  
+Die meisten Module laufen mit 5V. Der Verstärker benötigt jedoch etwa **6,5V**. Die Spannung aus dem Akku wird mit Hilfe dieses Spannungswandlers auf 6,5V erhöht und stellt bis zu **2A** bereit. Das genügt, um auch hohe Lastspitzen zu stemmen. 3,3V für das optionale Radio liefert der Spannungswandler im Arduino. Die anderen Module werden mit Hilfe eines L5940V5-Regulators mit 5V versorgt.  
 
 Versuche, NOKO mithilfe des deutlich stärkeren XL6009 zu betreiben, scheiterten, da dieser Step Up bei Eingangsspannungen unter 4V einbricht. Bei normalen LiPo-Akkus ist das natürlich suboptimal.  
 
