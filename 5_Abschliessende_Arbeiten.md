@@ -20,11 +20,13 @@ Bevor die Platine im Gehäuse verschraubt wird, muss zuvor der **Akku** auf ihre
 
 ###Hauptplatine
 
-Die Hauptplatine wird auf die Muttern der **M3-Schrauben** im unteren Gehäuseteil gelegt und mit jeweils einer weiteren Muttern **handfest** verschraubt. 
+Die Hauptplatine wird auf die Muttern der **M3-Schrauben** im unteren Gehäuseteil gelegt und mit jeweils einer weiteren Muttern **handfest** verschraubt. Beide **Flachbandkabel** können nun noch auf eine angenehme Länge gekürzt werden, es wird bestimmt arg voll im Gehäuse. Kabel **S1** sollte zudem vorgefaltet werden. Das geht am Besten, indem es mit einem Fön erwärmt wird.  
 
-Beide **Flachbandkabel** können nun noch auf eine angenehme Länge gekürzt werden, es wird bestimmt arg voll im Gehäuse. Kabel **S1** sollte zudem vorgefaltet werden. Das geht am Besten, indem es mit einem Fön erwärmt wird.  
+###Gehäuse
 
-Jetzt sollte auch das **Poti** verschraubt werden, das von nun an immer im Weg sein wird. den Regler also ruhig etwas kürzen.
+Jetzt sollte auch das **Poti** verschraubt werden, das von nun an immer im Weg sein wird. den Regler also ruhig etwas kürzen. Um Ordnung in die vielen Kabelverbindungen zu bekommen, sollten einige mit **Kabelbindern** versehen werden, die zudem als Zugentlastung dienen und NOKO erschütterungsfester machen. Jetzt ist das Innenleben des Gehäuses fertig und kann, sofern Kabel nicht anders und womöglich (deutlich) effizienter verlegt worden sind, so aussehen:
 
 ![Stecker S2](http://www.nikolairadke.de/NOKO/innenleben_aufgeklappt.png)  
 [Vergrößern](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_inside.png)  
+
+Zu guter Letzt können noch offene Stellen mit etwas Silikon **abgedichtet werden**. Nun kann das Gehäuse geschlossen werden. Vielleicht müssen noch Kondensatoren umgebogen oder Kabel hin- und hergeschoben werden. Hierbei ist leider auch etwas Mut gefragt...
