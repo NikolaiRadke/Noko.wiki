@@ -2,7 +2,7 @@
 
 ##Teil 4.3: Verstärker  
 
-Etwas Aufwändiger wird der Verstärker, da es für NOKO ja keine geeignete Modul-Lösung auf dem Markt gibt - oder mit Blick in eine schöne Zukunft: gab. Zum Glück kommt der TDA7053a mit nur wenig Komponenten aus. Ein Blick auf die [Schaltung](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_Amp.png) zeigt, dass der Verstärker über das **MOSFET** ein- und ausgeschaltet wird, um Strom zu sparen.  
+Etwas aufwändiger wird der Verstärker, da es für NOKO ja keine geeignete Modul-Lösung auf dem Markt gibt - oder mit Blick in eine schöne Zukunft: gab. Zum Glück kommt der TDA7053a mit nur wenig Komponenten aus. Ein Blick auf die [Schaltung](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_Amp.png) zeigt, dass der Verstärker über das **MOSFET** ein- und ausgeschaltet wird, um Strom zu sparen.  
 
 Das Weiteren liegen seine **Eingänge** hinter dem **Relais**, das 2x2 Kanäle schaltet:  
 * **Links MP3, Radio, Piepton**  
@@ -49,7 +49,7 @@ Die Abschirmungen werden an ein jeweils möglichst nahe liegendes **GND** gelegt
 Die AUX-Leitungen werden von oben durch den **Stecker S1** zu den zuleitenden Elkos geführt.  
 
 * **Radio**  
-Auch hier werden, wie beim MP3-Modul, die beiden Kanäle zu Ihren Elkos vor dem Summierpunkt gelötet. Zusätzlich muss aber noch die **externe Antenne** angebracht werden, die an dem Pin zwischen den beiden Kanälen angebracht wird. Als Antenne eignet sich Schaltlitze. Sie sollte eine Länge von Lambda/4 haben, also etwa **75 cm**. Die Antenne wird durch ein kleines Loch im Gehäuse neben dem Modul nach außen geführt. Als professionelle Zugentlastung dient ein lockerer Knoten.
+Auch hier werden, wie beim MP3-Modul, die beiden Kanäle zu ihren Elkos vor dem Summierpunkt gelötet. Zusätzlich muss aber noch die **externe Antenne** angebracht werden, die an dem Pin zwischen den beiden Kanälen angebracht wird. Als Antenne eignet sich Schaltlitze. Sie sollte eine Länge von Lambda/4 haben, also etwa **75 cm**. Die Antenne wird durch ein kleines Loch im Gehäuse neben dem Modul nach außen geführt. Als professionelle Zugentlastung dient ein lockerer Knoten.
 
 Damit wäre die Hauptplatine soweit fertig. Auch **Stecker S1** ist somit vollständig bestückt und sollte nun durchgemessen werden:
 
