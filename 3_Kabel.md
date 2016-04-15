@@ -8,9 +8,13 @@ Das hat den Vorteil, dass die untere Platine jederzeit entnommen werden kann, in
 
 Das Kabel ist eine entsetzliche Flickschusterei, aber es lohnt sich doch sehr, da es die Arbeit letztlich erheblich vereinfacht.  
 
+![Verbindungskabel mit S2](http://www.nikolairadke.de/NOKO/kabel1.png)  
+
+###AUX
+
 Der **AUX**-Anschluss ist eigentlich ein separates Kabel, dass mit dem USB-Stecker verbunden wird. Dazu kann eines der Schraublöcher in der Portverkleidung aufgebohrt werden. Ein wenig Gaffa und Kabelbinder tun es aber auch. Natürlich muss noch ein passendes Loch in die obere Gehäuseschale gebohrt oder mit dem Lötkolben geschmolzen werden. Zur Zugentlastung bieten sich wieder Kabelbinder an.
 
-![Verbindungskabel mit S2](http://www.nikolairadke.de/NOKO/kabel1.png)  
+###USB, S2 und Poti
 
 Das **USB-Kabel** wird aufgetrennt und mit den Enden das **Flachbandkabels** gemäß der folgenden Grafik verbunden Die Verbindungen werden zur Sicherheit in einer **Schleife** gemacht und verschrumpft.  
 
