@@ -55,3 +55,4 @@ Damit wäre die Hauptplatine soweit fertig. Auch **Stecker S1** ist somit vollst
 ![Stecker S1](http://www.nikolairadke.de/NOKO/NOKO_layout_s1_wiki.png)  
 [Vergrößern](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_layout_s1.png)  
 
+Nach einem weiteren **Prüf- und Messmarathon** kann NOKO nun eingeschaltet werden. Er sollte sich mit zwei Tönen melden. Ist der Sensor nahe genug, wird sich NOKO auch sprachlich melden. Ansonsten einfach die Nase gedrückt halten. Wie NOKO nun ausführlich auf Radio, Hörspiele und MP3s getestet werden kann, wird in der [Anleitung](https://github.com/NikolaiRadke/NOKO/wiki/Anleitung) beschrieben.  
