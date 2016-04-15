@@ -43,7 +43,7 @@ Hier werden die Ausgänge **L+, L-, R+ und R-** über S1 nach oben zu den Lautsp
 Die Abschirmungen werden an ein jeweils möglichst nahe liegendes **GND** gelegt.
 
 * **MP3-Modul**  
-Von **LOUT** und **ROUT** Zu den Elkos vor dem Summierpunkt.  
+**LOUT** und **ROUT** zu den Elkos vor dem Summierpunkt legen.  
 
 * **AUX**   
 Die AUX-Leitungen werden von oben durch den **Stecker S1** zu den zuleitenden Elkos geführt.  
