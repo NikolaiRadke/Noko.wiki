@@ -13,9 +13,9 @@ Eingebaut soll das ganze einmal ungefähr so aussehen:
 
 Die **XXxXXmm** große Platine mit **26x20** Pinlöchern wird aus einer Streifenplatine gesägt. Dann werden die Löcher für **M3-Schrauben** zur Befestigung am Deckel und die kreisrunden Aussparungen für den **Ultraschallsensor**, analog zum Gehäuse ca. 17mm Durchmesser, gebohrt. Damit der Sensor richtig passt, braucht die Platine noch eine weitere Aussparung für den Quarz, die am besten mit einem Multitool gefräst wird.  
 
-**Hinweis:** Wenig Löterfahrung? Hier sind einige [Tipps](http://www.hobby-bastelecke.de/basteltips/loeten_platinen.htm). Ständiges Nachmessen mit dem Multimeter ist mehr als hilfreich und sollte obligatorisch sein, ebenso genug Werkstoffe und Bohrer zu haben. Bohrer brechen grundsätzlich Sonntags...  
+**Hinweis:** Wenig Löterfahrung? Hier sind einige [Tipps](http://www.hobby-bastelecke.de/basteltips/loeten_platinen.htm). Ständiges Nachmessen mit dem Multimeter ist mehr als hilfreich und sollte obligatorisch sein, wie genug Werkstoffe und Bohrer zu haben. Bohrer brechen grundsätzlich Sonntags...  
 
-Bevor die Bestückung beginnen kann, müssen nun noch die **Unterbrechungen** mit einem Unterbrecherwerkzeug, Bohrer oder Fräse wie im oberen Teil der folgenden Grafik eingezeichnet und die blau dargestellten **Lötbrücken** erstellt werden:
+Bevor die Bestückung beginnen kann, müssen nun noch die **Unterbrechungen** mit einem Unterbrecherwerkzeug, Bohrer oder Fräse, wie im oberen Teil der folgenden Grafik eingezeichnet, und die blau dargestellten **Lötbrücken** erstellt werden:
 
 ![Obere Platine](http://www.nikolairadke.de/NOKO/NOKO_layout_small_wiki.png)  
 [Vergrößern](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_layout_small.png)  
@@ -28,10 +28,10 @@ Diese Platine wurde zuerst entworfen, das Layout ist sukzessive entstanden und d
 Den Sensor in die Platine einlassen, er sollte ja dank der Aussparungen passgenau sitzen. Fest verbunden wird er mit zwei abisolierten **Kupferdrähten**, die durch die vorgegebenen Löcher auf der Sensorplatine und durch durch Löcher in der eigentlichen Platine geführt und **zusammengedreht** werden. Anschließend kürzen und umbiegen. Dabei natürlich darauf achten, dass keine Leiterbahn berührt wird, die genutzt wird. Dazu wurden vorab Unterbrechungen gemacht. Der Sensor hält nun bombenfest.
 
 * **Echtzeituhr**  
-Mit der Batterie nach oben wird die Platine mit der Echtzeituhr und dem kleineren EEPROM auf die Platine gesteckt. Die Beine wurden kreuzweise gebogen, um mehr Platz für Unterbrechungen zu haben und sich leichter verlöten zu lassen. Es werden aber nur **VCC** und **GND** benötigt. Am rechten Ende wurden zwei Pins nach oben bei **SDA** und **SCL** angelötet, um dort die Verbindung zum I2C-Bus leichter befestigen zu können. Anhand der oben eingezeichneten Lötbrücke kann **GND** schon mit der Platine verlötet werden, um das Modul zu fixieren.
+Mit der Batterie nach oben wird die Platine mit der Echtzeituhr auf die Platine gesteckt. Die Beine wurden kreuzweise gebogen, um mehr Platz für Unterbrechungen zu haben und sich leichter verlöten zu lassen. Es werden aber nur **VCC** und **GND** benötigt. Am rechten Ende werden zwei Pins nach oben bei **SDA** und **SCL** angelötet, um dort die Verbindung zum I2C-Bus leichter befestigen zu können. Anhand der oben eingezeichneten Lötbrücke kann **GND** schon mit der Platine verlötet werden, um das Modul zu fixieren.
 
 * **EEPROM**  
-Das IC wird auf die Platine gesteckt und kann mit jedem Bein verlötet werden. Dabei wird die untere Reihe mit einer Brücke versehen, da alle vier Pins auf **GND** gezogen werden. Neben dem eigentlichen Ground wird somit die Adresse im I2C-Bus definiert.
+Das IC wird auf die Platine gesteckt und muss mit jedem Bein verlötet werden. Dabei wird die untere Reihe mit einer Brücke versehen, da alle vier Pins auf **GND** gezogen werden. Neben dem eigentlichen GND wird somit die Adresse im I2C-Bus definiert.
 
 * **Wannensteckerbuchse S1**  
 Hier werden ebenfalls alle Pins mit der Platine verlötet.  
@@ -43,7 +43,7 @@ Als nächstes folgt die eigentliche Verlötung der Komponenten untereinander, wi
 ![Obere Platine Beschaltung](http://www.nikolairadke.de/NOKO/NOKO_layout_small_2_wiki.png)  
 [Vergrößern](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_layout_small_2.png) 
 
-* **Display, EEPROM und Echtzeituhr** werden mit **5V, GND, SDA** und SCL** verbunden. Das Display wurde, wie auf dem Foto, mit einem Stecker displayseitig verbunden, kann aber auch direkt angelötet und mit Schrumpfschlauch versehen werden. Keine Dupont-Stecker verwenden, da diese leicht brechen. NOKO soll ja stabil werden.
+* **Display, EEPROM und Echtzeituhr** werden mit **5V, GND, SDA** und SCL** verbunden. Das Display wurde, wie auf dem Foto, mit einem Stecker displayseitig verbunden, die Kabel können aber auch direkt angelötet und mit Schrumpfschlauch versehen werden. **Keine Dupont-Stecker** verwenden, da diese leicht brechen. NOKO soll ja stabil werden.
 
 * Der **Ultraschallsensor** wird mit **5V** und **GND** versehen, hinzu kommen **Echo** und **Trigger**. 
 
