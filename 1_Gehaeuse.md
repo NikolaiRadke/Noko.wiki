@@ -4,7 +4,9 @@
 
 Das Gehäuse muss natürlich Staub- und schmutzfrei sein. Ein Ersatzgehäuse wäre zudem praktisch, falls es doch mal brechen sollte, was aber bisher nicht passiert ist. Es kostet ja nicht allzu viel.  
 
-Zunächst werden die Aussparungen für die Geräte ausgeschnitten:
+###Aussparungen
+
+Zunächst werden die Aussparungen für die Geräte, z.B. mit einem Multitool, ausgeschnitten:
 
 ![Gehäuse](http://www.nikolairadke.de/NOKO/schema_gehaeuse.png);  
 
