@@ -18,6 +18,8 @@ Beide Buchsen sollten möglichst nah am Gehäuse liegen, damit NOKO keine hässl
 
 ###USB, S2 und Poti
 
+Der **USB-Anschluss** liegt natürlich außerhalb und kann durch dasselbe Loch des AUX-Kabels hinausgeführt werden. Das Kabel wird zusätzlich mit einer **Kabelschelle** und einer **M3-Schraube** samt Mutter am Gehäuse gesichert.
+
 Das **USB-Kabel** wird aufgetrennt und mit den Enden das **Flachbandkabels** gemäß des folgenden Diagrammes verbunden. Die Verbindungen werden zur Sicherheit in einer **Schleife** gemacht und verschrumpft, siehe oberes Foto.  
 
 ![Stecker S2](http://www.nikolairadke.de/NOKO/NOKO_layout_s2_wiki.png)  
@@ -27,8 +29,6 @@ Gleiches gilt für das **Poti**, dass ebenfalls an das Flachbandkabel angelötet
 * **10k-Widerstand**  
 * **110k-Widersand** - 10k+100k in Reihe
 * **1μ Elko** - um ein Knacken beim Einschalten des Verstärkers über das MOSFET zu verhindern.
-
-Der **USB-Anschluss** liegt natürlich außerhalb und kann durch dasselbe Loch des AUX-Kabels hinausgeführt werden. Das Kabel wird zusätzlich mit einer **Kabelschelle** und einer **M3-Schraube** samt Mutter am Gehäuse gesichert.
 
 ![Poti und S2](http://www.nikolairadke.de/NOKO/kabel2.png)  
 
