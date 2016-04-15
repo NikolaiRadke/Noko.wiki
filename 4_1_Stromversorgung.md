@@ -8,10 +8,10 @@ Nun werden die **Module** an der Platine angebracht und deren **Stromversorgung*
 [Vergrößern](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_layout_up_power.png)   
 
 * **Lademodul TP4056**  
-Zuerst wird das Lademodul angebracht. Dazu müssen zuvor **vier Pins** eingelötet werden. **IN+** und **IN-** kommen vom USB-Port, der über den Stecker **S2** verbunden ist. **BAT+** und **BAT-** werden mit der **Batterie** sowie dem **Step-up-Modul** an **VIN+** und **VIN-** verlötet. 
+Zuerst wird das Lademodul angebracht. Dazu müssen zuvor **vier Pins** eingelötet werden. **IN+** und **IN-** kommen vom USB-Port, der über den Stecker **S2** verbunden ist. **BAT+** wird mit der **Batterie** und dem **Step-up-Modul** verlötet, **BAT-** nur mit der Batterie. 
 
 * **Step-up-Modul MT3608**  
-Das zuvor eingestellte Modul wird ebenfalls mit **vier Pins** versehen und auf die Platine gelötet. Der Verstärker wird über die erstellte Lötbrücke versorgt, die untere 6,5V-Bahn mit **VOUT+** verbunden.  
+Das zuvor eingestellte Modul wird ebenfalls mit **vier Pins** versehen und auf die Platine gelötet. Die untere 6,5V-Bahn wird mit **VOUT+** verbunden.  
 
 * **Stecker S2**  
 Ladespannung und Ein-/Ausschalter über das Poti werden hierüber gelegt. **Alle Pins** werden verlötet. Die Pinbelegung wurde bereits im [Teil 3: Kabel](3_Kabel) vorgestellt. Von hier führt auch ein Kabel über ein weiteres, kurzes Kabel zum **1,0K-Widerstand**, der am Arduino mit **A7** verbunden wird. So kann NOKO feststellen, ob er geladen wird.  
@@ -38,7 +38,7 @@ Hier werden alle Pins verlötet. Die Module im oberen Modul beziehen über S1 ih
 Das IRF5305 soll die Stromversorgung für den Verstärker schalten. An **Source** liegen entsprechend **6,5V**, die direkt neben dem Regulator abgegriffen werden. 
 
 * **Verstärker**  
-Der TDA7053a wird mit allen Pins an der Platine verlötet. Die Spannung erhält er aus dem **Drain** des **MOSFET**. **GND** ist schon vorhanden, er sitzt auf der **GND-Leiste**.  
+Der TDA7053a wird mit allen Pins an der Platine verlötet. Zur Wärmeabfuhr ist auf guten Kontakt des ICs mit der Platine zu achten. Zudem sollte dünn Wärmeleitpaste auf die Unterseite des ICs verteilt werden. Die Spannung erhält er aus dem **Drain** des **MOSFET**. **GND** ist schon vorhanden, er sitzt auf der **GND-Leiste**.  
 
 * **Relais**  
 Das Relais wird ebenfalls mit allen Pins verlötet. **GND** kommt über zuvor erstellte **Lötbrücken**.  
