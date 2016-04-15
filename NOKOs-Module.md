@@ -66,7 +66,7 @@ Als netzunabhängige Stromversorgung dient ein Lithium-Polymer Akku mit **3,7V**
 
 NOKOs Akku wird über dieses Lademodul mit **5V, 1A** aufgeladen. Der USB-Anschluss bleibt ungenutzt. Ein einzelnes Modul kostet **1€**, zehn davon **3,50€**. 
 
-### Step Up-Modul MP3608  
+### Step Up-Modul MT3608  
 
 ![NOKO Stepup](http://www.nikolairadke.de/NOKO/new_step-up.png)
 
