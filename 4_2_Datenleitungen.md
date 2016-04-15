@@ -14,7 +14,7 @@ Nun wird die eigentliche Kommunikation mit den Modulen hergestellt und die Gerä
 **D2** wird über einen **1.0K-Widerstand** an **TX** angeschlossen. **D3** führt direkt über die Kupferbahn an **RX**. Dies ist die serielle Verbindung, über die das Modul vom Arduino seine Steuersignale erhält. An **D4** liegt mit einem Umweg über eine **Lötbrücke** der **Busy-Pin**. So weiß der Arduino, ob das Modul noch spielt. Das ist zuverlässiger, als über die serielle Verbindung. Damit das Signal ein klares HIGH wird, ist die Leitung zudem über ein **4,7k-Widerstand** an **5V** angeschlossen.  
 
 * **Stecker S1**  
-**SDA-, SCL-, Echo-, A0 und Trigger-Leitung** werden mit der Wannenstiftbuchse verbunden und somit an die obere Platine geführt. Zudem wird von **D10** die LED-Leitung mit dem dazwischen liegenden **330 Ohm-Widerstand** als Vorwiderstand angelötet.  
+**SDA-, SCL-, Echo-, A0- und Trigger-Leitung** werden mit der Wannenstiftbuchse verbunden und somit an die obere Platine geführt. Zudem wird von **D10** die LED-Leitung mit dem dazwischen liegenden **330 Ohm-Widerstand** als Vorwiderstand angelötet.  
 
 * **Radio**  
 Die Busverbindungen **SDA** und **SCL** werden, wie zuvor die Stromverbindung, aus Platzgründen am hinteren Teil der Platine angeschlossen. Zudem braucht das Radio noch eine Verbindung von **D5** zu **RST**.  
