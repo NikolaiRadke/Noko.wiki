@@ -21,12 +21,12 @@ Fertig gelötet und verdrahtet sollte die Platine ungefähr so aussehen:
 
 NOKOs Hauptplatine wird aus einer Lochstreifenplatine geschnitten und misst **144x100mm**, mit **59x39 Pins**. Von der Bestückungsseite aus gesehen links unten muss zudem eine **49x20mm** große Aussparung gesägt werden, was **15x8 Pins** entspricht. An diese Stelle kommt später das Poti. Nun folgen noch die vier Löcher für **vier lange M3-Schrauben**. Siehe Grafik etwas weiter unten.
 
-Die Platine kann nun in das Gehäuse mit **Bestückungsseite oben** gelegt werden, um die Bohrlöcher an die Innenseite der Gehäuseunterseite anzuzeichnen. Platine wieder herausnehmen, Löcher bohren, Schrauben hindurch und innen mit jeweils **zwei Muttern** befestige, handfest. Die zweite Mutter dient als Abstandhalter zum Gehäuse.  
+Die Platine kann nun in das Gehäuse mit **Bestückungsseite oben** gelegt werden, um die Bohrlöcher an die Innenseite der Gehäuseunterseite anzuzeichnen. Platine wieder herausnehmen, Löcher bohren, Schrauben hindurch und innen mit jeweils **zwei Muttern** befestigen, handfest. Die zweite Mutter dient als Abstandhalter zum Gehäuse.  
 
-Anschießend können die **Unterbrechungen** erstellt werden. Die **Lötbrücken** können gleich angebracht werden, wer sich traut kann diese erst während der Bestückung anbringen, was etwas Arbeit spart, die sie so nicht wieder erhitzt werden müssen.  In der unteren Grafik sind die Lötbrücken wieder blau dargestellt. 
+Anschießend können die **Unterbrechungen** erstellt werden. Die **Lötbrücken** können gleich angebracht werden, wer sich traut kann diese erst während der Bestückung anbringen, was etwas Arbeit spart, da sie so nicht wieder erhitzt werden müssen. In der unteren Grafik sind die Lötbrücken wieder blau dargestellt. 
 
-Vorab ist es auch sinnvoll gleich die **Siebkondensatoren** einzulöten. Gemäß Grafik wären das
-* **1 220μ Elkos**
+Vorab ist es auch sinnvoll, gleich die **Siebkondensatoren** einzulöten. Gemäß Grafik wären das
+* **1 220μ Elko**
 * **4 100μ Elkos**
 * **1 100nF Kondensator**  
 sowie  
@@ -47,4 +47,4 @@ Hierzu muss eine Unterbrechung zwischen **C5** und **L1** gemacht werden:
 ![Si4704 tuning](http://www.nikolairadke.de/NOKO/si4703_mod.png)  
 
 ###Und weiter  
-Nun kann mit er Bestückung begonnen werden. Das passiert gleichzeitig mit dem Legen der Spannungsleitungen in [Teil 4.1: Stromversorgung](4_1_Stromversorgung).  
+Nun kann mit der Bestückung begonnen werden. Das passiert gleichzeitig mit dem Legen der Spannungsleitungen in [Teil 4.1: Stromversorgung](4_1_Stromversorgung).  
