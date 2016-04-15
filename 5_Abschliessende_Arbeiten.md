@@ -6,7 +6,7 @@ WIRD GERADE ERSTELLT
 
 Damit die Kommunikation mit dem hauseigenen **PC/Mac/Wasauchimmer** zum Arduino und zum MP3-Player funktioniert, müssen noch die USB-Anschlüsse der beiden Module mit dem **USB-Hub** verbunden werden. 
 
-![Winkelstecker](http://www.nikolairadke.de/NOKO/winkelstecker_usb.png)  
+![Winkelstecker](http://www.nikolairadke.de/NOKO/usb_winkelstecker.png)  
 
 Die beiden USB-Kabel mit dem **Winkelstecker** werden zunächst vom großen USB-A Port getrennt und anschließend auf eine gute Länge gekürzt. Gleiches geschieht mit den drei **Ausgängen des Hubs**. Anschließend werden jeweils die **grünen** und **weißen** Kabel verlötet und veschrumpft. Blau und rot werden nicht benötigt. Nun werden noch die beiden Stecker in die Module gesteckt.  
 
