@@ -18,7 +18,11 @@ Beide Buchsen sollten möglichst nah am Gehäuse liegen, damit NOKO keine hässl
 
 ###USB, S2 und Poti
 
-Das **USB-Kabel** wird aufgetrennt und mit den Enden das **Flachbandkabels** gemäß der folgenden Grafik verbunden Die Verbindungen werden zur Sicherheit in einer **Schleife** gemacht und verschrumpft.  
+Das **USB-Kabel** wird aufgetrennt und mit den Enden das **Flachbandkabels** gemäß der folgenden Grafik verbunden. 
+Die Verbindungen werden zur Sicherheit in einer **Schleife** gemacht und verschrumpft.  
+
+![Stecker S2](http://www.nikolairadke.de/NOKO/NOKO_layout_s2_wiki.png)  
+[Vergrößern](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_layout_s2.png)  
 
 Gleiches gilt für das **Poti**, dass ebenfalls an das Flachbandkabel angelötet wird. Hierzu müssen allerdings noch Bauteile angebracht werden, um die Lautstärke besser regulieren zu können. Bei diesem NOKO wurden sie gemäß [Schaltplan Verstärker](https://github.com/NikolaiRadke/NOKO/tree/master/schematics/NOKO_Amp.png) direkt am Poti angelötet: 
 * **10k-Widerstand**  
@@ -27,10 +31,8 @@ Gleiches gilt für das **Poti**, dass ebenfalls an das Flachbandkabel angelötet
 
 Der **USB-Anschluss** liegt natürlich außerhalb und kann durch dasselbe Loch des AUX-Kabels hinausgeführt werden. Das Kabel wird zusätzlich mit einer **Kabelschelle** und einer **M3-Schraube** samt Mutter am Gehäuse gesichert.
 
-![Stecker S2](http://www.nikolairadke.de/NOKO/NOKO_layout_s2_wiki.png)  
-[Vergrößern](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_layout_s2.png)  
-
 ![Poti und S2](http://www.nikolairadke.de/NOKO/kabel2.png)  
+
 So soll es dann aussehen. Auch hier beim Verbinden die **Schleife** nicht vergessen. Für das Poti kann schon ein entsprechendes Loch in der Unterseite vorbereitet werden. Allerdings sollte es erst **ganz zum Schluss** eingebaut werden, da es schrecklich im Weg ist.  
 
 Das andere Ende des Flachbandkabels wird noch mit dem **10-poligen Stecker** (ohne Zugentlastung, die nimmt zu viel Platz weg!) versehen.
