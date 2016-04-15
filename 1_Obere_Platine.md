@@ -6,14 +6,14 @@ Diese Platine beherbergt, mit Ausnahme des Potis, die Benutzerschnittstellen sow
 
 Als Schnittstellen sind dort der **Ultraschallsensor**, die **(Taster-)LED**, das **Display** sowie die Anschlüsse für die weiteren **Taster** untergebracht. Verbunden wird die Platine mit der Hauptplatine in der unteren Gehäuseschale über ein Flachbandkabel mit **Stecker S1**, das einen **16-poligen Sockel** benötigt. Von ihm gehen zudem die Leitungen für **USB** und **AUX** nach unten.
 
-Eingebaut soll das ganze einmal ungefähr so aussehen:  
+Eingebaut soll das Ganze einmal ungefähr so aussehen:  
 ![Obere Platine](http://www.nikolairadke.de/NOKO/obere_platine.png)  
 
 ###Vorbereitung  
 
 Die **XXxXXmm** große Platine mit **26x20** Pinlöchern wird aus einer Streifenplatine gesägt. Dann werden die Löcher für **M3-Schrauben** zur Befestigung am Deckel und die kreisrunden Aussparungen für den **Ultraschallsensor**, analog zum Gehäuse ca. 17mm Durchmesser, gebohrt. Damit der Sensor richtig passt, braucht die Platine noch eine weitere Aussparung für den Quarz, die am besten mit einem Multitool gefräst wird.  
 
-**Hinweis:** Wenig Löterfahrung? Hier sind einige [Tipps](http://www.hobby-bastelecke.de/basteltips/loeten_platinen.htm). Ständiges Nachmessen mit dem Multimeter ist mehr als hilfreich und sollte obligatorisch sein, wie genug Werkstoffe und Bohrer zu haben. Bohrer brechen grundsätzlich Sonntags...  
+**Hinweis:** Wenig Löterfahrung? Hier sind einige [Tipps](http://www.hobby-bastelecke.de/basteltips/loeten_platinen.htm). Ständiges Nachmessen mit dem Multimeter ist mehr als hilfreich und sollte obligatorisch sein, wie genug Werkstoffe und Bohrer zu haben. Bohrer brechen grundsätzlich sonntags...  
 
 Bevor die Bestückung beginnen kann, müssen nun noch die **Unterbrechungen** mit einem Unterbrecherwerkzeug, Bohrer oder Fräse, wie im oberen Teil der folgenden Grafik eingezeichnet, und die blau dargestellten **Lötbrücken** erstellt werden:
 
@@ -49,7 +49,7 @@ Als nächstes folgt die eigentliche Verlötung der Komponenten untereinander, wi
 
 * **LED** und **Lautsprecher** können direkt verlötet werden.  
 
-* Die **Taster** werden über eine Kette mit **drei 2,2kOhm-Widerständen** auf der Platine angesteuert und samt Anschlusskabel auf jeweils eine kleine Platine gelötet. Zur Sicherung dient ein Klecks **Heißkleber**. Die Kabel werden durch kleine Löcher im Gehäuse nach außen geführt, wie auf Bild unter [Bauanleitung Technik](NOKO_Technik) zu sehen ist. Ein Knoten oder ein Kabelbinder dient zur Zugentlastung. Der Bauchtaster wurde mit Heißkleber angeklebt. Neben **GND** sind die Taster mit **A0** verbunden.
+* Die **Taster** werden über eine Kette mit **drei 2,2kOhm-Widerständen** auf der Platine angesteuert und samt Anschlusskabel auf jeweils eine kleine Platine gelötet. Zur Sicherung dient ein Klecks **Heißkleber**. Die Kabel werden durch kleine Löcher im Gehäuse nach außen geführt, wie auf dem Bild unter [Bauanleitung Technik](NOKO_Technik) zu sehen ist. Ein Knoten oder ein Kabelbinder dient zur Zugentlastung. Der Bauchtaster wurde mit Heißkleber angeklebt. Neben **GND** sind die Taster mit **A0** verbunden.
 
 * Der **AUX**-Anschluss wird durch ein abgeschirmtes Kabel zur Platine geführt. Die Abschirmung wird am nächst gelegenen **GND** angelötet. 
 
