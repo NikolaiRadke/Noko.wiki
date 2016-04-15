@@ -53,7 +53,7 @@ Als nächstes folgt die eigentliche Verlötung der Komponenten untereinander, wi
 
 * Der **AUX**-Anschluss wird durch ein abgeschirmtes Kabel zur Platine geführt. Die Abschirmung wird am nächst gelegenen **GND** angelötet. 
 
-Die Platine kann nun mit den Senkkopfschrauben und Muttern am Gehäuse befestigt werden. Auch hier gilt wieder: Nur **handfest** anziehen, damit sich das Gehäuse nicht verzieht oder bricht.  
+Die Platine kann nun mit den Senkkopfschrauben und Muttern am Gehäuse befestigt werden. Unter die Platine kommt noch jeweils eine Abstandsmutter. Auch hier gilt wieder: Nur **handfest** anziehen, damit sich das Gehäuse nicht verzieht oder bricht.  
 
 Das Kabel wird in [Teil 3: Kabel](3_Kabel) behandelt. Dort geht es weiter.  
 
