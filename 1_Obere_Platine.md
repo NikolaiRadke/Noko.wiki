@@ -4,7 +4,7 @@
 
 Diese Platine beherbergt, mit Ausnahme des Potis, die Benutzerschnittstellen sowie einige aus Platzgründen ausgelagerte Komponenten, als da wären die **Echtzeituhr** und das optionale **EEPROM**. 
 
-Als Schnittstellen sind dort der **Ultraschallsensor**, die **(Taster-)LED**, das **Display** sowie die Anschlüsse für die weiteren **Taster** untergebracht. Verbunden wird diese Platine mit der Hauptplatine in der unteren Gehäuseschale über ein Flachbandkabel mit **Stecker S1**, dass oben einen **16-poligen Sockel** benötigt. Von dem gehen zudem die Leitungen für **USB** und **AUX** nach unten.
+Als Schnittstellen sind dort der **Ultraschallsensor**, die **(Taster-)LED**, das **Display** sowie die Anschlüsse für die weiteren **Taster** untergebracht. Verbunden wird die Platine mit der Hauptplatine in der unteren Gehäuseschale über ein Flachbandkabel mit **Stecker S1**, das einen **16-poligen Sockel** benötigt. Von ihm gehen zudem die Leitungen für **USB** und **AUX** nach unten.
 
 Eingebaut soll das ganze einmal ungefähr so aussehen:  
 ![Obere Platine](http://www.nikolairadke.de/NOKO/obere_platine.png)  
