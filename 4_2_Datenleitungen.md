@@ -17,7 +17,7 @@ Nun wird die eigentliche Kommunikation mit den Modulen hergestellt und die Gerä
 **SDA-, SCL-, Echo-, A0 und Trigger-Leitung** werden mit der Wannenstiftbuchse verbunden und somit an die obere Platine geführt. Zudem wird von **D10** die LED-Leitung mit dem dazwischen liegenden **330 Ohm-Widerstand** als Vorwiderstand angelötet.  
 
 * **Radio**  
-Die Busverbindungen **SDA** und **SCL** werden, wie zuvor die Stromverbindung aus Platzgründen am hinteren Teil der Platine angeschlossen. Zudem braucht das Radio noch eine Verbindung von **D5** zu **RST**.  
+Die Busverbindungen **SDA** und **SCL** werden, wie zuvor die Stromverbindung, aus Platzgründen am hinteren Teil der Platine angeschlossen. Zudem braucht das Radio noch eine Verbindung von **D5** zu **RST**.  
 
 ###Ein kleiner schöner Test
 Jetzt noch alles **Nachmessen**, nochmal **nachmessen** und wieder **prüfen**. Dann **S1** und **S2** mit der Platine verbinden und NOKO ist bereit für den ersten richtigen Test. Wird er nun am Poti eingeschaltet, sollte das **Display** die Uhrzeit samt Batteriespannung in % anzeigen. 
