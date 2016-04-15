@@ -11,7 +11,7 @@ Gibt es auch zum [Runterladen](https://github.com/NikolaiRadke/NOKO/blob/master/
 **1** Ultraschallsensor HC-SR04  
 **1** Akku 1800mAh, 81x50x4mm  
 **1** Lademodul TP4056  
-**1** Step Up-Modul, MP3608, 2A  
+**1** Step Up-Modul, MT3608, 2A  
 **1** USB-Hub, klein, mit kabelgebundenen Ports  
 **1** microSD-Karte, min. 2GB  
 **2** Lautsprecher 8Ohm, rechteckig, 20x40mm  
