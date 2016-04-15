@@ -38,3 +38,16 @@ Eine Leitung nach S2, die über eine weitere Leitung in den Verstärker führt, 
 
 * **Stecker S1**  
 Hier werden die Ausgänge **L+, L-, R+ und R-** über S1 nach oben zu den Lautsprechern geführt.  
+
+Anschließend sind die abgeschirmten Zuleitungen an der Reihe. Die Abschirmung wird dabei an ein jeweils möglichst nahe liegendes **GND** gelegt.
+
+* **MP3-Modul**
+Von **LOUT** und **ROUT** Zu den Elkos vor dem Summierpunkt.  
+
+* **AUX** 
+Die AUX-Leitungen werden von oben durch den **Stecker S1** zu den zuleitenden Elkos geführt.  
+
+* **Radio**
+Auch hier werden, wie beim MP3-Modul, die beiden Kanäle zu Ihren Elkos vor dem Summierpunkt gelötet. Zusätzlich muss aber noch die **externe Antenne** angebracht werden, die an dem Pin zwischen den beiden Kanälen angebracht wird. Für die Antenne nimmt man Schaltlitze. Sie sollte eine Länge von Lambda/4 haben, also etwa **75 cm**. Die Antenne wird durch ein kleines Loch im Gehäuse neben dem Modul nach außen geführt.  
+
+
