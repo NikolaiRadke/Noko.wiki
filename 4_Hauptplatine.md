@@ -45,6 +45,7 @@ Vor dem Einbau ist es wichtig, am Modul die Spannung auf **6,5V** einzustellen. 
 Wird das Radio verwendet, so kann es für einen besseren Empfang mit einer **externen Antenne** vorbereitet werden.
 Hierzu muss eine Unterbrechung zwischen **C5** und **L1** gemacht werden:
 ![Si4704 tuning](http://www.nikolairadke.de/NOKO/si4703_mod.png)  
+Nach der Unterbrechung für die Antenne wird der Empfang mit Kopfhörern nicht mehr funktionieren, die Kopfhörer haben keine Masse mehr.  
 
 ###Und weiter  
 Nun kann mit der Bestückung begonnen werden. Das passiert gleichzeitig mit dem Legen der Spannungsleitungen in [Teil 4.1: Stromversorgung](4_1_Stromversorgung).  
