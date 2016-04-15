@@ -32,7 +32,9 @@ Gleiches gilt für das **Poti**, das ebenfalls an das Flachbandkabel angelötet 
 
 ![Poti und S2](http://www.nikolairadke.de/NOKO/kabel2.png)  
 
-So soll es dann aussehen. Auch hier beim Verbinden die **Schleife** nicht vergessen. Für das Poti kann schon ein entsprechendes Loch in der Unterseite vorbereitet werden. Allerdings sollte es erst **ganz zum Schluss** eingebaut werden, da es schrecklich im Weg ist.  
+So soll es dann aussehen. Auch hier beim Verbinden die **Schleife** nicht vergessen. 
+
+Für das **Poti** kann schon ein entsprechendes Loch in der Unterseite vorbereitet werden. Allerdings sollte es erst **ganz zum Schluss** eingebaut werden, da es schrecklich im Weg ist.  
 
 Das andere Ende des Flachbandkabels wird noch mit dem **10-poligen Stecker** (ohne Zugentlastung, die nimmt zu viel Platz weg!) versehen.
 
