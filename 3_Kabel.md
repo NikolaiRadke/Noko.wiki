@@ -18,7 +18,7 @@ Beide Buchsen sollten möglichst nah am Gehäuse liegen, damit NOKO keine hässl
 
 ###USB, S2 und Poti
 
-Der **USB-Anschluss** liegt natürlich außerhalb und kann durch dasselbe Loch des AUX-Kabels hinausgeführt werden. Das Kabel wird zusätzlich mit einer **Kabelschelle** und einer **M3-Schraube** samt Mutter am Gehäuse gesichert.
+Der **USB-Anschluss** liegt natürlich auch außerhalb und kann durch dasselbe Loch des AUX-Kabels hinausgeführt werden. Das Kabel wird zusätzlich mit einer **Kabelschelle** und einer **M3-Schraube** samt Mutter am Gehäuse gesichert.
 
 Das **USB-Kabel** wird aufgetrennt und mit den Enden das **Flachbandkabels** gemäß des folgenden Diagrammes verbunden. Die Verbindungen werden zur Sicherheit in einer **Schleife** gemacht und verschrumpft, siehe oberes Foto.  
 
