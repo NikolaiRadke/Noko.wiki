@@ -32,7 +32,7 @@ Seine Spannung erhält er über die **5V-Leiste** ganz unten, die wiederum an de
 Das JQ6500-28p bekommt die Spannung am **VIN-Pin** über die **5V-Leiste** und **GND** über die obere **GND-Leiste**. Alle GND-Anschlüsse sind verbunden, durch die Kupferstreifen und durch eine zuvor angebrachte **Lötbrücke**.
 
 * **Stecker S1**  
-Hier werden alle Pins verlötet. Die Module im oberen Modul beziehen über S2 Ihre Stromversorgung. Die kommt aus der **5V-Leiste** und aus der oberen **GND-Leiste**.  
+Hier werden alle Pins verlötet. Die Module im oberen Modul beziehen über S1 ihre Stromversorgung. Die kommt aus der **5V-Leiste** und aus der oberen **GND-Leiste**.  
 
 * **MOSFET**  
 Das IRF5305 soll die Stromversorgung für den Verstärker schalten. An **Source** liegen entsprechend **6,5V**, die direkt neben dem Regulator abgegriffen werden. 
