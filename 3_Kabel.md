@@ -25,7 +25,7 @@ Das **USB-Kabel** wird aufgetrennt und mit den Enden das **Flachbandkabels** gem
 ![Stecker S2](http://www.nikolairadke.de/NOKO/NOKO_layout_s2_wiki.png)  
 [Vergrößern](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_layout_s2.png)  
 
-Gleiches gilt für das **Poti**, dass ebenfalls an das Flachbandkabel angelötet wird. Hierzu müssen allerdings noch Bauteile angebracht werden, um die Lautstärke besser regulieren zu können. Bei diesem NOKO wurden sie gemäß [Schaltplan Verstärker](https://github.com/NikolaiRadke/NOKO/tree/master/schematics/NOKO_Amp.png) direkt am Poti angelötet: 
+Gleiches gilt für das **Poti**, das ebenfalls an das Flachbandkabel angelötet wird. Hierzu müssen allerdings noch **Bauteile** angebracht werden, um die Lautstärke besser regulieren zu können. Bei diesem NOKO wurden sie gemäß [Schaltplan Verstärker](https://github.com/NikolaiRadke/NOKO/tree/master/schematics/NOKO_Amp.png) direkt am Poti angelötet: 
 * **10k-Widerstand**  
 * **110k-Widersand** - 10k+100k in Reihe
 * **1μ Elko** - um ein Knacken beim Einschalten des Verstärkers über das MOSFET zu verhindern.
