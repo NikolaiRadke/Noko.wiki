@@ -18,7 +18,7 @@ Bevor die Hauptplatine im Gehäuse verschraubt wird, muss zuvor der **Akku** auf
 
 ###Hauptplatine
 
-Die Hauptplatine wird auf die Muttern der **M3-Schrauben** im unteren Gehäuseteil gelegt und mit jeweils einer weiteren Mutter **handfest** verschraubt. Beide **Flachbandkabel** können nun noch auf eine angenehme Länge gekürzt werden, es wird bestimmt arg voll im Gehäuse. Dabei werden jedoch die Stecker unbrauchbar. Kabel **S1** sollte zudem vorgefaltet werden. Das geht am Besten, indem es mit einem Fön erwärmt wird.  
+Die Hauptplatine wird auf die Muttern der **M3-Schrauben** im unteren Gehäuseteil gelegt und mit jeweils einer weiteren Mutter **handfest** verschraubt. Beide **Flachbandkabel** können nun noch auf eine angenehme Länge gekürzt werden, es wird bestimmt arg voll im Gehäuse. Dabei werden jedoch die Stecker unbrauchbar. Aus diesem Grund stehen ein 10-poliger und ein 16-poliger Stecker mehr als auf der Einkaufsliste. Kabel **S1** sollte zudem vorgefaltet werden. Das geht am Besten, indem es mit einem Fön erwärmt wird.  
 
 ###Gehäuse
 
