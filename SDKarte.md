@@ -1,7 +1,8 @@
 # Wie kommen die Dateien auf die Karte?
 Die SD-Karte muss zunächst **FAT**-formatiert sein. Das sind Karten in der Regel bereits ab Kauf. Die Karte kann dann mithilfe eines handelsüblichen Kartenlesegerätes im 1-2€-Preissegment beschrieben werden.
 
-**ACHTUNG:** Manche Karten der billgsten Sorte verursachen seltsame Störgeräusche.  
+**ACHTUNG:**  
+Manche Karten der billgsten Sorte verursachen seltsame Störgeräusche.  
 
 Auf der Karte müssen nun zwei Verzeichnisse eingerichtet werden: **001** und **MP3**. Im Verzeichnis 001 werden alle Dateien liegen, die NOKO benötigt und in MP3 die eigenen Dateien. Um voll lauffähig zu sein, benötigt NOKO nur das Sprachset.
 
