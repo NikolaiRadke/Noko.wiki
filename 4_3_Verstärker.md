@@ -17,6 +17,12 @@ So kann NOKO gleichzeitig Radio spielen und sich über unsachgemäße Bedienung 
 
 Die Kanäle der Module werden vor dem Relais summiert und mit **1µ Siebkondensatoren** (bzw. **0,1µ und R2,7k** für den Piepton) versehen, bevor sie hinter den Relaisausgängen über weitere **0,47µ Kondensatoren** in den Verstärkereingang gehen. Die **Ausgänge** des Verstärkers werden dann über **Stecker S1** nach oben zu den **Lautsprechern** geführt. Die **Lautstärkeregelung** erfolgt über das **Poti**. Die **Zuleitungen** von MP3, Radio und AUX erfolgt über **abgeschirmte Leitungen**.
 
+Zunächst müssen die passiven Elemente auf die Platine gelötet werden:
+* **6 1µ Elko**  
+* **2 0,47µ Kondensatoren**  
+* **1 0,1µ Kondensator**  
+* **1 2,7k Widerstand**  
+
 
 
 ![Layout unten](http://www.nikolairadke.de/NOKO/NOKO_layout_up_amp_wiki8.png)  
