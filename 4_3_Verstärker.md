@@ -4,7 +4,7 @@
 
 Etwas Aufwändiger wird der Verstärker, da es für NOKO ja keine geeignete Modul-Lösung auf dem Markt gibt - oder mit Blick in eine schöne Zukunft: gab. Zum Glück kommt der TDA7053a mit nur wenig Komponenten aus. Ein Blick auf die [Schaltung](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_Amp.png) zeigt, dass der Verstärker über das **MOSFET** ein- und ausgeschaltet wird, um Strom zu sparen.  
 
-Das weiteren liegen seine **Eingänge** hinter dem **Relais**. Dieses schaltet 2x2 Kanäle:  
+Das Weiteren liegen seine **Eingänge** hinter dem **Relais**, das 2x2 Kanäle schaltet:  
 * **Links MP3, Radio, Piepton**  
 * **Rechts MP3, Radio**  
 und  
