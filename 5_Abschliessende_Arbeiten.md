@@ -1,7 +1,5 @@
 #Bauanleitung Technik
 
-WIRD GERADE ERSTELLT
-
 ##Teil 5: Abschließende Arbeiten  
 
 NOKO ist fast fertig, mit den beiden Platinen und deren Verbindungen ist die Hauptarbeit erledigt. Bravo!
@@ -30,3 +28,8 @@ Jetzt sollte auch das **Poti** verschraubt werden, das von nun an immer im Weg s
 [Vergrößern](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_inside.png)  
 
 Zu guter Letzt können noch offene Stellen mit etwas Silikon **abgedichtet werden**. Nun kann das Gehäuse geschlossen werden. Vielleicht müssen noch Kondensatoren umgebogen oder Kabel hin- und hergeschoben werden. Hierbei ist leider auch etwas Mut gefragt...
+
+###Und weiter
+Gratulation! NOKO ist soweit fertig und sollte nun einige Zeit, evtl. Tage umfangreich getestet werden. Aber ist er wirklich fertig? Nein. NOKO wäre nicht NOKO ohne ein **monströses Kostüm!**  
+
+Wird NOKO als läuf- bzw. lebensfähig befunden, kann nun seine Hülle angefertigt werden. Damit geht es hier weiter mit der [Bauanleitung Monster](NOKO_Huelle).
