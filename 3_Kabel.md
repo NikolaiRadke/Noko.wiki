@@ -4,7 +4,7 @@
 
 NOKO wird seine Ladespannung über **USB** beziehen. Ebenso werden die Datenleitungen verwendet, um auf den Arduino und das MP3-Modul über den HUB zugreifen zu können. Des weiteren wird die Verbindung der **oberen** mit der **unteren** Platine über den 16-poligen Stecker **S1** hergestellt. Auch das **Poti** soll im unteren Gehäuseteil liegen. Das wiederum wird über dem 10-poligen Stecker **S2** mit der Hauptplatine verbunden.
 
-Das hat den Vorteil, dass die untere Platine jederzeit entnommen werden kann, indem nur nur die beiden Flachbandkabel gezogen werden müssen.  
+Das hat den Vorteil, dass die untere Platine jederzeit entnommen werden kann, indem nur die beiden Flachbandkabel gezogen werden müssen.  
 
 Das Kabel ist eine entsetzliche Flickschusterei, aber es lohnt sich doch sehr, da es die Arbeit letztlich erheblich vereinfacht.  
 
@@ -12,7 +12,7 @@ Das Kabel ist eine entsetzliche Flickschusterei, aber es lohnt sich doch sehr, d
 
 ###AUX
 
-Der **AUX**-Anschluss ist eigentlich ein separates Kabel, dass mit dem USB-Buchse verbunden wird. Dazu kann eines der Schraublöcher in der Portverkleidung aufgebohrt werden. Ein wenig Gaffa und Kabelbinder tun es aber auch. Natürlich muss noch ein passendes Loch in die obere Gehäuseschale gebohrt oder mit dem Lötkolben geschmolzen werden. Zur **Zugentlastung** bieten sich wieder Kabelbinder an.  
+Der **AUX**-Anschluss ist eigentlich ein separates Kabel, dass mit der USB-Buchse verbunden wird. Dazu kann eines der Schraublöcher in der Portverkleidung aufgebohrt werden. Ein wenig Gaffa und Kabelbinder tun es aber auch. Natürlich muss noch ein passendes Loch in die obere Gehäuseschale gebohrt oder mit dem Lötkolben geschmolzen werden. Zur **Zugentlastung** bieten sich wieder Kabelbinder an.  
 
 Beide Buchsen sollten möglichst nah am Gehäuse liegen, damit NOKO keine hässliche Beule bekommt.  
 
