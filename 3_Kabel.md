@@ -18,8 +18,7 @@ Beide Buchsen sollten möglichst nah am Gehäuse liegen, damit NOKO keine hässl
 
 ###USB, S2 und Poti
 
-Das **USB-Kabel** wird aufgetrennt und mit den Enden das **Flachbandkabels** gemäß der folgenden Grafik verbunden. 
-Die Verbindungen werden zur Sicherheit in einer **Schleife** gemacht und verschrumpft.  
+Das **USB-Kabel** wird aufgetrennt und mit den Enden das **Flachbandkabels** gemäß dee folgenden Diagrammes verbunden. Die Verbindungen werden zur Sicherheit in einer **Schleife** gemacht und verschrumpft.  
 
 ![Stecker S2](http://www.nikolairadke.de/NOKO/NOKO_layout_s2_wiki.png)  
 [Vergrößern](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_layout_s2.png)  
