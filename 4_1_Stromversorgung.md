@@ -48,7 +48,7 @@ Zu guter Letzt wird das Radio mit **3,3V** von der **3,3V-Leiste** verbunden, au
 
 Damit ist die Stromversorgung verdrahtet. Nachdem alles ca. 36 Mal **durchgemessen** wurde, kann nun die Platine getestet werden. Ein Zwischentesten ist natürlich auch möglich, bleibt aber jedem selbst überlassen. 
 
-Wird der **Stecker S2** in die Buchse gesteckt, kann NOKO über das Poti eingeschaltet werden. Geht die **rote LED** am **Arduino** an, ist das ein gutes Zeichen. Bei allen anderen Modulen kann nun die Spannung mit dem Multimeter geprüft werden. Wird ein USB-Kabel an den USB-Port angeschlossen, sollte eine **LED** auf dem **Lademodul** angehen. Rot für "laden", blau für "vollständig geladen".
+Wird der **Stecker S2** in die Buchse gesteckt, kann NOKO über das Poti eingeschaltet werden. Geht die **rote LED** am **Arduino** an, ist das ein gutes Zeichen. Bei allen anderen Modulen kann nun die Spannung mit dem Multimeter geprüft werden. Wird ein USB-Kabel an den USB-Port angeschlossen, sollte eine **LED** auf dem **Lademodul** angehen: Rot für "laden", blau für "vollständig geladen".
 
 ###Kabel für Stecker S1  
 Um die obere Platine vernünftig zu testen, sollte nun das Kabel zwischen den Buchsen S1 wie unten im Bild erstellt werden. Es kann Anfangs ruhig länger sein, damit NOKO ganz aufgeklappt bleiben kann. Kürzen geht später immer.
