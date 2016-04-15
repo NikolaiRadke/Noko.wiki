@@ -22,7 +22,7 @@ Die Hauptplatine wird auf die Muttern der **M3-Schrauben** im unteren Gehäusete
 
 ###Gehäuse
 
-Jetzt sollte auch das **Poti** verschraubt werden, das von nun an immer im Weg sein wird. den Regler also ruhig etwas kürzen. Um Ordnung in die vielen Kabelverbindungen zu bekommen, sollten einige mit **Kabelbindern** versehen werden, die zudem als Zugentlastung dienen und NOKO erschütterungsfester machen. Jetzt ist das Innenleben des Gehäuses fertig und kann, sofern Kabel nicht anders und womöglich (deutlich) effizienter verlegt worden sind, so aussehen:
+Jetzt sollte auch das **Poti** verschraubt werden, das von nun an immer im Weg sein wird. Den Regler also ruhig etwas kürzen. Um Ordnung in die vielen Kabelverbindungen zu bekommen, sollten einige mit **Kabelbindern** versehen werden, die zudem als Zugentlastung dienen und NOKO erschütterungsfester machen. Jetzt ist das Innenleben des Gehäuses fertig und kann, sofern Kabel nicht anders und womöglich (deutlich) effizienter verlegt worden sind, so aussehen:
 
 ![Stecker S2](http://www.nikolairadke.de/NOKO/innenleben_aufgeklappt.png)  
 [Vergrößern](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_inside.png)  
