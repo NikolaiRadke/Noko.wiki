@@ -6,7 +6,7 @@ NOKO ist fast fertig, mit den beiden Platinen und deren Verbindungen ist die Hau
 
 ###USB-Verbindung
 
-Damit die Kommunikation mit dem hauseigenen **PC/Mac/Wasauchimmer** zum Arduino und zum MP3-Player funktioniert, müssen noch die USB-Anschlüsse der beiden Module mit dem **USB-Hub** wie im [Schaltplan](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_USB.png) beschrieben verbunden werden. 
+Damit die Kommunikation mit dem hauseigenen **PC/Mac/Wasauchimmer** zum Arduino und zum MP3-Player funktioniert, müssen noch die USB-Anschlüsse der beiden Module mit dem **USB-Hub**, wie im [Schaltplan](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_USB.png) beschrieben, verbunden werden. 
 
 ![Winkelstecker](http://www.nikolairadke.de/NOKO/usb_winkelstecker.png)  
 
