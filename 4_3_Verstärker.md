@@ -47,7 +47,7 @@ Die Abschirmungen werden an ein jeweils möglichst nahe liegendes **GND** gelegt
 **LOUT** und **ROUT** zu den Elkos vor dem Summierpunkt legen.  
 
 * **AUX**   
-Die AUX-Leitungen werden von oben durch den **Stecker S1** zu den zuleitenden Elkos geführt.  
+Die AUX-Leitungen werden von oben durch den **Stecker S1** zu den jeweiligen Koppelkondensatoren geführt.  
 
 * **Radio**  
 Auch hier werden, wie beim MP3-Modul, die beiden Kanäle zu ihren Elkos vor dem Summierpunkt gelötet. Zusätzlich muss aber noch die **externe Antenne** angebracht werden, die an dem Pin zwischen den beiden Kanälen angebracht wird. Als Antenne eignet sich Schaltlitze. Sie sollte eine Länge von Lambda/4 haben, also etwa **75 cm**. Die Antenne wird durch ein kleines Loch im Gehäuse neben dem Modul nach außen geführt. Als professionelle Zugentlastung dient ein lockerer Knoten.
