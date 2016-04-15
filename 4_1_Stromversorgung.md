@@ -2,7 +2,7 @@
 
 ##Teil 4.1: Stromversorgung  
 
-Nun werden die **Module** an der Platine angebracht und deren **Stromversorgung** gemacht. Die Lötbrücken auf der Rückseite werden hier gold dargestellt. Aus Gründen der Übersichtlichkeit werden hier und in den folgenden Grafiken (wie schon bei der oberen Platine) eher schematisch dargestellt. Für ordentliche Verlegung ist jeder selbst verantwortlich :-)  
+Nun werden die **Module** an der Platine angebracht und deren **Stromversorgung** gemacht. Die Lötbrücken auf der Rückseite werden hier golden dargestellt. Aus Gründen der Übersichtlichkeit werden hier und in den folgenden Grafiken die Verbindungen (wie schon bei der oberen Platine) eher schematisch dargestellt. Für ordentliche Verlegung ist jeder selbst verantwortlich :-)  
 
 ![Layout unten](http://www.nikolairadke.de/NOKO/NOKO_layout_up_power_wiki8.png)  
 [Vergrößern](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_layout_up_power.png)   
@@ -44,9 +44,9 @@ Der TDA7053a wird mit allen Pins an der Platine verlötet. Die Spannung erhält 
 Das Relais wird ebenfalls mit allen Pins verlötet. **GND** kommt über zuvor erstellte **Lötbrücken**.  
 
 * **Radio**  
-Zu guter Letzt wird das Radio mit **3,3V** von der **3,3V-Leiste** verbunden, aus Platzgründen am hinteren Ende. Gleiches gilt für **GND**, dass von der oberen **GND-Leiste** kommt.
+Zu guter Letzt wird das Radio mit **3,3V** von der **3,3V-Leiste** verbunden, aus Platzgründen am hinteren Ende. Gleiches gilt für **GND**, das von der oberen **GND-Leiste** kommt.
 
-Damit ist die Stromversorgung verdrahtet. Nachdem alles ca. 36 Mal **durchgemessen** wurde, kann nun die Platine getestet werden. Ein Zwischentesten ist natürlich auch möglich, bleibt aber jedem selbst überlassen. 
+Damit ist die Stromversorgung verdrahtet. Nachdem alles ca. 36 mal **durchgemessen** wurde, kann nun die Platine getestet werden. Ein Zwischentesten ist natürlich auch möglich, bleibt aber jedem selbst überlassen. 
 
 Wird der **Stecker S2** in die Buchse gesteckt, kann NOKO über das Poti eingeschaltet werden. Geht die **rote LED** am **Arduino** an, ist das ein gutes Zeichen. Bei allen anderen Modulen kann nun die Spannung mit dem Multimeter geprüft werden. Wird ein USB-Kabel an den USB-Port angeschlossen, sollte eine **LED** auf dem **Lademodul** angehen: Rot für "laden", blau für "vollständig geladen".
 
