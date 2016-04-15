@@ -53,4 +53,5 @@ Auch hier werden, wie beim MP3-Modul, die beiden Kanäle zu Ihren Elkos vor dem 
 Damit wäre die Hauptplatine soweit fertig. Auch **Stecker S1** ist somit vollständig bestückt und sollte nun durchgemessen werden:
 
 ![Stecker S1](http_//www.nikolairadke.de/NOKO/NOKO_layout_s1_wiki.png)  
+[Vergrößern](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_layout_s1.png)  
 
