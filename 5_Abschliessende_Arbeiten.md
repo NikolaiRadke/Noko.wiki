@@ -30,6 +30,6 @@ Jetzt sollte auch das **Poti** verschraubt werden, das von nun an immer im Weg s
 Zu guter Letzt können noch offene Stellen mit etwas Silikon **abgedichtet werden**. Nun kann das Gehäuse geschlossen werden. Vielleicht müssen noch Kondensatoren umgebogen oder Kabel hin- und hergeschoben werden. Hierbei ist leider auch etwas Mut gefragt...
 
 ###Und weiter
-Gratulation! NOKO ist soweit fertig und sollte nun einige Zeit, evtl. Tage umfangreich getestet werden. Aber ist er wirklich fertig? Nein. NOKO wäre nicht NOKO ohne ein **monströses Kostüm!**  
+Gratulation! NOKO ist soweit fertig und sollte nun einige Zeit, evtl. Tage, umfangreich getestet werden. Aber ist er wirklich fertig? Nein. NOKO wäre nicht NOKO ohne ein **monströses Kostüm!**  
 
 Wird NOKO als läuf- bzw. lebensfähig befunden, kann nun seine Hülle angefertigt werden. Damit geht es hier weiter mit der [Bauanleitung Monster](NOKO_Huelle).
