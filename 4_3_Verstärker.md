@@ -27,3 +27,8 @@ Die Elkos werden aufgrund fehlender geeigneter Symbole (und fauler Ausreden) als
 
 ![Layout unten](http://www.nikolairadke.de/NOKO/NOKO_layout_up_amp_wiki8.png)  
 [Vergrößern](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_layout_up_amp.png)   
+
+Nun werden die nicht-abgeschirmten Zuleitungen verlegt. 
+
+* **Arduino** 
+**D6** liegt am **Gate** des **MOSFET**, um die Stromzufuhr mit 6,5V zum Verstärker zu schalten. **ACHTUNG:** LOW bedeutet EIN, HIGH bedeutet aus. **D7** schaltet das Relais.  
