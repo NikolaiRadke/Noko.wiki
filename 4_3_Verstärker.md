@@ -13,6 +13,7 @@ und
 * **Links AUX**  
 * **Rechts AUX**  
 
+So kann NOKO gleichzeitig Radio spielen und sich über unsachgemäße Bedienung seiner Nase beschweren und Alarmtöne ausgeben, AUX hingegen bleibt separat, da soll er mal brav seine Klappe halten. Die Kanäle der Module werden vor dem Relais summiert und mit **1µ Siebkondensatoren** versehen, bevor sie hinter den Relaisausgängen über weitere **0,47µ Kondensatoren** in den Vertärkereingang gehen. Die **Ausgänge** des Verstärkers werden dann über **Stecker S1** nach oben zu den **Lautsprechern** geführt. Die **Lautstärkeregelung** erfolgt über das **Poti**.  
 
 ![Layout unten](http://www.nikolairadke.de/NOKO/NOKO_layout_up_amp_wiki8.png)  
 [Vergrößern](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_layout_up_amp.png)   
