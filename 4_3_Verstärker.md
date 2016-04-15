@@ -40,7 +40,7 @@ Hier werden die Ausgänge **L+, L-, R+ und R-** über S1 nach oben zu den Lautsp
 
 ###Abgeschirmte Leitungen
 
-Die Abschirmungen werden dabei an ein jeweils möglichst nahe liegendes **GND** gelegt.
+Die Abschirmungen werden an ein jeweils möglichst nahe liegendes **GND** gelegt.
 
 * **MP3-Modul**
 Von **LOUT** und **ROUT** Zu den Elkos vor dem Summierpunkt.  
