@@ -12,7 +12,7 @@ Das Kabel ist eine entsetzliche Flickschusterei, aber es lohnt sich doch sehr, d
 
 ###AUX
 
-Der **AUX**-Anschluss ist eigentlich ein separates Kabel, dass mit dem USB-Stecker verbunden wird. Dazu kann eines der Schraublöcher in der Portverkleidung aufgebohrt werden. Ein wenig Gaffa und Kabelbinder tun es aber auch. Natürlich muss noch ein passendes Loch in die obere Gehäuseschale gebohrt oder mit dem Lötkolben geschmolzen werden. Zur Zugentlastung bieten sich wieder Kabelbinder an.
+Der **AUX**-Anschluss ist eigentlich ein separates Kabel, dass mit dem USB-Buchse verbunden wird. Dazu kann eines der Schraublöcher in der Portverkleidung aufgebohrt werden. Ein wenig Gaffa und Kabelbinder tun es aber auch. Natürlich muss noch ein passendes Loch in die obere Gehäuseschale gebohrt oder mit dem Lötkolben geschmolzen werden. Zur Zugentlastung bieten sich wieder Kabelbinder an.
 
 ###USB, S2 und Poti
 
