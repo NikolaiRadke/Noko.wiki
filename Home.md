@@ -34,5 +34,5 @@ Zunächst einmal empfehle ich, alle relevanten Teile auf einem Steckbrett zusamm
 [Teil 4.2: Datenleitungen](4_2_Datenleitungen)  
 [Teil 4.3: Verstärker](4_3_Verstärker)  
 [Teil 5: Abschließende Arbeiten](5_Abschliessende_Arbeiten)  
-Bauanleitung Monster  
+[Bauanleitung Monster](NOKO_Huelle)  
 Fertig! 
