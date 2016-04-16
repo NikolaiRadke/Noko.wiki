@@ -66,9 +66,11 @@ Gibt es auch zum [Runterladen](https://github.com/NikolaiRadke/NOKO/blob/master/
 **1** Netzteil, USB, 5V 1A  
 **13** M3 Senkkopf-Schrauben, diverse Längen  
 **30** M3 Muttern  
-Klebe(klett)band  
+Klebe(klett)- oder Montageband  
 Schrumpfschlauch  
 Kabelbinder, kurz  
+Wärmeleitpaste  
+Silikon  
 Kaffee und starke Nerven  
 
 Alles zur Hand? Nein? Macht nichts, denn Angefangen wird mit [Optiboot auf dem Nano](Optiboot).
