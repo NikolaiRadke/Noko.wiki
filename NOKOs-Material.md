@@ -13,9 +13,10 @@ Für den Einbau werden folgende Dinge benötigt:
 * **10-20** kurze Kabelbinder  
 * **13** M3-Senkkopf-Schrauben, diverse Längen  
 * **30** M3-Muttern (die meisten als Abstandhalter)  
-* Evtl. Klebeklettband   
-* Evtl. 1 Kabelschelle  
+* **1** Kabelschelle  
+* Klebe(klett)- oder Montageband   
 * Schrumpfschlauch, verschiedene Durchmesser  
+* Silikon  
 * Starke Nerven  
 
 ## Material zum Nähen   
