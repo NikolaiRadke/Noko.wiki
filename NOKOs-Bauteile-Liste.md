@@ -31,8 +31,8 @@
 **2** R 1k  
 **1** R 330 (LED-Vorwiderstand)   
 **1** L4940V5 Spannungsregulator  
-**3** Stiftbuchsen mit Stecker, 16-polig, (1 
-**2** Stiftbuchsen mit Stecker, 10-polig  
+**2** Stiftbuchsen mit **3** Steckern, 16-polig, 
+**1** Stiftbuchse mit **2** Steckern, 10-polig  
 **1** Flachbandkabel 16-polig, ca. 0,5m  
 **1** Flachbandkabel 10-polig, ca. 0,5m  
 **1** Kabel mit Abschirmung, 2-polig, 0,5m   
