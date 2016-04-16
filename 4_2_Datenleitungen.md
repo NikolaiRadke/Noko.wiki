@@ -33,7 +33,7 @@ x10x27x50x57x68
 Stimmt diese Zeichenkette mit der Anzeige überein, so wurden alle I2C-Geräte gefunden und sollten funktionieren.  
 
 ###Und weiter
-Nun ist es Zeit für den guten Ton. Der Verstärker wird in [Teil 4.3: Verstärker](4_3_Verstärker) beschrieben. Voher aber ist noch Zeit für einen Kaffee.  
+Nun ist es Zeit für den guten Ton. Der Verstärker wird in [Teil 4.3: Verstärker](4_3_Verstärker) beschrieben. Vorher aber ist noch Zeit für einen Kaffee.  
 
 
 
