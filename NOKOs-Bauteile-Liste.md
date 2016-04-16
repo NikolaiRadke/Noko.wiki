@@ -52,7 +52,7 @@
 **1** R1 100k  
 **2** R 10k  
 **1** R 2,7k   
-* Wärmeleitpaste  
+**+** Wärmeleitpaste  
 
 ### Weitere Bauteile
 **2** Abdeckungen für die Lautsprecher, Lochplatine  
