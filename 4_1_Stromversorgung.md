@@ -20,7 +20,7 @@ Ladespannung und Ein-/Ausschalter über das Poti werden hierüber gelegt. **Alle
 Das vordere Anschlusskabel wird von der Buchse befreit und aufgetrennt. **USB+, D- weiß, D+ grün** werden mit **S2** verbunden, **GND** unten auf die GND-Leiste, wo auch ein Siebkondensator sitzt. Festgemacht wird der Hub durch zwei starre Kabel, die hinter der Unterbrechung auf der Platine verlötet werden. Schön straff, dann sitzt er für die Ewigkeit.  
 
 * **Regulator**  
-Der L4940V5 wird, wie kann es anders sein, an der **6,5V-Leiste** und an der **GND-Leiste** angeschlossen. Der Ausgang mit den regulierten **5V** kommt an die **5V-Leiste**, ganz unten an der Platine. Von dort werden dann die anderen Module mit Spannung versorgt.  
+Der L4940V5 1,5/1A Very-Low-Drop Regulator wird, wie kann es anders sein, an der **6,5V-Leiste** und an der **GND-Leiste** angeschlossen. Der Ausgang mit den regulierten **5V** kommt an die **5V-Leiste**, ganz unten an der Platine. Von dort werden dann die anderen Module mit Spannung versorgt.  
 
 * **Arduino Nano**  
 Endlich! NOKOs Herz! NOKOs Hirn! Und in Anbetracht dessen, was er so von sich gibt, offenbar auch ein wesentlicher Bestandteil seines Verdauungstraktes.  
