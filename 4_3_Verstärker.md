@@ -14,7 +14,7 @@ mit den Verstärkereingängen verbindet.
 
 So kann NOKO gleichzeitig Radio spielen, sich dabei über unsachgemäße Bedienung seiner Nase beschweren und Alarmtöne ausgeben. AUX hingegen bleibt separat, da soll er mal brav seine Klappe halten.  
 
-Die Kanäle der Module werden vor dem Relais summiert und mit **1µ Siebkondensatoren** (bzw. **0,1µ und R2,7k** für den Piepton) versehen, bevor sie hinter den Relaisausgängen über weitere **0,47µ Kondensatoren** in den Verstärkereingang gehen. Die **Ausgänge** des Verstärkers werden dann über **Stecker S1** nach oben zu den **Lautsprechern** geführt. Die **Lautstärkeregelung** erfolgt über das **Poti**. Die **Zuleitungen** von MP3, Radio und AUX erfolgen über **abgeschirmte Leitungen**.
+Die Kanäle der Module werden vor dem Relais über **1µ Koppelkondensatoren** summiert (bzw. **0,1µ und R2,7k** für den Piepton), bevor sie hinter den Relaisausgängen über weitere **0,47µ Kondensatoren** in den Verstärkereingang gehen. Die **Ausgänge** des Verstärkers werden dann über **Stecker S1** nach oben zu den **Lautsprechern** geführt. Die **Lautstärkeregelung** erfolgt über das **Poti**. Die **Zuleitungen** von MP3, Radio und AUX erfolgen über **abgeschirmte Leitungen**.
 
 ###passive Elemente
 
@@ -41,7 +41,7 @@ Hier werden die Ausgänge **L+, L-, R+ und R-** über S1 nach oben zu den Lautsp
 
 ###Abgeschirmte Leitungen
 
-Die Abschirmungen werden an ein jeweils möglichst nahe liegendes **GND** gelegt.
+Die Abschirmung wird an einer Seite an ein jeweils möglichst nahe liegendes **GND** gelegt.
 
 * **MP3-Modul**  
 **LOUT** und **ROUT** zu den Elkos vor dem Summierpunkt legen.  
@@ -57,7 +57,7 @@ Damit wäre die Hauptplatine soweit fertig. Auch **Stecker S1** ist somit vollst
 ![Stecker S1](http://www.nikolairadke.de/NOKO/NOKO_layout_s1_wiki8.png)  
 [Vergrößern](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_layout_s1.png)  
 
-Nach einem weiteren **Prüf- und Messmarathon** kann NOKO nun eingeschaltet werden. Er sollte sich mit zwei Tönen melden. Ist der Ultraschallsensor nahe genug vor seinem Erbauer, wird sich NOKO auch sprachlich melden. Ansonsten einfach die Nase gedrückt halten. Wie NOKO nun ausführlich auf Radio, Hörspiele und MP3s getestet werden kann, wird in der [Anleitung](https://github.com/NikolaiRadke/NOKO/wiki/Anleitung) beschrieben.  
+Nach einem weiteren **Prüf- und Messmarathon** kann NOKO nun eingeschaltet werden. Er sollte sich mit zwei Tönen melden. Ist der Ultraschallsensor nahe genug vor seinem Erbauer, wird sich NOKO auch sprachlich melden. Ansonsten einfach seine Nase gedrückt halten. Wie NOKO nun ausführlich auf Radio, Hörspiele und MP3s getestet werden kann, wird in der [Anleitung](https://github.com/NikolaiRadke/NOKO/wiki/Anleitung) beschrieben.  
 
 ###Und weiter
 Fast geschafft. Nun noch einige Handgriffe in [Teil 5: Abschließende Arbeiten](5_Abschliessende_Arbeiten) und NOKOs Innenleben ist fertig! Wer es bis hier geschafft hat ohne ein einziges Mal zu fluchen, bekommt eine **Tafel Schokolade**. Kein Witz.  
