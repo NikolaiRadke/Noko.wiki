@@ -44,9 +44,9 @@ Gibt es auch zum [Runterladen](https://github.com/NikolaiRadke/NOKO/blob/master/
 **2** R 1k  
 **1** Flachbandkabel,16-polig, ca. 0,5m  
 **1** Flachbandkabel, 10-polig, ca. 0,5m  
-**3** Stiftbuchsen mit Stecker, 16-polig  
-**2** Stiftbuchsen mit Stecker, 10-polig  
-**1** Kabel mit Abschirmungm zweiadrig, ca. 0,5m  
+**2** Stiftbuchsen mit **3** Steckern, 16-polig  
+**1** Stiftbuchse mit **2** Steckern, 10-polig  
+**1** Kabel mit Abschirmung, zweiadrig, ca. 0,5m  
 
 ###Hülle
 
