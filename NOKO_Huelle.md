@@ -1,6 +1,6 @@
 #Bauanleitung Monster  
 
-Die Anregung für NOKOs mächtigen Körperbau enstammt dem Free Tutorial *Monster Ninni* von [REVOLUZZZA](http://blog.revoluzzza.com/2009/02/25/tutorial-hopw-to-sew-a-revoluzzzionary-monster-wie-man-ein-revoluzzzionares-monster-naht/).  
+Die Anregung für NOKOs mächtigen Körperbau enstammt dem Free Tutorial *Monster Ninni* von [REVOLUZZZA](http://blog.revoluzzza.com/2009/02/25/tutorial-hopw-to-sew-a-revoluzzzionary-monster-wie-man-ein-revoluzzzionares-monster-naht/). Natürlich ist jede andere Form denkbar, sechs Beine, Geweih oder ein Plumssack mit Augen - alles ist möglich, alles ist NOKO. Viel Spaß beim Kreativsein.  
 
 **1.** NOKOs Gehäuse mit **Klebeband** sicher verschließen.  
 
