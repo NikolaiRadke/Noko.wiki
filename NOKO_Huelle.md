@@ -4,6 +4,8 @@ Die Anregung für NOKOs mächtigen Körperbau enstammt dem Free Tutorial *Monste
 
 **Zeitaufwand:** 5 Stunden.  
 
+###Arbeitsschritte
+
 **1.** NOKOs Gehäuse mit **Klebeband** sicher verschließen.  
 
 **2.** Schnittmuster ausdrucken, dabei die Druckereinstellungen auf **100%** stellen. Das Testquadrat prüfen. Muster ausschneiden, zusammenkleben.   
@@ -38,7 +40,7 @@ Mutige, die ganz sicher sind, NOKO nicht mehr öffnen zu müssen, können diesen
 
 **14.** Noch einmal mit Füllwatte nachmodellieren, denn NOKO wird jetzt geschlossen und eingeschaltet.  
 
-**FERTIG!**  
+###Und fertig!    
 
 Naja. Fast.  
 Ein paar kleine Schritte sind noch zu erledigen, und zwar im letzten Kapitel mit dem bedeutungsvollen Namen [Fertig!](Fertig). Dort gibt es auch ein Foto vom NOKO aus diesem Wiki.  
