@@ -53,6 +53,7 @@ Gibt es auch zum [Runterladen](https://github.com/NikolaiRadke/NOKO/blob/master/
 **1** Gehäuse ca. 170x131x34mm  
 **1** Fleecestoff Meterware, ca. 40cm
 **2** Filzplatten 170x131x5mm  
+**1** Stück Stramin, 5x3cm  
 **1** Filzstoff weiß (Augen, Zähne)  
 **1** Filzstoff farbig (Nase)  
 **1** Packung Füllwatte  
