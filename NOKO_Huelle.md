@@ -14,7 +14,7 @@ Die Anregung für NOKOs mächtigen Körperbau enstammt dem Free Tutorial *Monste
 
 ![Hülle und Gehäuse](http://www.nikolairadke.de/NOKO/huelle_und_gehaeuse.png)  
 
-**6.** Übeschüssige Filzränder abschneiden. Die Wurfantenne locker um das Gehäuse wickeln. Wer auf besseren Empfang wert legt, kann die Antenne auch nach außen legen - und sich spätestens jetzt über die unpassende Farbe des Kabels ärgern...
+**6.** Übeschüssige Filzränder abschneiden. Die Wurfantenne wird locker unter NOKOs Hülle verteilt. Dabei keine Schlaufen (die wie Spulen wirken!) machen, das verschlechtert den Empfang. Wer auf besseren Empfang wert legt, kann die Antenne auch nach außen legen - und sich spätestens jetzt über die unpassende Farbe des Kabels ärgern...
 
 **7.** Gesicht entwerfen: NOKO kann lachen oder schmollen, Zwinkern oder die Zähne fletschen - oder auch frech die Zunge rausstrecken. Es liegt im Gusto des Schöpfers, wie NOKO ausschauen soll. **Tipp:** Das Vorderteil auf den NOKO halten, um die Proportionen für das Gesicht zu setzen. Gewünschte Positionen einzeichnen.  
 
