@@ -14,7 +14,11 @@ WIRD GERADE ERSTELLT
 
 ![Hülle und Gehäuse](http://www.nikolairadke.de/NOKO/huelle_und_gehaeuse.png)  
 
-6. 
+**6.** Gesicht entwerfen: NOKO kann lachen oder schmollen, Zwinkern oder die Zähne fletschen - oder auch frech die Zunge rausstrecken. Es liegt im Gusto des Schöpfers, wie NOKO ausschauen soll. **Tipp:** Das Vorderteil auf den NOKO halten, um die Proportionen für das Gesicht zu setzen. Gewünschte Positionen einzeichnen.  
+
+**7.** Auge(n), Mund, Nase usw. mit Stickgarn mit groben Stichen von Hand aufnähen.  
+
+**8.** Rückseite der Länge nach in der Mitte durchschneiden. Aus dem Fleecestoff einen ca. 5cm breiten Stoffstreifen ausschneiden und zwischen Reißverschluss und Rückteil legen. Diese Lippe verhindert das Zufusseln des Reißverschlusses. Reißverschluss mit der Öffnung nach oben zusammen mit der Lippe einnähen:  
 
 ![Reissverschluss](http://www.nikolairadke.de/NOKO/reissverschluss8.png)  
 
