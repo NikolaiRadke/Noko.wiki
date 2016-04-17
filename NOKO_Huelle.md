@@ -1,7 +1,5 @@
 #Bauanleitung Hülle
 
-WIRD GERADE ERSTELLT  
-
 **1.** NOKOs Gehäuse mit **Klebeband** sicher verschließen.  
 
 **2.** Schnittmuster ausdrucken, dabei die Druckereinstellungen auf **100%** stellen. Das Testquadrat prüfen. Muster ausschneiden, zusammenkleben.   
