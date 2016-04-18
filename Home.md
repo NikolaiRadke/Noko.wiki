@@ -7,11 +7,14 @@ So oder ähnlich begrüßt NOKO Menschen um ihn herum. Schön, dass er wohl gera
 Auf den ersten Blick wirkt alles schrecklich kompliziert - so viele Bauteile, Dateien, Dinge zu tun - aber im Grunde ist alles recht einfach, was auch daran liegt, dass die technischen, handwerklichen und informatischen Fähigkeiten seines Schöpfers eher... begrenzt sind.
 
 ###Über dieses Wiki
-In diesem Wiki soll Schritt für Schritt erklärt werden, wie jeder zu seinem (oder seiner?) persönlichen NOKO gelangt. Programmierkenntnisse sind nicht erforderlich, allerdings müssen Lötkolben und Nähnadel geschwungen werden. Auch das ist aber alles halb so wild, denn auch auf diesem Gebiet sind meine Fähigkeiten überschaubar. 
+In diesem Wiki soll Schritt für Schritt erklärt werden, wie jeder zu seinem (oder seiner?) persönlichen NOKO gelangt. NOKOs Bau nimmt etwa 4-5 Tage in Anspruch, das Nähen der Hülle ca. 5 Stunden. Programmierkenntnisse sind nicht erforderlich, allerdings sollte Löterfahrung vorhanden sein. Das Gehäuse sollte jeder schaffen, für die Hülle sind Grundkenntnisse an der Nähmaschine und einfaches Sticken Voraussetzung. Ansonsten ist **Geduld**, wie bei den meisten DIY-Projekten, ein entscheidender Faktor.  
 
 Zunächst einmal empfehle ich, alle relevanten Teile auf einem Steckbrett zusammenzusetzen und den Arduino zu programmieren. Das sollte, sofern alles vorhanden ist, etwa eine Stunde in Anspruch nehmen. So kann NOKO erst einmal ausführlich getestet und den eigenen Wünschen nach modifiziert werden.
 
-## Inhalt
+###Voraussetzungen
+
+
+##Inhalt
 
 [Home](Home)  
 [Was kann NOKO?](Was-kann-NOKO)  
