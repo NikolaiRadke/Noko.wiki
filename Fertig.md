@@ -49,4 +49,4 @@ Ja! Als Teil der NOKO-Familie bitte ein **Foto** von ihm machen und an folgende 
 
 ###Und weiter... immer noch?
 
-Wer seine Erfahrungen beim Bau teilen möchte, kann das sehr gerne tun. Mehr dazu im folgenden Kaptitel [Mitmachen!](Mitmachen)  
+Wer seine Erfahrungen beim Bau teilen möchte, kann das sehr gerne tun. Mehr dazu im folgenden Kapitel [Mitmachen!](Mitmachen)  
