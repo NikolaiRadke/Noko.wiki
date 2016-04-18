@@ -1,1 +1,1 @@
-Stand: 18.04.2016. Das Wiki ist noch neu. Einen Fehler? Her damit!
+Stand: 18.04.2016. Das Wiki ist noch neu. Einen Fehler gefunden? Her damit!
