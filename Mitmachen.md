@@ -16,7 +16,9 @@ Ich freue mich über jede Art von Verbesserungsvorschlägen, zum Beispiel
 * **Eine Platine**: Wer eine **druckbare Schaltung** entwerfen und vielleicht sogar erstellen kann, würde allen NOKO-Makern einen wirklich großen Gefallen tun! 
 
 ###Ausblick  
-Ich bin sehr gespannt auf die Reaktionen. Bisher erfreut sich der kleine Racker großer Beliebtheit bei jung und alt. Von meiner Seite aus wird gerade an einem Programm zum **Firmwareupdate** gearbeitet, damit auch völlig Fachfremde eine neue Software aufspielen können. Es soll ja nicht bei **Version 1.0** bleiben. Genau genommen gibt es das schon für Windows und Linux (und somit wohl auch Mac), hat aber noch keine schicke Benutzeroberfläche. Hat jemand Ideen?  
+Ich bin sehr gespannt auf die Reaktionen. Bisher erfreut sich der kleine Racker großer Beliebtheit bei jung und alt.  
+
+Von meiner Seite aus wird gerade an einem Programm zum **Firmwareupdate** gearbeitet, damit auch völlig Fachfremde eine neue Software aufspielen können. Es soll ja nicht bei **Version 1.0** bleiben. Genau genommen gibt es das schon für Windows und Linux (und somit wohl auch Mac), hat aber noch keine schicke Benutzeroberfläche. Hat jemand Ideen?  
 
 ###...und zum Schluss
 ...geht es hier zu den [Danksagungen](Danke). 
