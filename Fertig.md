@@ -8,7 +8,7 @@ An NOKOs Äußerem fehlt nur noch der **Potiknopf**. Anschrauben. Da kann man wi
 
 ###Programmierung
 
-Zunächst muss NOKO an den USB-Anschluss des Computers angeschlossen werden. NOKO sollte danach einen Reset ausführen. Nun kann eine neue Software aufgespielt werden. Nach dem Upload führt NOKO wieder einen Reset durch. Sollte er nichts sagen, so muss er aus- und wieder angeschaltet werden. 
+Zunächst muss NOKO an den USB-Anschluss des Computers angeschlossen werden. NOKO sollte danach einen **Reset** ausführen. Nun kann eine neue Software aufgespielt werden. Nach dem Upload führt NOKO wieder einen Reset durch. Sollte er nichts sagen, so muss er aus- und wieder angeschaltet werden. 
 
 Da über dem Ultraschallsensor jetzt Stramin und Fleece liegen, muss die Reaktionszeit angepasst werden, damit NOKO sich nicht selber "sieht". Ab Zeile **100** im Quelltext stehen folgende Zeilen:
 
