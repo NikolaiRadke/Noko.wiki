@@ -36,5 +36,10 @@ Wer auf microSD-Karte zugreifen will, muss...
 **3.** Danach das Laufwerk **auswerfen** (auch unter Linux, ggf. mit dem *sync*-Befehl), NOKO **auschalten**.   
 
 **4.** USB-Verbindung trennen und wieder **einschalten**.  
-Fertig.  Die neuen Dateien sollten nun bei `Eigenes hören` auftauchen. Nicht vergessen: NOKO kennt nur achtstellige Dateinamen. Es reicht, wenn Monster nur bis acht zählen können.  
 
+Die neuen Dateien sollten nun bei `Eigenes hören` auftauchen. Nicht vergessen: NOKO kennt nur achtstellige Dateinamen. Es reicht, wenn Monster nur bis acht zählen können.  
+
+###Noch was?
+
+Ja! Als Teil der NOKO-Familie bitte ein Foto von ihm machen und an folgende Emailadresse schicken:
+[kontakt@nikolairadke.de](kontakt@nikolairadke.de).  
