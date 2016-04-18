@@ -14,7 +14,7 @@ Nun muss die die Datei in einem (vernünftigen!) Editor geöffnet und die Zeilen
 ```
 # These can be overridden in platform.local.txt
 ```
-mit den folgenden Zeilen überschrieben werden. Vorher ist noch eine Sicherungskopie der alten platform.txt sinnvoll. Alternativ kann auch platform.txt durch eine vorgefertigte Version unter [howto_compile](https://github.com/NikolaiRadke/NOKO/tree/master/howto_compile) ersetzt werden.
+mit den folgenden Zeilen überschrieben werden. Vorher ist noch eine **Sicherungskopie** der alten platform.txt sinnvoll. Alternativ kann auch platform.txt durch eine vorgefertigte Version unter [howto_compile](https://github.com/NikolaiRadke/NOKO/tree/master/howto_compile) ersetzt werden.
 
 ### Linux  
 
