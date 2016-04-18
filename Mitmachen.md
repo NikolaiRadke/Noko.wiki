@@ -1,9 +1,9 @@
 #Mitmachen!
 
-Zunächst möchte ich darauf hinweisen, dass jeder NOKO anders ist. Alle haben kleinere Unterschiede in der Handhabung, bei dem einen funktionieren die Taster etwas träger, beim anderen stimmt die Entladeanzeige nicht - NOKO ist **Handarbeit** und zu komplex, um ihn industriell perfekt zu bauen. Das macht aber auch nichts, das hat DIY ja so an sich. Etwas Eigenkreativität bei der der Problemsuche ist also gefragt.  
+Zunächst möchte ich darauf hinweisen, dass jeder NOKO anders ist. Alle haben kleinere Macken und Unterschiede in der Handhabung. Bei dem einen funktionieren die Taster etwas träger, beim anderen stimmt die Entladeanzeige nicht - NOKO ist **Handarbeit** und zu komplex, um ihn industriell perfekt zu bauen. Das macht aber auch nichts, das hat DIY ja so an sich. Etwas Eigenkreativität bei der der Problemsuche ist also gefragt.  
 
 ###Wie kann ich mitmachen?
-Ich freue mich über jede Art von Verbesserungsvorschläge, zum Beispiel  
+Ich freue mich über jede Art von Verbesserungsvorschlägen, zum Beispiel  
 * **Bessere Programmierung**: Zeitumstellung, Stromsparmöglichkeiten, schnellere Codeausführung, Korrektur unsinniger Abschnitte, Tastenentprellung undundund. Aber bitte fair bleiben. Ich bin kein Profi.  
 * **Hardwaredesign**: Bessere Module, Verstärkeroptimierungen, vereinfachte Bauabläufe, auch hier gibt es viel Raum für Verbesserungen.  
 * **Fehlerkorrekturen**: Her damit!  
