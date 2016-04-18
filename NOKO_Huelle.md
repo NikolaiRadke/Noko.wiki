@@ -36,7 +36,7 @@ Mutige, die ganz sicher sind, NOKO nicht mehr öffnen zu müssen, können diesen
 
 **12.** Nun **genau** schauen, wo sich da Display befinden soll, da es sonst schief sitzen könnte. Einzeichnen, ausschneiden und den Rand sauber mit Textilkleber ankleben - das hält erstaunlich gut.  
 
-**13.** Die anderen Löcher für die **LED** und das **Poti** ausschneiden. Den Stoff rings um die LED mit etwas Kleber fixieren. Den AUX- und USB-Einghttp://blog.revoluzzza.com/2009/02/25/tutorial-hopw-to-sew-a-revoluzzzionary-monster-wie-man-ein-revoluzzzionares-monster-naht/ang mit Kleber und/oder ein paar Handstichen fixieren.  
+**13.** Die anderen Löcher für die **LED** und das **Poti** ausschneiden. Den Stoff rings um die LED mit etwas Kleber fixieren. Den AUX- und USB-Eingang mit Kleber und/oder ein paar Handstichen fixieren.  
 
 **14.** Noch einmal mit Füllwatte nachmodellieren, denn NOKO wird jetzt geschlossen und eingeschaltet.  
 
