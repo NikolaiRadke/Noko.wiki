@@ -8,6 +8,8 @@ An NOKOs Äußerem fehlt nur noch der **Potiknopf**. Anschrauben. Da kann man wi
 
 ###Programmierung
 
+Zunächst muss NOKO an den USB-Anschluss des Computers angeschlossen werden. NOKO sollte danach einen Reset ausführen. Nun kann eine neue Software aufgespielt werden. Nach dem Upload führt NOKO wieder einen Reset durch. Sollte er nichts sagen, so muss er aus- und wieder angeschaltet werden. 
+
 Da über dem Ultraschallsensor jetzt Stramin und Fleece liegen, muss die Reaktionszeit angepasst werden, damit NOKO sich nicht selber "sieht". Ab Zeile **100** im Quelltext stehen folgende Zeilen:
 
 ```
@@ -20,12 +22,13 @@ Da über dem Ultraschallsensor jetzt Stramin und Fleece liegen, muss die Reaktio
 ```
 * Bei `#define sensor 10` muss nun eine **25** eingetragen werden. Sollte das nicht ausreichen, kann der Wert auch auf 30 oder evtl. etwas mehr erhöht werden. Das ist aber bisher noch nicht vorgekommen.  
 
-* Wem die **Taster** zu hektisch sind, der kann bei `define pwd_delay 50` die Zeit zur Tastenentprellung etwas erhöhen.  
+* Wem die **Taster** zu hektisch sind, der kann bei `#define pwd_delay 50` die Zeit zur Tastenentprellung etwas erhöhen.  
 
 * Auch die **Lautstärke** von **Radio** und **MP3-Modul** kann noch angepasst werden, wenn z.B. die Differenzen zu hoch sind.  
 
+###Neue MP3s
+Wer auf microSD-Karte zugreifen will, muss...
 
-
-* Potiknopf  
-* Programmierung anpassen  
-
+**1.** NOKO zunächst **ausschalten** und dann mit dem Computer verbinden. 
+**2.** Nach dem **Einschalten** sollte sich, je nach Betriebssystem, ein Fenster mit dem **Dateisystem öffnen** oder unter Windows das **Hilfsprogramm** starten. Nun kann NOKO bestückt werden.  
+**3.** Danach das Laufwerk **auswerfen** (auch unter Linux, ggf. mit dem *sync*-Befehl), NOKO **auschalten**.   **4.** USB-Verbindung trennen und wieder **einschalten**. Fertig.  
