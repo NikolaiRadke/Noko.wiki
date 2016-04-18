@@ -10,13 +10,13 @@ Ich freue mich über jede Art von Verbesserungsvorschlägen, zum Beispiel
 * **Neuentwürfe**: **GitHub** hat den entscheidenden Vorteil, ein Projekt zu **forken**. Nur zu! NOKO ist Open Source.   
 
 ###Was benötigt wird
-* **Neue Sprachsets**: Weiblich, auf Englisch, Französisch, Türkisch, Platt, Portugriechisch, Alkoholisch, was auch immer. Nur nicht zu öbszön.  
-* **Übersetzungen**: Das Wiki kann gerne in alle erdenklichen Sprachen übersetzt werden. Das gleiche gilt für die Anleitung.  
-* **Hilfsprogramme**: Die EEPROM-Programme sind noch suboptimal. Eine bessere Möglichkeit, die EEPROMs zu brennen, wäre fürchterlch praktisch.  
+* **Neue Sprachsets**: Weiblich, auf Englisch, Französisch, Türkisch, Platt, Portugriechisch, Alkoholisch, was auch immer. Nur nicht zu obszön.  
+* **Übersetzungen**: Das Wiki kann gerne in alle erdenklichen Sprachen übersetzt werden. Das Gleiche gilt für die Anleitung.  
+* **Hilfsprogramme**: Die EEPROM-Programme sind noch suboptimal. Eine bessere Möglichkeit, die EEPROMs zu brennen, wäre fürchterlich praktisch.  
 * **Eine Platine**: Wer eine **druckbare Schaltung** entwerfen und vielleicht sogar erstellen kann, würde allen NOKO-Makern einen wirklich großen Gefallen tun! 
 
 ###Ausblick  
-Ich bin sehr gespannt auf die Reaktionen. Bisher erfreut sich der kleine Racker großer Beliebtheit bei jung und alt.  
+Ich bin sehr gespannt auf die Reaktionen. Bisher erfreut sich der kleine Racker großer Beliebtheit bei Jung und Alt.  
 
 Von meiner Seite aus wird gerade an einem Programm zum **Firmwareupdate** gearbeitet, damit auch völlig Fachfremde eine neue Software aufspielen können. Es soll ja nicht bei **Version 1.0** bleiben. Genau genommen gibt es das schon für Windows und Linux (und somit wohl auch Mac), hat aber noch keine schicke Benutzeroberfläche. Hat jemand Ideen?  
 
