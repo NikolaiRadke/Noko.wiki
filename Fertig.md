@@ -1,6 +1,9 @@
 #Fertig
 
-**Endlich.** Viel Arbeit, aber beim Anblick dieses frechen Kerls war es das bestimmt wert. Jetzt sind es nur noch wenige kleine Schritte.
+**Endlich.** Viel Arbeit, aber beim Anblick dieses frechen Kerls war es das bestimmt wert!
+![NOKO ist fertig](http://www.nikolairadke.de/NOKO/noko_fertig.png)  
+
+ Jetzt sind es nur noch wenige kleine Schritte.
 
 ###Hülle
 
