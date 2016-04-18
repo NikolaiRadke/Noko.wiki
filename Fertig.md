@@ -42,4 +42,4 @@ Die neuen Dateien sollten nun bei `Eigenes hören` auftauchen. Nicht vergessen: 
 ###Noch was?
 
 Ja! Als Teil der NOKO-Familie bitte ein Foto von ihm machen und an folgende Emailadresse schicken:
-[kontakt@nikolairadke.de](kontakt@nikolairadke.de).  
+[kontakt@nikolairadke.de](mailto:kontakt@nikolairadke.de).  
