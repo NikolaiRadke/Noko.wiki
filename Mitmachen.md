@@ -14,5 +14,11 @@ Ich freue mich über jede Art von Verbesserungsvorschläge, zum Beispiel
 ###Was benötigt wird
 * **Neue Sprachsets**: Weiblich, auf Englisch, Französisch, Türkisch, Platt, Portugriechisch, Alkoholisch, was auch immer. Nur nicht zu öbszön.  
 * **Übersetzungen**: Das Wiki kann gerne in alle erdenklichen Sprachen übersetzt werden. Das gleiche gilt für die Anleitung.  
+* **Hilfsprogramme**: Die EEPROM-Programme sind noch suboptimal. Eine bessere Möglichkeit, die EEPROMs zu brennen, wäre fürchterlch praktisch.  
 * **Eine Platine**: Wer eine **druckbare Schaltung** entwerfen und vielleicht sogar erstellen kann, würde allen NOKO-Makern einen wirklich großen Gefallen tun! 
 
+###Ausblick  
+Ich bin sehr gespannt auf die Reaktionen. Bisher erfreut sich der kleine Racker großer Beliebtheit bei jung und alt. Von dieser Seite aus wird gerade an einem Programm zum **Firmwareupdate** gearbeitet, damit auch völlig Fachfremde eine neue Software aufspielen können. Es soll ja nicht bei **Version 1.0** bleiben. Genau genommen gibt es das schon für Windows und Linux (und somit wohl auch Mac), hat aber noch keine schicke Benutzeroberfläche. Hat jemand Ideen?  
+
+###...und zum Schluss
+...geht es hier zu den [Danksagungen](Danke). 
