@@ -30,5 +30,11 @@ Da über dem Ultraschallsensor jetzt Stramin und Fleece liegen, muss die Reaktio
 Wer auf microSD-Karte zugreifen will, muss...
 
 **1.** NOKO zunächst **ausschalten** und dann mit dem Computer verbinden.  
+
 **2.** Nach dem **Einschalten** sollte sich, je nach Betriebssystem, ein Fenster mit dem **Dateisystem öffnen** oder unter Windows das **Hilfsprogramm** starten. Nun kann NOKO bestückt werden.  
-**3.** Danach das Laufwerk **auswerfen** (auch unter Linux, ggf. mit dem *sync*-Befehl), NOKO **auschalten**.   **4.** USB-Verbindung trennen und wieder **einschalten**. Fertig.  
+
+**3.** Danach das Laufwerk **auswerfen** (auch unter Linux, ggf. mit dem *sync*-Befehl), NOKO **auschalten**.   
+
+**4.** USB-Verbindung trennen und wieder **einschalten**.  
+Fertig.  Die neuen Dateien sollten nun bei `Eigenes hören` auftauchen. Nicht vergessen: NOKO kennt nur achtstellige Dateinamen. Es reicht, wenn Monster nur bis acht zählen können.  
+
