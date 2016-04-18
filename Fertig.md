@@ -33,7 +33,7 @@ Wer auf microSD-Karte zugreifen will, muss...
 
 **2.** Nach dem **Einschalten** sollte sich, je nach Betriebssystem, ein Fenster mit dem **Dateisystem öffnen** oder unter Windows das **Hilfsprogramm** starten. Nun kann NOKO bestückt werden.  
 
-**3.** Danach das Laufwerk **auswerfen** (auch unter Linux, ggf. mit dem *sync*-Befehl), NOKO **auschalten**.   
+**3.** Danach das Laufwerk **auswerfen** (auch unter Linux, ggf. mit dem *sync*-Befehl), NOKO **ausschalten**.   
 
 **4.** USB-Verbindung trennen und wieder **einschalten**.  
 
@@ -43,3 +43,7 @@ Die neuen Dateien sollten nun bei `Eigenes hören` auftauchen. Nicht vergessen: 
 
 Ja! Als Teil der NOKO-Familie bitte ein Foto von ihm machen und an folgende Emailadresse schicken:
 [kontakt@nikolairadke.de](mailto:kontakt@nikolairadke.de).  
+
+###Und weiter... immer noch?
+
+Wer seine Erfahrungen beim Bau teilen möchte, kann das sehr gerne tun. Mehr dazu im folgenden Kaptitel [Mitmachen!](Mitmachen)  
