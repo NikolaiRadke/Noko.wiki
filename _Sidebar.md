@@ -24,4 +24,7 @@
 [Teil 4.3: Verstärker](4_3_Verstärker)  
 [Teil 5: Abschließende Arbeiten](5_Abschliessende_Arbeiten)  
 [Bauanleitung Monster](NOKO_Huelle)    
-[Fertig! ](Fertig)  
+[Fertig!](Fertig)  
+[Mitmachen!](Mitmachen)  
+[Danke](Danke)  
+
