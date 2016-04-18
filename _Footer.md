@@ -1,1 +1,1 @@
-Das Wiki wird derzeit noch erstellt und erweitert. Bitte Geduld. NOKO hat Euch lieb.
+Stand: 18.04.2016. Das Wiki ist noch neu. Einen Fehler? Her damit!
