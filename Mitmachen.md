@@ -7,7 +7,7 @@ Ich freue mich über jede Art von Verbesserungsvorschlägen, zum Beispiel
 * **Bessere Programmierung**: Zeitumstellung, Stromsparmöglichkeiten, schnellere Codeausführung, Korrektur unsinniger Abschnitte, Tastenentprellung undundund. Aber bitte fair bleiben. Ich bin kein Profi.  
 * **Hardwaredesign**: Bessere Module, Verstärkeroptimierungen, vereinfachte Bauabläufe, auch hier gibt es viel Raum für Verbesserungen.  
 * **Fehlerkorrekturen**: Her damit!  
-* **Neuentwürfe**: **GitHub** hat den entscheidenden Vorteil, ein Projekt zu **forken**. Nur zu! NOKO ist Open Source.   
+* **Neuentwürfe**: **GitHub** hat den entscheidenden Vorteil, ein Projekt **forken** zu können. Nur zu! NOKO ist Open Source.   
 
 ###Was benötigt wird
 * **Neue Sprachsets**: Weiblich, auf Englisch, Französisch, Türkisch, Platt, Portugriechisch, Alkoholisch, was auch immer. Nur nicht zu obszön.  
