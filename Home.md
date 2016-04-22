@@ -41,5 +41,6 @@ Zunächst einmal empfehle ich, alle relevanten Teile auf einem Steckbrett zusamm
 [Teil 5: Abschließende Arbeiten](5_Abschliessende_Arbeiten)  
 [Bauanleitung Monster](NOKO_Huelle)  
 [Fertig](Fertig)  
+[Mitmachen!](Mitmachen)  
 [Danke](Danke)  
 
