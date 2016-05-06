@@ -32,7 +32,7 @@ Als Uhr und Wecker ist NOKO natürlich auf eine zuverlässige Zeitquelle angewie
 
 Als RTC wird ein **DS3231** verwendet, der auch mit einem Temperatursensor ausgestattet ist - zur korrekten Zeitmessung. Den kann man aber auch wunderbar zur Überwachung der Innentemperatur zweckentfremden. Zudem verfügt das Modul über ein **AH23C32** EEPROM mit 4k Speicher, in dem einige Nutzerdaten sicher(er) vor äußeren Einflüssen geschützt liegen, als im Arduino-EEPROM. Wenn NOKO Geschichten abspielen soll, so werden dort die Titel und Autoren gespeichert. Dieses tolle Modul habe ich für **1€** gekauft.
 
-Zur Programmierung verwende ich die Library von [Jack Christensen](https://github.com/JChristensen/DS3232RTC).
+Zur Programmierung verwende ich die Library von [Wagner Sartori Junior](https://github.com/trunet/DS3231RTC).
 
 ### MP3-Modul JQ6500
 
