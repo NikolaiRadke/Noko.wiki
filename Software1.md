@@ -5,6 +5,8 @@ Um NOKO auf den ersten Start vorzubereiten, muss der Arduino natürlich mit der 
 Für einen Prototyp müssen die Sketche angepasst werden, da voreingestellt alle Features aktiviert sind. Das ist auch sinnvoll, NOKO will ja schließlich vorab zeigen, was er alles kann. Die Anpassungen sind zudem sehr einfach.
 
 ## Kompileroptionen
+**Hinweis:** Der Sketch passt gerade so in den Flashspeicher, wenn Optiboot installiert wurde. Die Kompileroptionen sind also nicht unbedingt notwendig.  
+
 Um *NOKO.ino* verwenden zu können, muss zunächst die Datei **platform.txt** angepasst werden. Diese liegt in einem der folgenden Verzeichnisse:
 
 * Linux: `/usr/share/arduino/hardware/arduino/avr/platform.txt`
