@@ -7,7 +7,7 @@ Für einen Prototyp müssen die Sketche angepasst werden, da voreingestellt alle
 ## Kompileroptionen
 **Hinweis:** Der Sketch passt gerade so in den Flashspeicher, wenn Optiboot installiert wurde. Die Kompileroptionen sind also nicht unbedingt notwendig.  
 
-Um *NOKO.ino* verwenden zu können, muss zunächst die Datei **platform.txt** angepasst werden. Diese liegt in einem der folgenden Verzeichnisse:
+Zunächst wird die Datei **platform.txt** angepasst. Diese liegt in einem der folgenden Verzeichnisse:
 
 * Linux: `/usr/share/arduino/hardware/arduino/avr/platform.txt`
 * Windows: `[Arduino Verzeichnis]/hardware/arduino/avr/platform.txt`.
@@ -43,7 +43,7 @@ compiler.ar.extra_flags=
 compiler.objcopy.eep.extra_flags=
 compiler.elf2hex.extra_flags=
 ```  
-Leider ist unter Windows das Plugin Link Time Optimization ausgeschaltet, die Option -flto kann daher nicht verwendet werden. Dadurch wird der kompilierte Sketch erheblich größer, **Optiboot** ist also zwingend notwendig.
+Leider ist unter Windows das Plugin Link Time Optimization ausgeschaltet, die Option -flto kann daher nicht verwendet werden. Dadurch wird der kompilierte Sketch erheblich größer, **Optiboot** ist unter Windows also zwingend notwendig.
 
 Nachdem die Datei gespeichert wurde, kann die IDE neu gestartet werden und die Einstellungen werden aktiv.
 
