@@ -15,7 +15,7 @@ Zunächst einmal empfehle ich, alle relevanten Teile auf einem Steckbrett zusamm
 
 ###Benötigte Software:
 * Linux oder Windows (Mac kann mangels Mac nicht getestet werden)  
-* Arduino IDE 1.6.6 - 1.6.9  
+* Arduino IDE 1.6.6 - 1.6.10 
 * AVR Boards 1.6.9  
 
 ##Inhalt
