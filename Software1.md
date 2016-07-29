@@ -1,11 +1,11 @@
 #NOKOs Software 1
 
-Um NOKO auf den ersten Start vorzubereiten, muss der Arduino natürlich mit der Software versehen werden. Darüber hinaus benötigt NOKO einige Voreinstellungen, die im EEPROM des Nano gespeichert werden. Außerdem werden Compiliereinstellungen benötigt, um den Sketch klein zu halten, da er sonst nicht in den Speicher das Nano passt.
+Um NOKO auf den ersten Start vorzubereiten, muss der Arduino natürlich mit der Software versehen werden. Darüber hinaus benötigt NOKO einige Voreinstellungen, die im EEPROM des Nano gespeichert werden. Außerdem können einige Compiliereinstellungen vorgenommen werden, um den Sketch klein zu halten. Für kommende Versionen mit noch mehr erstaunlichen Features!
 
 Für einen Prototyp müssen die Sketche angepasst werden, da voreingestellt alle Features aktiviert sind. Das ist auch sinnvoll, NOKO will ja schließlich vorab zeigen, was er alles kann. Die Anpassungen sind zudem sehr einfach.
 
-## Kompileroptionen
-**Hinweis:** Der Sketch passt gerade so in den Flashspeicher, wenn Optiboot installiert wurde. Die Kompileroptionen sind also nicht unbedingt notwendig.  
+## Kompileroptionen (optional)
+**Hinweis:** Der Sketch passt gerade so in den Flashspeicher, wenn Optiboot installiert wurde. Die Kompileroptionen sind also nicht unbedingt notwendig. Mit der Arduino IDE 1.6.10 ist der freie Speicher sogar recht üppig.  
 
 Zunächst wird die Datei **platform.txt** angepasst. Diese liegt in einem der folgenden Verzeichnisse:
 
@@ -18,8 +18,18 @@ Nun muss die die Datei in einem (vernünftigen!) Editor geöffnet und die Zeilen
 ```
 mit den folgenden Zeilen überschrieben werden. Vorher ist noch eine **Sicherungskopie** der alten platform.txt sinnvoll. Alternativ kann auch platform.txt durch eine vorgefertigte Version unter [howto_compile](https://github.com/NikolaiRadke/NOKO/tree/master/howto_compile) ersetzt werden.
 
-### Linux  
-
+### Linux und Windows mit IDE 1.6.10
+```
+# These can be overridden in platform.local.txt
+compiler.c.extra_flags=-Wextra -funsafe-math-optimizations -mcall-prologues -maccumulate-args -ffunction-sections -fdata-sections -fmerge-constants
+compiler.c.elf.extra_flags=-w -funsafe-math-optimizations -mcall-prologues -maccumulate-args -ffunction-sections -fdata-sections -fmerge-constants
+compiler.S.extra_flags=
+compiler.cpp.extra_flags=-Wextra -funsafe-math-optimizations -mcall-prologues -maccumulate-args -ffunction-sections -fdata-sections -fmerge-constants
+compiler.ar.extra_flags=
+compiler.objcopy.eep.extra_flags=
+compiler.elf2hex.extra_flags=
+```
+### Linux mit IDE 1.6.6 bis 1.6.9
 ```
 # These can be overridden in platform.local.txt
 # Compiling options for NOKO and NOKO.ino
@@ -31,7 +41,7 @@ compiler.ar.extra_flags=
 compiler.objcopy.eep.extra_flags=
 compiler.elf2hex.extra_flags=
 ```
-### Windows
+### Windows mit IDE 1.6.6 bis 1.6.9
 ```
 # These can be overridden in platform.local.txt
 # Compiling options for NOKO and NOKO.ino
@@ -43,7 +53,7 @@ compiler.ar.extra_flags=
 compiler.objcopy.eep.extra_flags=
 compiler.elf2hex.extra_flags=
 ```  
-Leider ist unter Windows das Plugin Link Time Optimization ausgeschaltet, die Option -flto kann daher nicht verwendet werden. Dadurch wird der kompilierte Sketch erheblich größer, **Optiboot** ist unter Windows also zwingend notwendig.
+Leider ist unter Windows mit 1.6.9 oder älter das Plugin Link Time Optimization ausgeschaltet, die Option -flto kann daher nicht verwendet werden. Dadurch wird der kompilierte Sketch erheblich größer, **Optiboot** ist in diesem Falle also zwingend notwendig.
 
 Nachdem die Datei gespeichert wurde, kann die IDE neu gestartet werden und die Einstellungen werden aktiv.
 
