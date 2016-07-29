@@ -22,8 +22,10 @@ Von meiner Seite aus wird gerade an einem Programm zum **Firmwareupdate** gearbe
 
 Der nächste NOKO soll einige Änderungen bekommen, die hier natürlich auch dokumentiert werden:
 * Eine vernünftige Erdung der Antenne.  
+* Eventuell wieder einen neuen Verstärker.  
 * Ein MOSFET für das ungeheuer stromgierige JQ6500-Modul.  
 * Die Erdung nicht genutzter Analogeingänge - Testweise, die Meinungen darüber sind unterschiedlich.  
+* Automatisches Stellen der Uhrzeit via RDS.  
 
 ###...und zum Schluss
 ...geht es hier zu den [Danksagungen](Danke). 
