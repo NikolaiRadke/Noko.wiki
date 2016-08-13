@@ -6,5 +6,6 @@ an alle Leute, die bei der Entwicklung mitgeholfen haben:
 * **Nora Lindner** für Näharbeit und Hüllenkonstruktion sowie Sprach- und Rechtschreibkorrekuren.  
 * **Carsten Caniglia** für NOKOs Stimme.  
 * **Ian Berrell** für Übersetzungshilfen.   
+* **Helga Hanssen** vom Make-Magazin für vier Ausgaben mit NOKO. Die erste erscheint am 18.08.2016 :-)
 
 **Vielen Dank!**  
