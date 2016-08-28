@@ -5,7 +5,7 @@ Um NOKO auf den ersten Start vorzubereiten, muss der Arduino natürlich mit der 
 Für einen Prototyp müssen die Sketche angepasst werden, da voreingestellt alle Features aktiviert sind. Das ist auch sinnvoll, NOKO will ja schließlich vorab zeigen, was er alles kann. Die Anpassungen sind zudem sehr einfach.
 
 ## Kompileroptionen (optional)
-**Hinweis:** Der Sketch passt gerade so in den Flashspeicher, wenn Optiboot installiert wurde. Die Kompileroptionen sind also nicht unbedingt notwendig. Mit der Arduino IDE 1.6.10 ist der freie Speicher sogar recht üppig.  
+**Hinweis:** Der Sketch passt gerade so in den Flashspeicher, wenn Optiboot installiert wurde. Die Kompileroptionen sind also nicht unbedingt notwendig. Mit der Arduino IDE 1.6.10 oder 1.6.11 ist der freie Speicher sogar recht üppig. Die Kompileroptionen funktionieren wunderbar mit AVR core **1.6.12** - bei 1.6.13 passiert gar nichts. Offenbar wird die Datei platform.txt ignoriert oder sowas ist nicht mehr vorgesehen. Aus dem Chancelog geht leider nichts hervor. Tja, dann eben 1.6.12 verwenden.  
 
 Zunächst wird die Datei **platform.txt** angepasst. Diese liegt in einem der folgenden Verzeichnisse:
 
@@ -18,7 +18,7 @@ Nun muss die die Datei in einem (vernünftigen!) Editor geöffnet und die Zeilen
 ```
 mit den folgenden Zeilen überschrieben werden. Vorher ist noch eine **Sicherungskopie** der alten platform.txt sinnvoll. Alternativ kann auch platform.txt durch eine vorgefertigte Version unter [howto_compile](https://github.com/NikolaiRadke/NOKO/tree/master/howto_compile) ersetzt werden.
 
-### Linux und Windows mit IDE 1.6.10
+### Linux und Windows mit IDE 1.6.10 oder 1.6.11
 ```
 # These can be overridden in platform.local.txt
 compiler.c.extra_flags=-Wextra -funsafe-math-optimizations -mcall-prologues -maccumulate-args -ffunction-sections -fdata-sections -fmerge-constants
