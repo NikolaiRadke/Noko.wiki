@@ -70,6 +70,8 @@ Es können auch durchaus stärkere Akkus verbaut werden. Wichtig ist nur, dass s
 
 NOKOs Akku wird über dieses Lademodul mit **5V, 1A** aufgeladen. Der USB-Anschluss bleibt ungenutzt. Ein einzelnes Modul kostet **1€**, zehn davon **3,50€**. 
 
+**Arne Hüffmeier**: Das Lademodul gibt es auch mit Tiefentladeschutz. Falls nur ein "nackter" Akku vorhanden ist.
+
 ### Step Up-Modul MT3608  
 
 ![NOKO Stepup](http://www.nikolairadke.de/NOKO/new_step-up.png)
