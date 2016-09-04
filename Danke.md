@@ -8,4 +8,8 @@ an alle Leute, die bei der Entwicklung mitgeholfen haben:
 * **Ian Berrell** für Übersetzungshilfen.   
 * **Helga Hanssen** vom Make-Magazin für vier Ausgaben mit NOKO. Die erste erscheint am 18.08.2016 :-)
 
+und an die Communitiy für Verbesserungen und Fehlerkorrekturen:
+* **Arne Hüffmeier** für gute Ideen, die vielleicht bald vorgestellt werden.
+* **H. Peter Malzahn** für Fehlerkorrekturen im Wiki.
+
 **Vielen Dank!**  
