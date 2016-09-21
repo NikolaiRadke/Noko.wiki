@@ -92,7 +92,8 @@ Die Lösung ist daher ein Klasse AB-Selbstbauverstärker mit **TDA7053a** Stereo
 
 Wem das zu viel Arbeit ist, dem kann ich nur den deutlich schwächeren **TDA2822** Stereoverstärker empfehlen, der als fertiges Modul für ca. **4€** im Internet zu haben ist.
 
-**Achtung:** Pünktlich zur Fertigstellung des Wikis wurde die Produktion des TDA7053a nach vielen Jahren ersatzlos eingestellt. Es ist derzeit noch möglich, den Chip in China zu bestellen. Ich habe einige dort geordert, die im November eintreffen sollten. Wer also Probleme mit der Beschaffung hat, kann sich an mich wenden.  
+**Achtung:**  
+Pünktlich zur Fertigstellung des Wikis wurde die Produktion des TDA7053a nach vielen Jahren ersatzlos eingestellt. Es ist derzeit noch möglich, den Chip in China zu bestellen. Ich habe einige dort geordert, die im November eintreffen sollten. Wer also Probleme mit der Beschaffung hat, kann sich an mich wenden.  
 
 ### Zwei Lautsprecher
 
