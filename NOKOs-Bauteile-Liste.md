@@ -9,7 +9,7 @@
 - Ultraschallsensor HC-SR04  
 - Akku 1800mAh, 81x50x4mm  
 - Lademodul TP4056  
-- Step Up-Modul MP3608, 2A  
+- Step Up-Modul MT3608, 2A  
 - USB-Hub, klein, mit kabelgebundenen Ports  
 - microSD-Karte, min. 2GB  
 - 2 Lautsprecher 8Ohm, rechteckig, ca. 20x40mm  
