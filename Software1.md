@@ -97,4 +97,4 @@ Nun wird der eigentliche Sketch fällig. Auch hier müssen einige kleine Anpassu
 Nun kann der Sketch auf den Arduino geladen und ein Prototyp gebaut werden. Wie das geht, wird im [nächsten Kapitel](Prototyp) beschrieben.
 
 ###Probleme beim Kompilieren von NOKO.ino?
-Kein Problem! unter [howto_compile/precompiled](https://github.com/NikolaiRadke/NOKO/tree/master/howto_compile/precompiled) sind sämtliche Varianten bereits vorkompilliert und können direkt mit **AVRDude** auf den Arduino gespielt werden. Eine Anleitung dazu steht unter [howto_compile](https://github.com/NikolaiRadke/NOKO/tree/master/howto_compile) und folgt auf Deutsch demnächst an dieser Stelle. *(Stand: 21.09.2016)*
+Kein Problem! unter [howto_compile/precompiled](https://github.com/NikolaiRadke/NOKO/tree/master/howto_compile/precompiled) sind sämtliche Varianten auf Deutsch und auf Englisch bereits vorkompiliert und können direkt mit **AVRDude** auf den Arduino gespielt werden. Eine Anleitung dazu steht unter [howto_compile](https://github.com/NikolaiRadke/NOKO/tree/master/howto_compile) und folgt auf Deutsch demnächst an dieser Stelle. *(Stand: 21.09.2016)*
