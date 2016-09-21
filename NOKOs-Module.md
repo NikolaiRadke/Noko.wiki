@@ -54,7 +54,7 @@ Programmiert wird das Modul anhand der Library von [James Sleeman](https://githu
 
 ![NOKO Ultraschallsensor](http://www.nikolairadke.de/NOKO/ultraschall.png)
 
-Ein weit verbreiteter Ultraschallsensor. Einfach zu programmieren, benötigt nur wenig Pins. Kostenpunkt: **1€**. Einfach, zuverlässig, günstig. So mag es der Selfmade-Fan!
+Ein weit verbreiteter Ultraschallsensor. Einfach zu programmieren, benötigt nur wenig Pins. Kostenpunkt: **1€**. Einfach, zuverlässig, günstig. So mag es der Selfmade-Fan! Übrigens: Eine Wechselwirkung mit Hunden oder Fledermäusen ist nicht bekannt.  
 
 ### Akku
 
