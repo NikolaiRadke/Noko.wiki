@@ -28,7 +28,7 @@ Gibt es auch zum [Runterladen](https://github.com/NikolaiRadke/NOKO/blob/master/
 **1** L4940V5 Spannungsregulator  
 **1** TDA7053a DIP (kein Sockel!)  
 **1** MOSFET IRF5305  
-**1** Printrelais ST3 001 H5W  
+**1** Printrelais ST3 002 H5W  
 **1** Poti 470k logarithmisch mit Schalter  
 **1** Potiknopf  
 **2** Elko 220μ  
