@@ -19,7 +19,7 @@ Gibt es auch zum [Runterladen](https://github.com/NikolaiRadke/NOKO/blob/master/
 **1** (Optional) EEPROM 24LC256  
 **2** Lochstreifenplatinen 160x100mm, 2,54mm Rastermaß  
 **1** Hartpapierplatine ohne Kupferauflage, ca. 100x50mm  
-**2** Micro-USB-Kabel mit Winkel rechts  
+**2** Mini-USB-Kabel mit Winkel rechts  
 **1** USB Buchse, isoliert mit Anschlusskabel (eventuell vom USB-Slotblech)  
 **1** 3,5mm AUX-Klinkenbuchse, isoliert mit Anschlusskabel  
 **4** Taster, flach und breit  
