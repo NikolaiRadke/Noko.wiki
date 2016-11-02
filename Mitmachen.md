@@ -28,4 +28,5 @@ Der nächste NOKO soll einige Änderungen bekommen, die hier natürlich auch dok
 * Automatisches Stellen der Uhrzeit via RDS.  
 
 ###...und zum Schluss
-...geht es hier zu den [Danksagungen](Danke). 
+...geht es hier zum [Feedback](Feedback) - Dinge die anderen Bastlern aufgefallen sind.  
+...und hier zu den [Danksagungen](Danke). 
