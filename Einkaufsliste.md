@@ -7,7 +7,7 @@ Gibt es auch zum [Runterladen](https://github.com/NikolaiRadke/NOKO/blob/master/
 **1** Arduino Nano  
 **1** Serielles (I2C) LC-Display, 20x04 Zeilen  
 **1** Echtzeituhr DS3231 mit EEPROM AH24C32  
-**1** MP3-Modul JQ6500-28p  
+**1** MP3-Modul JQ6500-28p (heißt manchmal auch JQ650-28p)
 **1** Ultraschallsensor HC-SR04  
 **1** Akku 1800mAh, 81x50x4mm  
 **1** Lademodul TP4056  
