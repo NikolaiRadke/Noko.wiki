@@ -29,7 +29,7 @@ Die Kanäle der Module werden vor dem **Relais** über **1µ Koppelkondensatoren
 
 Die Elkos werden aufgrund fehlender geeigneter Symbole (und fauler Ausreden) als blaue Ovale auf der Grafik unten dargestellt.
 
-![Layout unten](http://www.nikolairadke.de/NOKO/NOKO_layout_up_amp_wiki9.png)  
+![Layout unten](http://www.nikolairadke.de/NOKO/NOKO_layout_up_amp_wiki10.png)  
 [Vergrößern](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_layout_up_amp.png)   
 
 ###Nicht-abgeschirmte Leitungen
