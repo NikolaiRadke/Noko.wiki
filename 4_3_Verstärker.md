@@ -2,7 +2,7 @@
 
 ##Teil 4.3: Verstärker  
 
-Etwas aufwändiger wird der Verstärker, da es für NOKO ja keine geeignete Modul-Lösung auf dem Markt gibt - oder mit Blick in eine schöne Zukunft: gab. Zum Glück kommt der TDA7053a mit nur wenig Komponenten aus. Ein Blick auf die [Schaltung](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_Amp.png) zeigt, dass der Verstärker über das **MOSFET** ein- und ausgeschaltet wird, um Strom zu sparen und völlige Geräuschfreiheit im Ruhezustand zu sichern.  
+Etwas aufwändiger wird der Verstärker, da es für NOKO ja keine geeignete Modul-Lösung auf dem Markt gibt - oder mit Blick in eine schöne Zukunft: gab. Zum Glück kommt der **TDA7053a** mit nur wenig Komponenten aus. Ein Blick auf die [Schaltung](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_Amp.png) zeigt, dass der Verstärker über das **MOSFET** ein- und ausgeschaltet wird, um Strom zu sparen und völlige Geräuschfreiheit im Ruhezustand zu sichern.  
 
 Das Weiteren werden seine Eingänge über das Relais geschaltet, das  im Normalzustand
 * **Links MP3, Radio, Piepton**  
@@ -14,7 +14,7 @@ mit den Verstärkereingängen verbindet.
 
 So kann NOKO gleichzeitig Radio spielen, sich dabei über unsachgemäße Bedienung seiner Nase beschweren und Alarmtöne ausgeben. AUX hingegen bleibt separat, da soll er mal brav seine Klappe halten.  
 
-Die Kanäle der Module werden vor dem Relais über **1µ Koppelkondensatoren** summiert (bzw. **0,1µ und R2,7k** für den Piepton), bevor sie hinter den Relaisausgängen über weitere **0,47µ Kondensatoren** in den Verstärkereingang gehen. Die **Ausgänge** des Verstärkers werden dann über **Stecker S1** nach oben zu den **Lautsprechern** geführt. Die **Lautstärkeregelung** erfolgt über das **Poti**. Die **Zuleitungen** von MP3, Radio und AUX erfolgen über **abgeschirmte Leitungen**.
+Die Kanäle der Module werden vor dem **Relais** über **1µ Koppelkondensatoren** summiert (bzw. **0,1µ und R2,7k** für den Piepton), bevor sie hinter den Relaisausgängen über weitere **0,47µ Kondensatoren** in den Verstärkereingang gehen. Die **Ausgänge** des Verstärkers werden dann über **Stecker S1** nach oben zu den **Lautsprechern** geführt. Die **Lautstärkeregelung** erfolgt über das **Poti**. Die **Zuleitungen** von MP3, Radio und AUX erfolgen über **abgeschirmte Leitungen**. Über die Erregerspule des **Relais** kommt noch eine sog. Freilaufdiode in Sperrichtung, um Spannungsspitzen in umgekehrter Richtung zu verhindern. (Hinweis: Das nicht mehr lieferbare ST3 002 H5W hatte diese Diode integriert im Gehäuse.)  
 
 ###Passive Elemente
 
