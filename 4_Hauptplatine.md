@@ -34,7 +34,7 @@ sowie
 
 ![Layout unten](http://www.nikolairadke.de/NOKO/NOKO_layout_down_wiki10.png)  
 [Vergrößern](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_layout_down.png)   
-![Layout oben](http://www.nikolairadke.de/NOKO/NOKO_layout_up_wiki8.png)  
+![Layout oben](http://www.nikolairadke.de/NOKO/NOKO_layout_up_wiki10.png)  
 [Vergrößern](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_layout_up.png)   
 
 ###Step-up-Modul einstellen  
