@@ -7,7 +7,7 @@ Gibt es auch zum [Runterladen](https://github.com/NikolaiRadke/NOKO/blob/master/
 **1** Arduino Nano  
 **1** Serielles (I2C) LC-Display, 20x04 Zeilen  
 **1** Echtzeituhr DS3231 mit EEPROM AH24C32  
-**1** MP3-Modul JQ6500-28p (heißt manchmal auch JQ650-28p)
+**1** MP3-Modul JQ6500-28p (heißt manchmal auch JQ650-28p)  
 **1** Ultraschallsensor HC-SR04  
 **1** Akku 1800mAh, 81x50x4mm  
 **1** Lademodul TP4056  
@@ -28,7 +28,7 @@ Gibt es auch zum [Runterladen](https://github.com/NikolaiRadke/NOKO/blob/master/
 **1** L4940V5 Spannungsregulator  
 **1** TDA7053a DIP (kein Sockel!)  
 **1** MOSFET IRF5305  
-**1** Printrelais FRT8S (ST3 002 H5W nicht mehr lieferbar)
+**1** Printrelais FRT8S (ST3 002 H5W nicht mehr lieferbar)  
 **1** Poti 470k logarithmisch mit Schalter  
 **1** Potiknopf  
 **2** Elko 220μ  
