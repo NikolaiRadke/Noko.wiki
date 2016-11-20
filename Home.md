@@ -6,7 +6,7 @@ So oder ähnlich begrüßt NOKO Menschen um ihn herum. Schön, dass er wohl gera
 
 Auf den ersten Blick wirkt alles schrecklich kompliziert - so viele Bauteile, Dateien, Dinge zu tun - aber im Grunde ist alles recht einfach, was auch daran liegt, dass die technischen, handwerklichen und informatischen Fähigkeiten seines Schöpfers eher... begrenzt sind.
 
-###Voraussetungen  
+###Voraussetzungen  
 NOKOs Bau nimmt etwa **4-5 Tage** in Anspruch, das Nähen der Hülle ca. 5 Stunden. Programmierkenntnisse sind nicht erforderlich, allerdings sollte Löterfahrung vorhanden sein, das ist die meiste Arbeit. Das Gehäuse sollte jeder schaffen. Für die Hülle sind Grundkenntnisse an der Nähmaschine und einfaches Sticken Voraussetzung. Ansonsten ist Geduld, wie bei den meisten DIY-Projekten, ein entscheidender Faktor. Finanziell sind die Kosten überschaubar. NOKO gibt sich schon mit **60€** Materialkosten zufrieden.  
 
 ###Über dieses Wiki
