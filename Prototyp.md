@@ -55,6 +55,7 @@ Zunächst wird klein angefangen. Die LED wird samt Vorwiderstand an **D10** ange
 
 Das Modul auf der Zeichnung entspricht aus... nun ja... künstlerisch-technischen Gründen nicht ganz der Realität. Der USB-Port würde auf der rechten Seite sitzen. Später wird das Modul über den USB-Hub verbunden, um weitere Dateien aufspielen zu können. Angesteuert wird das Modul über eine serielle Verbindung, nicht über den I2C-Bus:
 * **Pin 13** an **GND**
+* **Pin 14** an **5V** (ACHTUNG: Fehlt im Diagramm, Korrektur folgt demnächst.)  
 * **Pin 25** (RX) an **D3** 
 * **Pin 26** (TX) mit einem **1 kOhm**-Widerstand an **D2**
 
