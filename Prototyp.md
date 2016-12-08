@@ -53,11 +53,11 @@ Zunächst wird klein angefangen. Die LED wird samt Vorwiderstand an **D10** ange
 
 ### MP3-Modul
 
-Das Modul auf der Zeichnung entspricht aus... nun ja... künstlerisch-technischen Gründen nicht ganz der Realität. Der USB-Port würde auf der rechten Seite sitzen. Später wird das Modul über den USB-Hub verbunden, um weitere Dateien aufspielen zu können. Angesteuert wird das Modul über eine serielle Verbindung, nicht über den I2C-Bus:
+Das Modul auf der Zeichnung entspricht aus... nun ja... künstlerisch-technischen Gründen nicht ganz der Realität. Der USB-Port würde auf der rechten Seite sitzen. Die **Stromversorgung** kommt über den USB-Port, da die maximalen 500mA aus dem 5V-Pin des Arduino nicht ausreichen, um das Modul mit seinem integrierten Verstärker zu Versorgen.  Später wird das Modul über den USB-Hub verbunden, um weitere Dateien aufspielen zu können. Die 5V bezieht es aus dem Step-Up-Modul, das ausreichende 2A liefert. Angesteuert wird das Modul über eine serielle Verbindung, nicht über den I2C-Bus:
 * **Pin 13** an **GND**
-* **Pin 14** an **5V** (ACHTUNG: Fehlt im Diagramm, Korrektur folgt demnächst.)  
 * **Pin 25** (RX) an **D3** 
 * **Pin 26** (TX) mit einem **1 kOhm**-Widerstand an **D2**
+
 
 Die serielle Kommunikation ist im Empfang von Statussignalen höchst unzuverlässig. Allerdings bietet das Modul einen Busy-Pin, um ablesen zu können, ob ein MP3 abgespielt wird. Das ist für die Steuerung des NOKOs höchst wichtig. Auch das ist nicht ganz unproblematisch, da dieser Pin kein klares HIGH produziert. Daher wird diese Leitung mit einem Widerstand zusätzlich an 5V gelegt, um ein eindeutiges Signal zu erhalten.
 * **Pin 23** (Busy) an **D4** mit **4,7 kOhm**-Widerstand an **5V**  
