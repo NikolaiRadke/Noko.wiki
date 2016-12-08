@@ -12,5 +12,6 @@ und an die Communitiy für Verbesserungen und Fehlerkorrekturen:
 * **Arne Hüffmeier** für gute Ideen, die vielleicht bald vorgestellt werden.
 * **H. Peter Malzahn** für Fehlerkorrekturen im Wiki und im GitHub.
 * **David Feindel** für Fehlerkorrekturen  
+* **Reinhard Hund** für Fehlerkorrekturen  
 
 **Vielen Dank!**  
