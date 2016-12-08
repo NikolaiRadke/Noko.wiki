@@ -6,7 +6,7 @@ Nun werden die **Module** an der Platine angebracht und deren **Stromversorgung*
 
 **ACHTUNG**: Auf dem unten Bestückungsplan ist VIN vom MP3-Modul falsch eingezeichnet. Der Pin ist nicht unten rechts, sondern oben links. Die Grafik wird demnächst korrigiert.  
 
-![Layout unten](http://www.nikolairadke.de/NOKO/NOKO_layout_up_power_wiki10.png)  
+![Layout unten](http://www.nikolairadke.de/NOKO/NOKO_layout_up_power_wiki11.png)  
 [Vergrößern](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_layout_up_power.png)   
 
 * **Lademodul TP4056**  
