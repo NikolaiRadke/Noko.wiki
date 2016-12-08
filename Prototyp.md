@@ -53,7 +53,8 @@ Zunächst wird klein angefangen. Die LED wird samt Vorwiderstand an **D10** ange
 
 ### MP3-Modul
 
-Das Modul auf der Zeichnung entspricht aus... nun ja... künstlerisch-technischen Gründen nicht ganz der Realität. Der USB-Port würde auf der rechten Seite sitzen. Die **Stromversorgung** kommt über den USB-Port, da die maximalen 500mA aus dem 5V-Pin des Arduino nicht ausreichen, um das Modul mit seinem integrierten Verstärker zu Versorgen.  Später wird das Modul über den USB-Hub verbunden, um weitere Dateien aufspielen zu können. Die 5V bezieht es aus dem Step-Up-Modul, das ausreichende 2A liefert. Angesteuert wird das Modul über eine serielle Verbindung, nicht über den I2C-Bus:
+Das Modul auf der Zeichnung entspricht aus... nun ja... künstlerisch-technischen Gründen nicht ganz der Realität. Der USB-Port würde auf der rechten Seite sitzen. Die **Stromversorgung** kommt über den USB-Port, da die maximalen 500mA aus dem 5V-Pin des Arduino nicht ausreichen, um das Modul mit seinem integrierten Verstärker zu versorgen. Das Kabel sollte an einem (Handy-)Netzteil angeschlossen werden, am USB-Port des Computers wäre es nicht vom Arduino ansprechbar.  Später wird das Modul über den USB-Hub verbunden, um weitere Dateien aufspielen zu können. Die 5V bezieht es aus dem Step-Up-Modul, das ausreichende 2A liefert. Angesteuert wird das Modul über eine serielle Verbindung, nicht über den I2C-Bus:
+* **USB-Kabel** im **USB-Port**
 * **Pin 13** an **GND**
 * **Pin 25** (RX) an **D3** 
 * **Pin 26** (TX) mit einem **1 kOhm**-Widerstand an **D2**
