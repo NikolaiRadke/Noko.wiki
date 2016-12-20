@@ -41,7 +41,7 @@ Um die meisten Features zu nutzen, muss der Steckbrett-NOKO nun um Folgendes erg
 * 1 Lautsprecher
 * 1 Kopfhörer zum Testen für das Radio
 * 1 LED
-* 1 300 Ohm Vorwiderstand
+* 1 330 Ohm Vorwiderstand
 * 1 1 kOhm Widerstand
 * 1 4,7 kOhm Widerstand
 
