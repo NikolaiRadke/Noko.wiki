@@ -31,8 +31,8 @@
 **2** R 1k  
 **1** R 330 (LED-Vorwiderstand)   
 **1** L4940V5 Spannungsregulator  
-**2** Wannenbuchsen Steckern, 16-polig  
-**1** Wannenbuchse mit Stecker, 10-polig    
+**2** Wannenstecker mit Buchsen, 16-polig  
+**1** Wannenstecker mit Buchse, 10-polig    
 **1** Flachbandkabel 16-polig, ca. 0,5m  
 **1** Flachbandkabel 10-polig, ca. 0,5m  
 **1** Kabel mit Abschirmung, 2-polig, 0,5m   
