@@ -13,5 +13,6 @@ und an die Communitiy für Verbesserungen und Fehlerkorrekturen:
 * **H. Peter Malzahn** für Fehlerkorrekturen im Wiki und im GitHub.
 * **David Feindel** für Fehlerkorrekturen  
 * **Reinhard Hund** für Fehlerkorrekturen  
+* **Die Issue-Community**  
 
 **Vielen Dank!**  
