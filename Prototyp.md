@@ -27,7 +27,7 @@ Da NOKO laufend den Ladestand überprüft, aber noch keine Batterie hat, ist es 
 * **A6** an **5V**  
 * **A7** an **5V**  
 
-Über den USB-Port wird NOKO mit Strom versorgt und sollte nach einigen Sekunden die Uhrzeit anzeigen. Nicht wundern, wenn die **Taster** träge reagieren. Ein vollständiger NOKO, insbesondere mit MP3-Modul, hat dieses Problem nicht mehr. Was NOKO nun im Einzelnen kann, wurde bereits in der [Anleitung](https://github.com/NikolaiRadke/NOKO/wiki/Anleitung) beschrieben.
+Über den USB-Port des Arduinos wird NOKO mit Strom versorgt und sollte nach einigen Sekunden die Uhrzeit anzeigen. Nicht wundern, wenn die **Taster** träge reagieren. Ein vollständiger NOKO, insbesondere mit MP3-Modul, hat dieses Problem nicht mehr. Was NOKO nun im Einzelnen kann, wurde bereits in der [Anleitung](https://github.com/NikolaiRadke/NOKO/wiki/Anleitung) beschrieben.
 
 ## Alle Module
 
