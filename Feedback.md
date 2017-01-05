@@ -7,6 +7,6 @@ Verfluchte Erwerbsarbeit lenkt wieder vom Wesentlichen ab.
 Berichten von Nutzern zufolge funktioniert alles, auch das Beschreiben des EEPROMs, problemlos mit IOS. Das habe ich auch irgendwie erwartet.  
 
 ###Knattern am MP3-Modul
-RX und TX waren vertauscht. Der Quelltext und das Wiki wurde am **05.01.2017** angepasst. Hardwareseitig sind keine Änderungen nötig.  
+Der Widerstand an D2 muss zu D3! Das Wiki wurde am **05.01.2017** angepasst. 
   
 [Danksagungen](Danke)  
