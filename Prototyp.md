@@ -44,7 +44,7 @@ Um die meisten Features zu nutzen, muss der Steckbrett-NOKO nun um Folgendes erg
 * 1 1 kOhm Widerstand
 * 1 4,7 kOhm Widerstand
 
-![Steckbrettnoko](http://www.nikolairadke.de/NOKO/noko_prototyp2.png)
+![Steckbrettnoko](http://www.nikolairadke.de/NOKO/noko_prototyp_2.png)
 
 ### LED
 
