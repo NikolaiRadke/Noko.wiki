@@ -43,7 +43,7 @@
   
 **1** TDA7053a DIP (kein Sockel!)  
 **1** MOSFET IRF5305  
-**1** Printrelais FRT5 DC5V
+**1** Printrelais FRT5 DC5V  
 **1** Poti 470k logarithmisch mit Schalter  
 **1** Elko 220µ  
 **7** Elkos 1µ   
