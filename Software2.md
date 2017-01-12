@@ -56,6 +56,15 @@ in das EEPROM geschrieben. Dabei sollten die RX- und TX-LED das Arduinos hektisc
 ``` write_Disk0 > COM1 ```
 schreiben lassen. Möglicherweise ist NOKO an einem anderen **USB-Port** verbunden. Das kann leicht unter ` Werkzeuge > Ports` herausgefunden werden. Ggf. muss also **COM1** durch **COM2** o.ä. ersetzt werden. Wird das Programm nun gestartet, sollten die RX- und TX-LED das Arduinos hektisch blinken. Nach einer kurzen Weile ist das Programm beendet und das EEPROM beschrieben.  
 
+**Windows 10:**  
+
+1. Zunächst muss die Baud-Rate eingestellt werden. Dazu muss für  
+**NOKO_EEPROM_Disk0** die **Zeile 65** und in
+**NOKO_Disk1** die **Zeile 17** auskommentiert werden.  
+
+2. Unter *Rechtsklick Start* -> *Gerätemanager* -> BlablabladrecksWindowsabgestürzt - folgt morgen.
+
+
 ###SD-Karte
 
 Das EEPROM ist jetzt vorbereitet. Die Hörspiele müssen sich im Verzeichnis **001** befinden und die Namen **112.mp3** bis maximal **207.mp3** tragen. Kopierreihenfolge beachten!
