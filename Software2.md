@@ -62,7 +62,9 @@ schreiben lassen. Möglicherweise ist NOKO an einem anderen **USB-Port** verbund
 **NOKO_EEPROM_Disk0** die **Zeile 65** und in
 **NOKO_Disk1** die **Zeile 17** auskommentiert werden.  
 
-2. Unter *Rechtsklick Start* -> *Gerätemanager* -> BlablabladrecksWindowsabgestürzt - folgt morgen.
+2. Hierfür werden Administrator-Rechte benötigt. *Rechtsklick Start* -> *Gerätemanager* -> *Anschlüsse* -> *USB Serial Port (COMX)* -> *Rechtsklick Eigenschaften* -> *Anschlusseinstellungen* -> *Bits pro Sekunde* auf **115200** stellen.
+
+3. Weitere Schritte wie oben beschrieben vornehmen.   
 
 
 ###SD-Karte
