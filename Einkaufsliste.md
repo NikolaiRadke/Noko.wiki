@@ -63,7 +63,7 @@ Gibt es auch zum [Runterladen](https://github.com/NikolaiRadke/NOKO/blob/master/
 **1** (Optional) Reißverschluss, 26cm, nicht teilbar  
 
 ###Weiteres
-**+** Schaltlitze in diversen Farben, 0,22mm², ggf. starres Kabel für feste Brücken
+**+** Schaltlitze in diversen Farben, 0,22mm², ggf. starres Kabel für feste Brücken  
 **1** Kabelschelle  
 **1** Netzteil, USB, 5V 1A  
 **13** M3 Senkkopf-Schrauben, diverse Längen  
