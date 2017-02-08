@@ -45,8 +45,8 @@ Gibt es auch zum [Runterladen](https://github.com/NikolaiRadke/NOKO/blob/master/
 **1** D 1N4001  
 **1** Flachbandkabel,16-polig, ca. 0,5m  
 **1** Flachbandkabel, 10-polig, ca. 0,5m  
-**2** Stiftbuchsen mit **3** Steckern, 16-polig  
-**1** Stiftbuchse mit **2** Steckern, 10-polig  
+**2** Wannenstecker mit Buchsen, 16-polig  
+**1** Wannenstecker mit Buchse, 10-polig  
 **1** Kabel mit Abschirmung, zweiadrig, ca. 0,5m  
 
 ###Hülle
