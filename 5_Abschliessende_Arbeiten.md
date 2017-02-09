@@ -27,6 +27,8 @@ Jetzt sollte auch das **Poti** verschraubt werden, das von nun an immer im Weg s
 ![Stecker S2](http://www.nikolairadke.de/NOKO/innenleben_aufgeklappt.png)  
 [Vergrößern](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_inside.png)  
 
+Wem das Flachbandkabel merkwürdig verdreht erscheint, kann gerne die Ausrichtung der Nasen anpassen. Bei mir war es dazu schon zu spät...  
+
 Zu guter Letzt können noch offene Stellen mit etwas **Silikon** abgedichtet werden. Nun kann das Gehäuse geschlossen werden. Vielleicht müssen noch Kondensatoren umgebogen oder Kabel hin- und hergeschoben werden. Hierbei ist leider auch etwas Mut gefragt...
 
 ###Und weiter
