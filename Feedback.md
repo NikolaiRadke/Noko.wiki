@@ -10,6 +10,6 @@ Berichten von Nutzern zufolge funktioniert alles, auch das Beschreiben des EEPRO
 Der Widerstand an D2 muss zu D3! Das Wiki wurde am **05.01.2017** angepasst. 
 
 ###EEPROMs beschreiben und Windows 10  
-Der COM-Port muss auf 115200 Baud gestellt werden. Zudem müssen die Sketche angepasst werden, das geht durch einfaches auskommentieren einer Zeile und wird im Textteil beschrieben.  
+Der COM-Port muss auf 115200 Baud gestellt werden. Zudem müssen die Sketche angepasst werden, das geht durch einfaches auskommentieren einer Zeile und wird im Textteil beschrieben. Wiki wurde angepasst.    
   
 [Danksagungen](Danke)  
