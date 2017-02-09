@@ -31,6 +31,7 @@ Die Elkos werden aufgrund fehlender geeigneter Symbole (und fauler Ausreden) als
 
 ![Layout unten](http://www.nikolairadke.de/NOKO/NOKO_layout_up_amp_wiki11.png)  
 [Vergrößern](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_layout_up_amp.png)   
+**Achtung:** Die Brücke am Stecker S1 ist falsch und führt zu einem Kurzschluss! Wird morgen korrigiert.  
 
 ###Nicht-abgeschirmte Leitungen
 
