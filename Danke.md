@@ -10,7 +10,7 @@ an alle Leute, die bei der Entwicklung mitgeholfen haben:
 
 und an die Communitiy für Verbesserungen und Fehlerkorrekturen:  
 
-* **H. Peter Malzahn** für Fehlerkorrekturen im Wiki und im GitHub.
+* **Hein-Peter Malzahn** für viele Fehlerkorrekturen im Wiki und im GitHub.
 * **David Feindel** für Fehlerkorrekturen.  
 * **Reinhard Hund** für Fehlerkorrekturen.  
 * **Ronny Roscher** für das Aufspüren eines lästigen Fehlers.
