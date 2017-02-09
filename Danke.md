@@ -4,7 +4,7 @@ an alle Leute, die bei der Entwicklung mitgeholfen haben:
 
 * **Mein Vater** für Verstärkerdesign, Konstruktionsdesign, viel Lötarbeit  und technischer Unterstützung.  
 * **Nora Lindner** für Näharbeit und Hüllenkonstruktion sowie Sprach- und Rechtschreibkorrekuren.  
-* **Carsten Caniglia** für NOKOs Stimme.  
+* **Carsten Caniglia** für NOKOs Stimme. Hier ist seine [Homepage](http://www.carstencaniglia.com).  
 * **Ian Berrell** für Übersetzungshilfen.   
 * **Helga Hanssen** vom Make-Magazin für vier Ausgaben mit NOKO. Die erste Ausgabe erscheint am 18.08.2016 :-)
 
