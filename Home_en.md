@@ -8,7 +8,7 @@ That's German an means "Hey you! Come over here!". That's the way NOKO greets pe
 At first sight everything looks terrible complicated - tons of components, files, things to get done - but basically everything is mostly easy, because the technical skills of his creaters are quite... limited.
 
 ###Prerequisites
-Building NOKO takes about 4-5 days, das Nähen der Hülle ca. 5 Stunden. Programmierkenntnisse sind nicht erforderlich, allerdings sollte Löterfahrung vorhanden sein, das ist die meiste Arbeit. Das Gehäuse sollte jeder schaffen. Für die Hülle sind Grundkenntnisse an der Nähmaschine und einfaches Sticken Voraussetzung. Ansonsten ist Geduld, wie bei den meisten DIY-Projekten, ein entscheidender Faktor. Finanziell sind die Kosten überschaubar. NOKO gibt sich schon mit **60€** Materialkosten zufrieden.  
+Building NOKO takes about **4-5 days**, sewing the cover estimated **5 hours**. Programmierkenntnisse sind nicht erforderlich, allerdings sollte Löterfahrung vorhanden sein, das ist die meiste Arbeit. Das Gehäuse sollte jeder schaffen. Für die Hülle sind Grundkenntnisse an der Nähmaschine und einfaches Sticken Voraussetzung. Ansonsten ist Geduld, wie bei den meisten DIY-Projekten, ein entscheidender Faktor. Finanziell sind die Kosten überschaubar. NOKO gibt sich schon mit **60€** Materialkosten zufrieden.  
 
 ###Über dieses Wiki
 In diesem Wiki soll Schritt für Schritt erklärt werden, wie jeder zu seinem (oder seiner?) persönlichen NOKO gelangt. 
