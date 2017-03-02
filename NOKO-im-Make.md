@@ -5,7 +5,7 @@ In vier Ausgaben erschien kurz nach Fertigstellung des Wikis - sofern es jemals 
 Viele NOKO-Fans sind so auf NOKO überhaupt erst aufmerksam geworden. Dabei sind einige, die bei der Fehlersuche in den Plänen beigetragen haben. Daher möchte ich an dieser Stelle die einzelnen Artikel kurz vorstellen. Aus verständlichen Gründen gibt es jedoch keine Shop-Links. Wer Interesse hat, kann sich gerne auf der Heise-Homepage umsehen.  
 
 ###(4/2016) Erschaffe ein Monster!  
-![Make 4/2016](http://www.nikolairadke.de/NOKO/noko_make1.jpg)![Make 4/2016](http://www.nikolairadke.de/NOKO/noko_make1.jpg)    
+![Make 4/2016](http://www.nikolairadke.de/NOKO/make1.jpg)![Make 4/2016](http://www.nikolairadke.de/NOKO/noko_make1.jpg)    
 * NOKO wird vorgestellt  
 * Optiboot
 * MP3-Modul
