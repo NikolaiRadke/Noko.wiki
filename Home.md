@@ -6,7 +6,7 @@ So oder ähnlich begrüßt NOKO Menschen um ihn herum. Schön, dass er wohl gera
 
 Auf den ersten Blick wirkt alles schrecklich kompliziert - so viele Bauteile, Dateien, Dinge zu tun - aber im Grunde ist alles recht einfach, was auch daran liegt, dass die technischen, handwerklichen und informatischen Fähigkeiten seines Schöpfers eher... begrenzt sind.
 
-###NOKO im Make Magazin
+###NOKO im Make-Magazin
 Vielleicht kennen einige Besucher ja NOKO von Messen oder aus dem Make Magazin des Heise-Verlages. Den hat NOKO mal besucht und es wurde daraus eine vierteilige Serie. Um NOKO zu bauen sind die Artikel nicht notwendig. In der Artikelreihe werden die einzelnen Bestandteile genauer betrachtet, sie ist also für Maker und Arduino-Fans allgemein interessant. Wer neugierig geworden ist, kann mehr über die Serie hier im Wiki erfahren: [Noko im Make-Magazin](NOKO-im-Make)  
 
 ###Voraussetzungen  
