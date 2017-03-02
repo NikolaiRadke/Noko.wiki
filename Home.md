@@ -49,4 +49,4 @@ Zunächst einmal empfehle ich, alle relevanten Teile auf einem Steckbrett zusamm
 [Mitmachen!](Mitmachen)  
 [Feedback](Feedback)  
 [Danke](Danke)  
-
+[NOKO im Make-Magazin](NOKO-im-Make)  
