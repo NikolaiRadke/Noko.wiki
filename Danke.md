@@ -16,4 +16,6 @@ und an die Communitiy für Verbesserungen und Fehlerkorrekturen:
 * **Ronny Roscher** für das Aufspüren eines lästigen Fehlers.
 * **Die Issue-Community**.  
 
+und natürlich an den Heise-Verlag, mit dem NOKO viele neue Freunde gefunden hat: [NOKO im Make-Magazin](Noko-im-Make)  
+
 **Vielen Dank!**  
