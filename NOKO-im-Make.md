@@ -10,7 +10,10 @@ NOKO wird vorgestellt mit MP3-Modul und Verstärker.
 
 ###(5/2016) Erschaffe ein Monster!  
 ![Make 4/2016](http://www.nikolairadke.de/NOKO/noko_make2.jpg)
-NOKO wird vorgestellt mit MP3-Modul und Verstärker.  
+* NOKO wird vorgestellt  
+* Optiboot
+* MP3-Modul
+* Verstärker  
 
 ###(6/2016) Erschaffe ein Monster!  
 ![Make 4/2016](http://www.nikolairadke.de/NOKO/noko_make3.jpg)
