@@ -13,6 +13,9 @@ NOKOs Bau nimmt etwa **4-5 Tage** in Anspruch, das Nähen der Hülle ca. 5 Stund
 In diesem Wiki soll Schritt für Schritt erklärt werden, wie jeder zu seinem (oder seiner?) persönlichen NOKO gelangt. 
 Zunächst einmal empfehle ich, alle relevanten Teile auf einem Steckbrett zusammenzusetzen und den Arduino zu programmieren. Das sollte, sofern alles vorhanden ist, etwa eine Stunde in Anspruch nehmen. So kann NOKO erst einmal ausführlich getestet und den eigenen Wünschen nach modifiziert werden.
 
+###NOKO im Make Magazin
+Vielleicht kennen einige Besucher ja NOKO von Messen oder aus dem Make Magazin des Heise-Verlages. Den hat NOKO mal besucht und es wurde daraus eine vierteilige Serie. Um NOKO zu bauen sind die Artikel nicht notwendig. In der der Reihe werden die einzelnen Bestandteile genauer betrachtet, sie ist also für Maker allgemein interessant. Wer neugierig geworden ist, kann mehr über die Serie hier im Wiki erfahren: [Noko im Make-Magazin](NOKO-im-Make)  
+
 ###Benötigte Software:
 * Linux oder Windows (Mac kann mangels Mac nicht getestet werden)  
 * Arduino IDE 1.6.6 - 1.8.1 (Empfohlen: 1.6.10 und höher) 
