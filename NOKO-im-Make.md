@@ -12,7 +12,7 @@ Viele NOKO-Fans sind so auf NOKO überhaupt erst aufmerksam geworden. Dabei sind
 * Verstärker   
 
 ###(5/2016) Interaktion mit einem Monster  
-![Make 5/2016](http://www.nikolairadke.de/NOKO/noko_make2.jpg)  
+![Make 5/2016](http://www.nikolairadke.de/NOKO/make2.jpg)![Make 5/2016](http://www.nikolairadke.de/NOKO/noko_make2.jpg)  
 * Display  
 * Echtzeituhr  
 * I2C  
@@ -20,14 +20,14 @@ Viele NOKO-Fans sind so auf NOKO überhaupt erst aufmerksam geworden. Dabei sind
 * ADC-Buttonverarbeitung  
 
 ###(6/2016) Da steckt noch mehr drin!  
-![Make 6/2016](http://www.nikolairadke.de/NOKO/noko_make3.jpg)  
+![Make 6/2016](http://www.nikolairadke.de/NOKO/make3.jpg)![Make 6/2016](http://www.nikolairadke.de/NOKO/noko_make3.jpg)  
 * Bedingte Kompilierung  
 * Radio  
 * internes EEPROM  
 * externe EEPROMs  
 
 ###(1/2017) Frankensteins Labor  
-![Make 1/2017](http://www.nikolairadke.de/NOKO/noko_make4.jpg)  
+![Make 1/2017](http://www.nikolairadke.de/NOKO/make4.jpg)![Make 1/2017](http://www.nikolairadke.de/NOKO/noko_make4.jpg)  
 * Stromversorgung  
 * Gehäuse  
 * Hülle  
