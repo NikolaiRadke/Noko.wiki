@@ -36,5 +36,5 @@ Viele NOKO-Fans sind so auf NOKO überhaupt erst aufmerksam geworden. Dabei sind
 ![Make ebook](http://www.nikolairadke.de/NOKO/noko_ebook.jpg)  
 Alle vier Ausgaben sind auch als Sparmenü erhältlich, bei Heise direkt oder in allen einschlägigen Onlinebuchhandlungen.  
 
-**Fotos: Heise-Verlag. Zuständige Redakteurin: Helga Hansen.** 
+*Fotos: Heise-Verlag. Zuständige Redakteurin: Helga Hansen.*
 
