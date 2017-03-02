@@ -6,3 +6,16 @@ Viele NOKO-Fans sind so auf NOKO überhaupt erst aufmerksam geworden. Dabei sind
 
 ###(4/2016) Erschaffe ein Monster!  
 ![Make 4/2016](http://www.nikolairadke.de/NOKO/noko_make1.jpg)
+NOKO wird vorgestellt mit MP3-Modul und Verstärker.  
+
+###(5/2016) Erschaffe ein Monster!  
+![Make 4/2016](http://www.nikolairadke.de/NOKO/noko_make2.jpg)
+NOKO wird vorgestellt mit MP3-Modul und Verstärker.  
+
+###(6/2016) Erschaffe ein Monster!  
+![Make 4/2016](http://www.nikolairadke.de/NOKO/noko_make3.jpg)
+NOKO wird vorgestellt mit MP3-Modul und Verstärker.  
+
+###(5/2016) Erschaffe ein Monster!  
+![Make 1/2017](http://www.nikolairadke.de/NOKO/noko_make4.jpg)
+NOKO wird vorgestellt mit MP3-Modul und Verstärker.  
