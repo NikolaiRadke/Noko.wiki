@@ -1,3 +1,8 @@
 #NOKO im Make-Magazin
 
-Juhuu
+In vier Ausgaben erschien kurz nach Fertigstellung des Wikis - sofern es jemals ganz fertig wird - eine Artikelreihe zu NOKO. im Gegensatz zum Wiki wird dort näher auf die Module, deren Programmierung und Details eingegangen. Zum Bau eines NOKOs ist sie also nicht notwendig. Zielgruppe sind Bastler und Maker, die Interesse an Mikrocontrollern und deren Programmierung haben, sich fragen, wie ein MP3-Modul angesteuert werden kann oder wie EEPROMs beschrieben werden können.  
+
+Viele NOKO-Fans sind so auf NOKO überhaupt erst aufmerksam geworden. Dabei sind einige, die bei der Fehlersuche in den Plänen beigetragen haben. Daher möchte ich an dieser Stelle die einzelnen Artikel kurz vorstellen. Aus verständlichen Gründen gibt es jedoch keine Shop-Links. Wer Interesse hat, kann sich gerne auf der Heise-Homepage umsehen.  
+
+###(4/2016) Erschaffe ein Monster!  
+![Make 4/2016](http://www.nikolairadke.de/NOKO/.noko_make1.jpg)
