@@ -1,24 +1,34 @@
 #NOKO im Make-Magazin
 
-In vier Ausgaben erschien kurz nach Fertigstellung des Wikis - sofern es jemals ganz fertig wird - eine Artikelreihe zu NOKO. im Gegensatz zum Wiki wird dort näher auf die Module, deren Programmierung und Details eingegangen. Zum Bau eines NOKOs ist sie also nicht notwendig. Zielgruppe sind Bastler und Maker, die Interesse an Mikrocontrollern und deren Programmierung haben, sich fragen, wie ein MP3-Modul angesteuert werden kann oder wie EEPROMs beschrieben werden können.  
+In vier Ausgaben erschien kurz nach Fertigstellung des Wikis - sofern es jemals ganz fertig wird - eine Artikelreihe zu NOKO. im Gegensatz zum Wiki wird dort näher auf die Module, deren Programmierung mit Beispielsketchen und Details eingegangen. Zum Bau eines NOKOs ist sie also nicht notwendig. Zielgruppe sind Bastler und Maker, die Interesse an Mikrocontrollern und deren Programmierung haben, sich fragen, wie ein MP3-Modul angesteuert werden kann oder wie EEPROMs beschrieben werden können.  
 
 Viele NOKO-Fans sind so auf NOKO überhaupt erst aufmerksam geworden. Dabei sind einige, die bei der Fehlersuche in den Plänen beigetragen haben. Daher möchte ich an dieser Stelle die einzelnen Artikel kurz vorstellen. Aus verständlichen Gründen gibt es jedoch keine Shop-Links. Wer Interesse hat, kann sich gerne auf der Heise-Homepage umsehen.  
 
 ###(4/2016) Erschaffe ein Monster!  
-![Make 4/2016](http://www.nikolairadke.de/NOKO/noko_make1.jpg)
-NOKO wird vorgestellt mit MP3-Modul und Verstärker.  
-
-###(5/2016) Erschaffe ein Monster!  
-![Make 4/2016](http://www.nikolairadke.de/NOKO/noko_make2.jpg)
+![Make 4/2016](http://www.nikolairadke.de/NOKO/noko_make1.jpg)  
 * NOKO wird vorgestellt  
 * Optiboot
 * MP3-Modul
-* Verstärker  
+* Verstärker   
 
-###(6/2016) Erschaffe ein Monster!  
-![Make 4/2016](http://www.nikolairadke.de/NOKO/noko_make3.jpg)
-NOKO wird vorgestellt mit MP3-Modul und Verstärker.  
+###(5/2016) Interaktion mit einem Monster  
+![Make 5/2016](http://www.nikolairadke.de/NOKO/noko_make2.jpg)  
+* Display  
+* Echtzeituhr  
+* I2C  
+* Ultraschallsensor  
+* ADC-Buttonverarbeitung  
 
-###(5/2016) Erschaffe ein Monster!  
-![Make 1/2017](http://www.nikolairadke.de/NOKO/noko_make4.jpg)
-NOKO wird vorgestellt mit MP3-Modul und Verstärker.  
+###(6/2016) Da steckt noch mehr drin!  
+![Make 6/2016](http://www.nikolairadke.de/NOKO/noko_make3.jpg)  
+* Bedingte Kompilierung  
+* Radio  
+* internes EEPROM  
+* externe EEPROMs  
+
+###(1/2017) Frankensteins Labor  
+![Make 1/2017](http://www.nikolairadke.de/NOKO/noko_make4.jpg)  
+* Stromversorgung  
+* Gehäuse  
+* Hülle  
+
