@@ -27,6 +27,6 @@
 [Fertig](Fertig)  
 [Mitmachen!](Mitmachen)  
 [Feedback](Feedback)   
-[NOKO im Make-Magazin](NOKO-im-Make)  
 [Danke](Danke)  
+[NOKO im Make-Magazin](NOKO-im-Make)  
 
