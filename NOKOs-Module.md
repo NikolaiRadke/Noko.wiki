@@ -22,7 +22,7 @@ Für dieses Wiki gilt: **Es sind keine Programmierkenntnisse nötig**. Die Kompi
 
 Das Display dient der Bedienung, als Uhr und auch als Lichtquelle. Verwendet wird ein 20x4-zeiliges LC-Display mit einem Adapter zur seriellen Kommunikation über den I2C-Bus. Diese Displays sind bereits ab **6,50€** mit aufgelötetem Adapter in den Farben Schwarz auf Gelb, Blau auf Weiß und seltener Schwarz auf Weiß zu haben. 
 
-Zur Programmierung verwende ich die Library von [F. Malpartida](https://bitbucket.org/fmalpartida/new-liquidcrystal/wiki/Home).  
+Zur Programmierung verwende ich die Library von [Francisco. Malpartida](https://bitbucket.org/fmalpartida/new-liquidcrystal/wiki/Home).  
 
 **Achtung:** Die in NOKO.ino verwendete I2C-Adresse lautet *0x27*, manche Displays haben jedoch *0x3F*. Das muss entsprechend angepasst werden. Unbekannte Adressen angeschlossener I2C-Geräte können mithilfe des [I2C-Scanners](https://github.com/NikolaiRadke/NOKO/tree/master/src/I2C_Scanner) ermittelt werden.    
 
