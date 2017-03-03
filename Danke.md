@@ -18,13 +18,13 @@ Und an die Communitiy für Verbesserungen und Fehlerkorrekturen:
 
 Verwendete Ressourcen:
 
-- **Display library** - [Francisco. Malpartida](https://bitbucket.org/fmalpartida/new-liquidcrystal/wiki/Home)  
-- **RTC library** - [Wagner Sartori Junior](https://github.com/trunet/DS3231RTC)   
-- **JQ6500 library** - [James Sleeman](https://github.com/sleemanj/JQ6500_Serial)  
-- **Si4703 library** - [Gary Bell](https://github.com/whiteneon/Si4703_FMRadio)     
-- **NewTone library** - [Tim Eckel](https://bitbucket.org/teckel12/arduino-new-tone/wiki/Home)  
-- **Time library** - [Michael Margolis](https://github.com/michaelmargolis/arduino_time/tree/master/Time)  
-- **Clock font** - [Ishan Karve](http://karve.in/?p=59)
+- **Display Library** - [Francisco. Malpartida](https://bitbucket.org/fmalpartida/new-liquidcrystal/wiki/Home)  
+- **RTC Library** - [Wagner Sartori Junior](https://github.com/trunet/DS3231RTC)   
+- **JQ6500 Library** - [James Sleeman](https://github.com/sleemanj/JQ6500_Serial)  
+- **Si4703 Library** - [Gary Bell](https://github.com/whiteneon/Si4703_FMRadio)     
+- **NewTone Library** - [Tim Eckel](https://bitbucket.org/teckel12/arduino-new-tone/wiki/Home)  
+- **Time Library** - [Michael Margolis](https://github.com/michaelmargolis/arduino_time/tree/master/Time)  
+- **Clock Font** - [Ishan Karve](http://karve.in/?p=59)
 
 Zum Schluss natürlich an den Heise-Verlag für die vierteilige Artikelreihe, mit der NOKO viele neue Freunde gefunden hat: [NOKO im Make-Magazin](Noko-im-Make)  
 
