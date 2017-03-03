@@ -34,7 +34,7 @@ Gibt es auch zum [Runterladen](https://github.com/NikolaiRadke/NOKO/blob/master/
 **2** Elko 220μ  
 **5** Elko 100μ  
 **7** Elko 1μ  
-**3** C0,47μ  
+**3** C 0,47μ  
 **2** C 0,1μ  
 **1** R 100k  
 **2** R 10k  
