@@ -1,9 +1,9 @@
-#Optiboot auf dem Nano 
+# Optiboot auf dem Nano 
 
-##IDE 1.6.10
-Mit erscheinen der neuen Version am 27. Juli 2016 wurde LTO (Link Time Optimization) wieder in die IDE integriert. Sketche sind somit deutlich kleiner. Wer also 1.6.10 zusammen mit AVR Core 1.6.12 (zur Zeit vorinstalliet) verwendet, kann diesen Schritt überspringen. Allerdings ist Optiboot immer empfehlenswert, da es noch andere Vorteile mit sich bringt.
+## IDE 1.6.10 und neuer  
+Mit erscheinen der neuen Version am 27. Juli 2016 wurde LTO (Link Time Optimization) wieder in die IDE integriert. Sketche sind somit deutlich kleiner. Wer also die IDE ab1.6.10 zusammen mit AVR Core 1.6.12 oder höher verwendet, kann diesen Schritt überspringen. Allerdings ist Optiboot immer empfehlenswert, da es noch andere Vorteile mit sich bringt.
 
-##IDE 1.6.6 bis 1.6.9
+## IDE 1.6.6 bis 1.6.9
 Unter Linux kann der Nano direkt verwendet werden. Unter Windows geht das leider nicht, da in der Windowsversion der Arduino IDE nicht das Link Time Optimization-Plugin enthalten ist, das die kompilierte Sketchgröße erheblich verkleinert. Daher passt NOKO nicht in den Flashspeicher. Aus diesem Grund benötigt der Nano einen neuen platzsparenden Bootloader **Optiboot** von Bill Westfield. Optiboot ist mittlerweile auf allen Arduino UNOs vorinstalliert. Qualität setzt dich durch...  
 
 Wird auf das **Radio** verzichtet, ist Optiboot nicht nötig. Aber das wird natürlich nicht empfohlen.  
@@ -12,7 +12,7 @@ Generell und plattformunabhängig empfehle ich bei jeder Verwendung des Nanos, d
   
 Unter Windows ist noch zu beachten, dass viele Nanos der 2,50€-Klasse nicht mit einem FTDI-Chip, sondern einem CH340 bestückt sind. Windows benötigt hierfür Treiber, die [hier](http://www.arduined.eu/files/CH341SER.zip) erhältlich sind.
 
-###Bootloader brennen
+### Bootloader brennen
 
 Um Optiboot auf den Nano zu bringen, benötigt man einige Dinge: Neben dem Nano noch einen weiteren Arduino, in meinem Falle ist es ein **Arduino UNO**, 6 Verbindungskabel und, sofern der zweite Arduino ein UNO ist, einen **10µF-Elko**.  
 
