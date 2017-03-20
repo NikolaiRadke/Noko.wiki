@@ -1,6 +1,6 @@
-#Bauanleitung Technik
+# Bauanleitung Technik
 
-##Teil 4: Hauptplatine  
+## Teil 4: Hauptplatine  
 
 Auf dieser Platine ist das Herzstück NOKOs, der **Arduino Nano**, untergebracht. 
 
@@ -17,7 +17,7 @@ Des weiteren sind einige **Siebkondensatoren** auf der Hauptplatine untergebrach
 Fertig gelötet und verdrahtet sollte die Platine ungefähr so aussehen:  
 ![NOKO Hauptplatine](http://www.nikolairadke.de/NOKO/untere_platine.png)  
 
-###Vorbereitung  
+### Vorbereitung  
 
 NOKOs Hauptplatine wird aus einer Lochstreifenplatine geschnitten und misst **144x100mm**, mit **55x39 Pins**. Von der Bestückungsseite aus gesehen links unten muss zudem eine **49x20mm** große Aussparung gesägt werden, was **15x8 Pins** entspricht. An diese Stelle kommt später das Poti. Nun folgen noch die vier Löcher für **vier lange M3-Schrauben**. Siehe Grafik etwas weiter unten.
 
@@ -37,15 +37,15 @@ sowie
 ![Layout oben](http://www.nikolairadke.de/NOKO/NOKO_layout_up_wiki11.png)  
 [Vergrößern](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_layout_up.png)   
 
-###Step-up-Modul einstellen  
+### Step-up-Modul einstellen  
 Vor dem Einbau ist es wichtig, am Modul die Spannung auf **6,5V** einzustellen. Dazu schließt man die **Batterie** an und verstellt am kleinen *blauen Poti* die Spannung, bis das Multimeter den gewünschten Wert anzeigt.  
 **Hinweis:** Das Modul lässt sich scheinbar nur im hinteren Einstellungsbereich des Potis tatsächlich einstellen. Hier ist also Fingerspitzengefühl gefragt. Ein kleiner Tropfen **Nagellack** auf der Stellschraube verhindert ein versehentliches Nachstellen.    
 
-###Radio tuning
+### Radio tuning
 Wird das Radio verwendet, so kann es für einen besseren Empfang mit einer **externen Antenne** vorbereitet werden.
 Hierzu muss eine Unterbrechung zwischen **C5** und **L1** gemacht werden:
 ![Si4704 tuning](http://www.nikolairadke.de/NOKO/si4703_mod.png)  
 Nach der Unterbrechung für die Antenne wird der Empfang mit Kopfhörern nicht mehr funktionieren, die Kopfhörer haben keine Masse mehr.  
 
-###Und weiter  
+### Und weiter  
 Nun kann mit der Bestückung begonnen werden. Das passiert gleichzeitig mit dem Legen der Spannungsleitungen in [Teil 4.1: Stromversorgung](4_1_Stromversorgung).  
