@@ -67,11 +67,11 @@ schreiben lassen. Möglicherweise ist NOKO an einem anderen **USB-Port** verbund
 3. Weitere Schritte wie oben beschrieben vornehmen.   
 
 
-###SD-Karte
+### SD-Karte
 
 Das EEPROM ist jetzt vorbereitet. Die Hörspiele müssen sich im Verzeichnis **001** befinden und die Namen **112.mp3** bis maximal **207.mp3** tragen. Kopierreihenfolge beachten!
 
-###NOKO.ino
+### NOKO.ino
 Zuletzt wird die eigentliche Software angepasst. Wurden die Hörspiele zuvor in der Zeile
 ``` #define def_stories 1         // Stories on SD card? ```  
 mit ` // ` auskommentiert, müssen diese Schrägstriche nun wieder entfernt werden.
@@ -111,12 +111,12 @@ Um die Texte auf das EEPROM zu brennen, wird analog zu den Hörspielen vorgegang
 ` ./write_Disk1 > ttyUSB0` bzw. `write_Disk1 > COM1`.  
 Das Brennen dauert ca. 20 Minuten. Geduld. EEPROMs sind langsam.  
 
-###NOKO.ino
+### NOKO.ino
 Auch hier wird die eigentliche Software angepasst. Wurde das EEPROM zuvor in der Zeile  
 ``` #define def_external_eeprom 1 // Using external EEPROM? ```  
 mit ` // ` auskommentiert, müssen diese Schrägstriche nun wieder entfernt werden.
 
-##Die Software ist fertig
+## Die Software ist fertig
 Nun kann *NOKO.ino* auf den Arduino aufgespielt werden. Der Bau kann beginnen! 
 Weiter geht es mit der [Bauanleitung](NOKO_Technik).
 
