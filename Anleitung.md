@@ -1,4 +1,4 @@
-#Anleitung
+# Anleitung
 Die Bedienung ist kinderleicht. Dennoch bleiben manchmal Fragen offen. Daher gibt es zu NOKO eine 19-seitige, illustrierte Anleitung [NOKO_deutsch.pdf](https://github.com/NikolaiRadke/NOKO/blob/master/manual/NOKO_deutsch.pdf) im PDF-Format. Dazu gibt es noch eine Datei [Box.pdf](https://github.com/NikolaiRadke/NOKO/blob/master/manual/Box.pdf), zum attraktiven Bekleben einer Geschenkschachtel, falls NOKO mal seinen Besitzer wechseln sollte. Sie liegen im Ordner 
 
 [NOKO/manual/](https://github.com/NikolaiRadke/NOKO/tree/master/manual)
