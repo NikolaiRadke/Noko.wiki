@@ -1,4 +1,4 @@
-#Bauanleitung Prototyp
+# Bauanleitung Prototyp
 
 Um überhaupt erst einmal ein sichtbares Ergebnis zu bekommen, ist es sinnvoll, NOKO nach und nach auf einem Steckbrett zusammenzustellen. Mutige könnten diesen Schritt natürlich gerne überspringen.
 
@@ -75,7 +75,7 @@ Auch der Sensor ist einfach anzuschließen:
 * **Echo** an **D12**  
 * **VCC** an **5V**
 
-###EEPROM (Optional)
+### EEPROM (Optional)
 
 Das 24LC256-EEPROM wird auch über den I2C-Bus angesteuert. Pin 1-3 legen die Adresse fest, daher müssen alle Pins belegt werden. Pin 7 legt fest, ob das EEPROM schreibgeschützt sein soll. Nein. Also GND.
 * **Pin 1, 2, 3, 4** an **GND**
