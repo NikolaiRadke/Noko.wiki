@@ -1,6 +1,6 @@
-#Bauanleitung Technik
+# Bauanleitung Technik
 
-##Teil 2: Obere Platine
+## Teil 2: Obere Platine
 
 Diese Platine beherbergt, mit Ausnahme des Potis, die Benutzerschnittstellen sowie einige aus Platzgründen ausgelagerte Komponenten, als da wären die **Echtzeituhr** und das optionale **EEPROM**. 
 
@@ -9,7 +9,7 @@ Als Schnittstellen sind dort der **Ultraschallsensor**, die **(Taster-)LED**, da
 Eingebaut soll das Ganze einmal ungefähr so aussehen:  
 ![Obere Platine](http://www.nikolairadke.de/NOKO/obere_platine.png)  
 
-###Vorbereitung  
+### Vorbereitung  
 
 Die **70x56mm** große Platine mit **26x20** Pinlöchern wird aus einer Streifenplatine gesägt. Dann werden die Löcher für **M3-Schrauben** zur Befestigung am Deckel und die kreisrunden Aussparungen für den **Ultraschallsensor**, analog zum Gehäuse ca. 17mm Durchmesser, gebohrt. Damit der Sensor richtig passt, braucht die Platine noch eine weitere Aussparung für den Quarz, die am besten mit einem Multitool gefräst wird.  
 
@@ -20,7 +20,7 @@ Bevor die Bestückung beginnen kann, müssen nun noch die **Unterbrechungen** mi
 ![Obere Platine](http://www.nikolairadke.de/NOKO/NOKO_layout_small_wiki.png)  
 [Vergrößern](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_layout_small.png)  
 
-###Bestückung der Platine
+### Bestückung der Platine
 
 Diese Platine wurde zuerst entworfen, das Layout ist sukzessive entstanden und daher etwas... eigenwillig. Aber es funktioniert. Bessere Entwürfe sind jederzeit willkommen!
 
@@ -36,7 +36,7 @@ Das IC wird auf die Platine gesteckt und muss mit jedem Bein verlötet werden. D
 * **Wannensteckerbuchse S1**  
 Hier werden ebenfalls alle Pins mit der Platine verlötet.  
 
-###Beschaltung
+### Beschaltung
 
 Als nächstes folgt die eigentliche Verlötung der Komponenten untereinander, wie auf den folgenden Grafiken vorgesehen:
 
