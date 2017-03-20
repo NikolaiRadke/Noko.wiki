@@ -1,4 +1,4 @@
-#NOKOs Software 1
+# NOKOs Software 1
 
 Um NOKO auf den ersten Start vorzubereiten, muss der Arduino natürlich mit der Software versehen werden. Darüber hinaus benötigt NOKO einige Voreinstellungen, die im EEPROM des Nano gespeichert werden. Außerdem können einige Compiliereinstellungen vorgenommen werden, um den Sketch klein zu halten. Für kommende Versionen mit noch mehr erstaunlichen Features!
 
@@ -72,7 +72,7 @@ Zum Schluss den Sketch auf den Arduino laden. Dabei beachten, dass unter *Board*
   
 Die Voreinstellungen werden nun in das EEPROM geschrieben. Neugierige können über den seriellen Monitor zusehen. Nach einigen Sekunden ist der Vorgang abgeschlossen.
 
-##NOKO.ino
+## NOKO.ino
 
 Nun wird der eigentliche Sketch fällig. Auch hier müssen einige kleine Anpassungen vorgenommen werden.
 
@@ -85,8 +85,8 @@ Nun wird der eigentliche Sketch fällig. Auch hier müssen einige kleine Anpassu
 ```  
 Nun kann der Sketch auf den Arduino geladen und ein Prototyp gebaut werden. Wie das geht, wird im [nächsten Kapitel](Prototyp) beschrieben.
 
-###Was bedeutet uint8_t requestFrom(uint8_t, uint8_t);?
+### Was bedeutet uint8_t requestFrom(uint8_t, uint8_t);?
 Beim Kompilieren gibt die IDE eine **Warnungmeldung** aus. Das ist nicht weiter schlimm und bedeutet lediglich, dass diese Funktion eigentlich eine Integer-Variable als Parameter benötigt, von mir aber nur ein Byte bekommt. So spare ich etwas Flash-Speicher. Funktioniert trotzdem.  
 
-###Probleme beim Kompilieren von NOKO.ino?
+### Probleme beim Kompilieren von NOKO.ino?
 Kein Problem! Unter [howto_compile/precompiled](https://github.com/NikolaiRadke/NOKO/tree/master/howto_compile/precompiled) sind sämtliche Varianten auf Deutsch und Englisch bereits vorkompiliert und können direkt mit **AVRDude** auf den Arduino gespielt werden. Eine Anleitung dazu steht unter [howto_compile](https://github.com/NikolaiRadke/NOKO/tree/master/howto_compile) und folgt auf Deutsch demnächst an dieser Stelle.
