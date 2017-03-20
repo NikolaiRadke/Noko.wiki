@@ -1,6 +1,6 @@
-#Bauanleitung Technik
+# Bauanleitung Technik
 
-##Teil 4.3: Verstärker  
+## Teil 4.3: Verstärker  
 
 Etwas aufwändiger wird der Verstärker, da es für NOKO ja keine geeignete Modul-Lösung auf dem Markt gibt - oder mit Blick in eine schöne Zukunft: gab. Zum Glück kommt der **TDA7053a** mit nur wenig Komponenten aus. Ein Blick auf die [Schaltung](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_Amp.png) zeigt, dass der Verstärker über das **MOSFET** ein- und ausgeschaltet wird, um Strom zu sparen und völlige Geräuschfreiheit im Ruhezustand zu sichern.  
 
@@ -16,14 +16,14 @@ So kann NOKO gleichzeitig Radio spielen, sich dabei über unsachgemäße Bedienu
 
 Die Kanäle der Module werden vor dem **Relais** über **1µ Koppelkondensatoren** summiert (bzw. **0,1µ und R2,7k** für den Piepton), bevor sie hinter den Relaisausgängen über weitere **0,47µ Kondensatoren** in den Verstärkereingang gehen. Die **Ausgänge** des Verstärkers werden dann über **Stecker S1** nach oben zu den **Lautsprechern** geführt. Die **Lautstärkeregelung** erfolgt über das **Poti**. Die **Zuleitungen** von MP3, Radio und AUX erfolgen über **abgeschirmte Leitungen**. Über die Erregerspule des **Relais** kommt noch eine sog. Freilaufdiode in Sperrichtung, um Spannungsspitzen in umgekehrter Richtung zu verhindern. (Hinweis: Das nicht mehr lieferbare ST3 002 H5W hatte diese Diode integriert im Gehäuse.)  
 
-###Passive Elemente
+### Passive Elemente
 
 * **6** 1µ Elkos  
 * **2** 0,47µ Kondensatoren
 * **1** 0,1µ Kondensator
 * **1** 2,7k Widerstand  
 
-###Aktive Elemente
+### Aktive Elemente
 
 * **1** 1N4001 Diode  
 
@@ -32,7 +32,7 @@ Die Elkos werden aufgrund fehlender geeigneter Symbole (und fauler Ausreden) als
 ![Layout unten](http://www.nikolairadke.de/NOKO/NOKO_layout_up_amp_wiki12.png)  
 [Vergrößern](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_layout_up_amp.png)     
 
-###Nicht-abgeschirmte Leitungen
+### Nicht-abgeschirmte Leitungen
 
 * **Arduino** 
 **D6** liegt am **Gate** des **MOSFET**, um die Stromzufuhr mit 6,5V zum Verstärker zu schalten, wobei LOW=EIN und HIGH=AUS bedeuten. **D7** schaltet das Relais. **D11** liefert die Pieptöne.  
@@ -43,7 +43,7 @@ Eine Leitung nach S2, die über eine weitere Leitung in den Verstärker führt, 
 * **Stecker S1**  
 Hier werden die Ausgänge **L+, L-, R+ und R-** über S1 nach oben zu den Lautsprechern geführt.  
 
-###Abgeschirmte Leitungen
+### Abgeschirmte Leitungen
 
 Die Abschirmung wird an einer Seite an ein jeweils möglichst nahe liegendes **GND** gelegt.
 
@@ -63,6 +63,6 @@ Damit wäre die Hauptplatine soweit fertig. Auch **Stecker S1** ist somit vollst
 
 Nach einem weiteren **Prüf- und Messmarathon** kann NOKO nun eingeschaltet werden. Er sollte sich mit zwei Tönen melden. Ist der Ultraschallsensor nahe genug vor seinem Erbauer, wird sich NOKO auch sprachlich melden. Ansonsten einfach seine Nase gedrückt halten. Wie NOKO nun ausführlich auf Radio, Hörspiele und MP3s getestet werden kann, wird in der [Anleitung](https://github.com/NikolaiRadke/NOKO/wiki/Anleitung) beschrieben.  
 
-###Und weiter
+### Und weiter
 Fast geschafft. Nun noch einige Handgriffe in [Teil 5: Abschließende Arbeiten](5_Abschliessende_Arbeiten) und NOKOs Innenleben ist fertig! Wer es bis hier geschafft hat ohne ein einziges Mal zu fluchen, bekommt eine **Tafel Schokolade**. Kein Witz.  
 
