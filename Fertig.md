@@ -1,15 +1,15 @@
-#Fertig
+# Fertig
 
 **Endlich.** Viel Arbeit, aber beim Anblick dieses frechen Kerls war es das bestimmt wert!
 ![NOKO ist fertig](http://www.nikolairadke.de/NOKO/noko_fertig8.png)  
 
  Jetzt sind es nur noch wenige kleine Schritte.
 
-###Hülle
+### Hülle
 
 An NOKOs Äußerem fehlt nur noch der **Potiknopf**. Anschrauben. Da kann man wirklich nicht viel falsch machen.
 
-###Programmierung
+### Programmierung
 
 Zunächst muss NOKO an den USB-Anschluss des Computers angeschlossen werden. NOKO sollte danach einen **Reset** ausführen. Nun kann eine neue Software aufgespielt werden. Nach dem Upload führt NOKO wieder einen Reset durch. Sollte er nichts sagen, so muss er aus- und wieder angeschaltet werden. 
 
@@ -29,7 +29,7 @@ Da über dem **Ultraschallsensor** jetzt Stramin und Fleece liegen, muss die Rea
 
 * Auch die **Lautstärke** von **Radio** und **MP3-Modul** kann noch angepasst werden, wenn z.B. die Differenzen zu hoch sind.  
 
-###Neue MP3s
+### Neue MP3s
 Wer auf microSD-Karte zugreifen will, muss...
 
 **1.** NOKO zunächst **ausschalten** und dann mit dem Computer verbinden.  
@@ -42,11 +42,11 @@ Wer auf microSD-Karte zugreifen will, muss...
 
 Die neuen Dateien sollten nun bei `Eigenes hören` auftauchen. Nicht vergessen: NOKO kennt nur achtstellige Dateinamen. Es reicht, wenn Monster nur bis acht zählen können.  
 
-###Noch was?
+### Noch was?
 
 Ja! Als Teil der NOKO-Familie bitte ein **Foto** von ihm machen und an folgende Emailadresse schicken:
 [kontakt@nikolairadke.de](mailto:kontakt@nikolairadke.de).  
 
-###Und weiter... immer noch?
+### Und weiter... immer noch?
 
 Wer seine Erfahrungen beim Bau teilen möchte, kann das sehr gerne tun. Mehr dazu im folgenden Kapitel [Mitmachen!](Mitmachen)  
