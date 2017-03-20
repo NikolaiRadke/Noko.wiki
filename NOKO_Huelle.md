@@ -1,10 +1,10 @@
-#Bauanleitung Monster  
+# Bauanleitung Monster  
 
 Die Anregung für NOKOs mächtigen Körperbau enstammt dem Free Tutorial *Monster Ninni* von [REVOLUZZZA](http://blog.revoluzzza.com/2009/02/25/tutorial-hopw-to-sew-a-revoluzzzionary-monster-wie-man-ein-revoluzzzionares-monster-naht/). Natürlich ist jede andere Form denkbar, sechs Beine, Geweih oder ein Plumssack mit Augen - alles ist möglich, alles ist NOKO. Viel Spaß beim Kreativsein.  
 
 **Zeitaufwand:** 5 Stunden.  
 
-###Arbeitsschritte
+### Arbeitsschritte
 
 **1.** NOKOs Gehäuse mit **Klebeband** sicher verschließen.  
 
@@ -40,7 +40,7 @@ Mutige, die ganz sicher sind, NOKO nicht mehr öffnen zu müssen, können diesen
 
 **14.** Noch einmal mit Füllwatte nachmodellieren, denn NOKO wird jetzt geschlossen und eingeschaltet.  
 
-###Und fertig!    
+### Und fertig!    
 
 Naja. Fast.  
 Ein paar kleine Schritte sind noch zu erledigen, und zwar im letzten Kapitel mit dem bedeutungsvollen Namen [Fertig!](Fertig). Dort gibt es auch ein Foto vom NOKO aus diesem Wiki.  
