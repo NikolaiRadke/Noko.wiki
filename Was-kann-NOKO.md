@@ -24,7 +24,7 @@ Fremde Botschaften von der Erde oder aus dem All sind für NOKO kein Problem. So
 
 Langeweile? NOKO kennt Hörspiele und kann viele Lieder in seinem Speicher ablegen, da ist für jeden etwas dabei. Es reicht jedenfalls für viele, viele Stunden. Und wird auch das langweilig: Mit Hilfe des AUX-Anschlusses gibt NOKO auch gerne andere Geräte wieder. Laut, wenn es sein soll.
 
-##NOKO zum Anfassen
+## NOKO zum Anfassen
 NOKO hat neben seinem weichen Fell auch ein paar Dinge, um mit seinen Mitmenschen und Mitmonstern zu kommunizieren.
 
 **Leuchtnase**
@@ -57,8 +57,8 @@ Monster müssen Krach machen! Oder Geschichten erzählen. Das geht am besten mit
 
 Hier kann NOKO aufgeladen werden, zudem kann er dort eine neue Firmware bekommen, um ihm seine Fehlerchen auszutreiben und man kann neue MP3-Dateien aufspielen. Mit dem AUX-Anschluss kann NOKO wiedergeben, was auch immer an eine 3,5mm-Klinke passt. Da kann kein Handylautsprecher oder IPott mithalten! 
 
-###Anleitung
+### Anleitung
 Wie man NOKO im einzelnen bedient, wird in der [Anleitung](Anleitung) beschrieben. Die liegt als PDF vor.
 
-###Weiter geht's
+### Weiter geht's
 Dieses Wiki soll jedoch keine Funktionsbeschreibung sein - dafür gibt es ja die Anleitung - hier soll beschrieben werden, wie jeder NOKO selber bauen kann. Daher geht es an dieser Stelle weiter mit der Beschreibung der verwendeten [Module](NOKOs-Module).
