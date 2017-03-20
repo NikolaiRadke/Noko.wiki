@@ -1,6 +1,6 @@
-#Bauanleitung Technik
+# Bauanleitung Technik
 
-##Teil 4.2: Datenleitungen  
+## Teil 4.2: Datenleitungen  
 
 Nun wird die eigentliche Kommunikation mit den Modulen hergestellt und die Geräte, bis auf den Verstärker, verknüpft.
 
@@ -19,7 +19,7 @@ Nun wird die eigentliche Kommunikation mit den Modulen hergestellt und die Gerä
 * **Radio**  
 Die Busverbindungen **SDA** und **SCL** werden, wie zuvor die Stromverbindung, aus Platzgründen am hinteren Teil der Platine angeschlossen. Zudem braucht das Radio noch eine Verbindung von **D5** zu **RST**.  
 
-###Ein kleiner schöner Test
+### Ein kleiner schöner Test
 Jetzt noch alles **nachmessen**, nochmal **nachmessen** und wieder **prüfen**. Dann **S1** und **S2** mit der Platine verbinden und NOKO ist bereit für den ersten richtigen Test. Wird er nun am Poti eingeschaltet, sollte das **Display** die Uhrzeit samt Batteriespannung in % anzeigen. 
 
 Eine gute Gelegenheit, die **vier Taster** zu testen und durch die Menüs zu gehen. Dort kann auch gleich die **LED** ausprobiert werden.
@@ -32,7 +32,7 @@ x10x27x50x57x68
 ```
 Stimmt diese Zeichenkette mit der Anzeige überein, so wurden alle I2C-Geräte gefunden und sollten funktionieren.  
 
-###Und weiter
+### Und weiter
 Nun ist es Zeit für den guten Ton. Der Verstärker wird in [Teil 4.3: Verstärker](4_3_Verstärker) beschrieben. Vorher aber ist noch Zeit für einen Kaffee.  
 
 
