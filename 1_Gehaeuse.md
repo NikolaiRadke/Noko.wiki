@@ -1,10 +1,10 @@
-#Bauanleitung Technik
+# Bauanleitung Technik
 
-##Teil 1: Gehäuse
+## Teil 1: Gehäuse
 
 Das Gehäuse muss natürlich staub- und schmutzfrei sein. Ein Ersatzgehäuse wäre zudem praktisch, falls es doch mal brechen sollte, was aber bisher nicht passiert ist. Es kostet ja nicht allzu viel.  
 
-###Aussparungen
+### Aussparungen
 
 Zunächst werden die Aussparungen für die Geräte, z.B. mit einem Multitool, ausgeschnitten:
 
