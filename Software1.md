@@ -4,8 +4,10 @@ Um NOKO auf den ersten Start vorzubereiten, muss der Arduino natürlich mit der 
 
 Für einen Prototyp müssen die Sketche angepasst werden, da voreingestellt alle Features aktiviert sind. Das ist auch sinnvoll, NOKO will ja schließlich vorab zeigen, was er alles kann. Die Anpassungen sind zudem sehr einfach.
 
-## Kompileroptionen (optional, für IDE 1.6.9 und älter)
-**Hinweis:** Auch ohne Optiboot passt der Sketch unter neueren IDEs (1.6.10 und höher) in den Flash-Speicher des Arduinos. Bei älteren Versionen müssen sowohl Optiboot als auch Compileroptionen eingestellt werden. In den neueren IDEs werden die Kompileroptionen schlicht ignoriert, warum auch immer. **Optiboot** ist auch bei neueren IDEs immer empfehlenswert!  
+## Kompileroptionen (optional, für IDE 1.6.9 und älter oder 1.8.2 und neuer)
+**Hinweis:** Auch ohne Optiboot passt der Sketch unter neueren IDEs (1.6.10 und höher) in den Flash-Speicher des Arduinos. Bei älteren Versionen müssen sowohl Optiboot als auch Kompileroptionen eingestellt werden. In den neueren IDEs werden die Kompileroptionen schlicht ignoriert, warum auch immer. **Optiboot** ist auch bei neueren IDEs immer empfehlenswert!  
+
+Seit IDE 1.8.2 werden Kompilieroptionen wieder akzeptiert. Wer NOKO modifizieren will und auf mehr Flashspeicher angewiesen ist, der spart auf diese Weise ca. **800 Bytes**. Immerhin.
 
 Zunächst wird die Datei **platform.txt** angepasst. Diese liegt in einem der folgenden Verzeichnisse:
 
@@ -18,14 +20,14 @@ Nun muss die die Datei in einem (vernünftigen!) Editor geöffnet und die Zeilen
 ```
 mit den folgenden Zeilen überschrieben werden. Vorher ist noch eine **Sicherungskopie** der alten platform.txt sinnvoll. Alternativ kann auch platform.txt durch eine vorgefertigte Version unter [howto_compile](https://github.com/NikolaiRadke/NOKO/tree/master/howto_compile) ersetzt werden.
 
-### Linux mit IDE 1.6.6 bis 1.6.9
+### Linux mit IDE 1.6.6 bis 1.6.9 und ab 1.8.2
 ```
 # These can be overridden in platform.local.txt
 # Compiling options for NOKO and NOKO.ino
-compiler.c.extra_flags=-Wextra -flto -funsafe-math-optimizations -mcall-prologues -maccumulate-args -ffunction-sections -fdata-sections -fmerge-constants
-compiler.c.elf.extra_flags=-w -flto -funsafe-math-optimizations -mcall-prologues -maccumulate-args -ffunction-sections -fdata-sections -fmerge-constants
+compiler.c.extra_flags=-flto -funsafe-math-optimizations -mcall-prologues -maccumulate-args -ffunction-sections -fdata-sections -fmerge-constants
+compiler.c.elf.extra_flags=-flto -funsafe-math-optimizations -mcall-prologues -maccumulate-args -ffunction-sections -fdata-sections -fmerge-constants
 compiler.S.extra_flags=
-compiler.cpp.extra_flags=-Wextra -flto -funsafe-math-optimizations -mcall-prologues -maccumulate-args -ffunction-sections -fdata-sections -fmerge-constants
+compiler.cpp.extra_flags=-flto -funsafe-math-optimizations -mcall-prologues -maccumulate-args -ffunction-sections -fdata-sections -fmerge-constants
 compiler.ar.extra_flags=
 compiler.objcopy.eep.extra_flags=
 compiler.elf2hex.extra_flags=
