@@ -38,7 +38,7 @@ Alle vier Artikel sind auch im Sparmenü als Sonderausgabe erhältlich, bei Heis
 
 ### Projektseite auf heise.de
 Mit weiteren Links und Hinweisen:  
-![Make Softlink](http://www.make-magazin.de/xsf4)
-
+![Make Softlink](http://www.make-magazin.de/xsf4)  
+  
 *Fotos: Heise-Verlag. Zuständige Redakteurin: Helga Hansen.*
 
