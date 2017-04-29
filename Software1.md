@@ -89,7 +89,6 @@ Nun wird der eigentliche Sketch fällig. Auch hier müssen einige kleine Anpassu
 3. Display anpassen. Dazu müssen Kommentarzeichen vom entsprechenden Display entfernt werden. Ist die Adresse unbekannt oder passt nicht, den [I2C-Scanner](https://github.com/NikolaiRadke/NOKO/tree/master/src/I2C_Scanner) verwenden.  
 
 ``` 
-// Display selection
 //#define display_address 0x27   // Blue 
 #define display_address 0x3F // Yellow
 ``` 
