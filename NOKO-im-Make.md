@@ -36,5 +36,9 @@ Viele NOKO-Fans sind so auf NOKO überhaupt erst aufmerksam geworden. Dabei sind
 ![Make ebook](http://www.nikolairadke.de/NOKO/noko_ebook.jpg)  
 Alle vier Artikel sind auch im Sparmenü als Sonderausgabe erhältlich, bei Heise direkt oder in allen einschlägigen Onlinebuchhandlungen.  
 
+### Projektseite auf heise.de
+Mit weiteren Links und Hinweisen:  
+![Make Softlink"(http://www.make-magazin.de/xsf4)
+
 *Fotos: Heise-Verlag. Zuständige Redakteurin: Helga Hansen.*
 
