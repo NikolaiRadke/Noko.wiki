@@ -84,7 +84,16 @@ Nun wird der eigentliche Sketch fällig. Auch hier müssen einige kleine Anpassu
 #define def_radio 1           // Using Radio?
 #define def_external_eeprom 1 // Using external EEPROM?
 #define def_stories 1         // Stories on SD card?
-```  
+``` 
+
+3. Display anpassen. Dazu müssen Kommentarzeichen vom entsprechenden Display entfernt werden. Ist die Adresse unbekannt oder passt nicht, den [I2C-Scanner](https://github.com/NikolaiRadke/NOKO/tree/master/src/I2C_Scanner) verwenden.  
+
+``` 
+// Display selection
+//#define display_address 0x27   // Blue 
+#define display_address 0x3F // Yellow
+``` 
+ 
 Nun kann der Sketch auf den Arduino geladen und ein Prototyp gebaut werden. Wie das geht, wird im [nächsten Kapitel](Prototyp) beschrieben.
 
 ### Was bedeutet uint8_t requestFrom(uint8_t, uint8_t);?
