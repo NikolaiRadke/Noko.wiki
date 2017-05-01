@@ -18,7 +18,8 @@ Und an die Communitiy für Verbesserungen und Fehlerkorrekturen:
 
 Verwendete Ressourcen:
 
-- **Display Library** - [Francisco Malpartida](https://bitbucket.org/fmalpartida/new-liquidcrystal/wiki/Home)  
+- **Display library** - [Marco Schwartz](https://github.com/marcoschwartz/LiquidCrystal_I2C)  
+- **Old display Library** - [Francisco Malpartida](https://bitbucket.org/fmalpartida/new-liquidcrystal/wiki/Home)  
 - **RTC Library** - [Wagner Sartori Junior](https://github.com/trunet/DS3231RTC)   
 - **JQ6500 Library** - [James Sleeman](https://github.com/sleemanj/JQ6500_Serial)  
 - **Si4703 Library** - [Gary Bell](https://github.com/whiteneon/Si4703_FMRadio)     
