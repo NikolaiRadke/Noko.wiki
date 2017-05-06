@@ -12,7 +12,7 @@ Die beliebte Entwicklungsplattform mit ATMEL **ATMEGA328**-Microcontroller. Einf
 
 Arduinos verfügen über den I2C-Bus, um eine Vielzahl von Geräten mit wenig PINs anzusteuern. Für die meisten verwendeten Geräte gibt es bereits gute Bibliotheken im Netz, was die Programmierung stark vereinfacht.
 
-Programmiert wird der Arduino über die [Arduino IDE](https://www.arduino.cc/en/Main/Software). Bisher passt mit 29k der NOKO-Sketch in den 30.5k Flash-Speicher, dennoch empfehle ich, mit Blick auf die Zukunft, [OptiBoot](https://github.com/Optiboot/optiboot) als Bootloader aufzuspielen. So erhöht sich der Flash-Speicher um weitere 1.5k, zudem ist die Upload-Geschwindigkeit schneller und der Watchdog arbeitet fehlerfrei. Eine Anleitung zum Flashen des Bootloaders ist im Wiki enthalten.
+Programmiert wird der Arduino über die [Arduino IDE](https://www.arduino.cc/en/Main/Software). Bisher passt mit etwa 28k der NOKO-Sketch in den 30.5k Flash-Speicher, dennoch empfehle ich, mit Blick auf die Zukunft, [OptiBoot](https://github.com/Optiboot/optiboot) als Bootloader aufzuspielen. So erhöht sich der Flash-Speicher um weitere 1.5k, zudem ist die Upload-Geschwindigkeit schneller und der Watchdog arbeitet fehlerfrei. Eine Anleitung zum Flashen des Bootloaders ist im Wiki enthalten.
 
 Für dieses Wiki gilt: **Es sind keine Programmierkenntnisse nötig**. Die Kompilierung der NOKO-Software wird ausführlich auch für Programmierunkundige beschrieben.
 
