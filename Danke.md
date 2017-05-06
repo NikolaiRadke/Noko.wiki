@@ -18,6 +18,7 @@ Und an die Communitiy für Verbesserungen und Fehlerkorrekturen:
 
 Verwendete Ressourcen:
 
+- **Arduino Board und IDE** - [www.arduino.cc](http://www.arduino.cc)  
 - **Display library** - [Marco Schwartz](https://github.com/marcoschwartz/LiquidCrystal_I2C)  
 - **Old display Library** - [Francisco Malpartida](https://bitbucket.org/fmalpartida/new-liquidcrystal/wiki/Home)  
 - **RTC Library** - [Wagner Sartori Junior](https://github.com/trunet/DS3231RTC)   
