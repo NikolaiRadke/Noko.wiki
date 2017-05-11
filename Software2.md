@@ -56,6 +56,10 @@ in das EEPROM geschrieben. Dabei sollten die RX- und TX-LED das Arduinos hektisc
 ``` write_Disk0 > COM1 ```
 schreiben lassen. Möglicherweise ist NOKO an einem anderen **USB-Port** verbunden. Das kann leicht unter ` Werkzeuge > Ports` herausgefunden werden. Ggf. muss also **COM1** durch **COM2** o.ä. ersetzt werden. Wird das Programm nun gestartet, sollten die RX- und TX-LED das Arduinos hektisch blinken. Nach einer kurzen Weile ist das Programm beendet und das EEPROM beschrieben.  
 
+**Windows 8:**  
+
+Mehreren Berichten zufolge funktioniert das Beschrieben der EEPROMs auf diesem Wege nicht unter Windows 8. Bitte eine andere Plattform verwenden.  
+
 **Windows 10:**  
 
 1. Zunächst muss die Baud-Rate eingestellt werden. Dazu muss für  
