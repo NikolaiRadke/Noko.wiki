@@ -24,7 +24,7 @@ Das Display dient der Bedienung, als Uhr und auch als Lichtquelle. Verwendet wir
 
 Zur Programmierung verwende ich die Library von [Francisco. Malpartida](https://bitbucket.org/fmalpartida/new-liquidcrystal/wiki/Home).  
 
-**Achtung:** Die in NOKO.ino verwendete I2C-Adresse lautet *0x27*, manche Displays haben jedoch *0x3F*. Das muss in *NOKO.ino* entsprechend angepasst werden. Unbekannte Adressen angeschlossener I2C-Geräte können mithilfe des [I2C-Scanners](https://github.com/NikolaiRadke/NOKO/tree/master/src/I2C_Scanner) ermittelt werden.    
+Die Displays sind mit einem Port Expander **PCF8574** mit dem Adressraum von *0x20* bis *0x27* oder **PCF8574A** mit einem Adressraum von *0x38* bis *0x3F* versehen. In der Regel gilt: Blau=0x27, Gelb=0x3F. Praktischer Weise kann NOKO die Adresse, sofern es sich um diese Expander handelt, selbst ermitteln.  
 
 ### Echtzeituhr DS3231
 
