@@ -86,11 +86,12 @@ Nun wird der eigentliche Sketch fällig. Auch hier müssen einige kleine Anpassu
 #define def_stories 1         // Stories on SD card?
 ``` 
 
-3. Display anpassen. Dazu müssen Kommentarzeichen vom entsprechenden Display entfernt werden. Ist die Adresse unbekannt oder passt nicht, den [I2C-Scanner](https://github.com/NikolaiRadke/NOKO/tree/master/src/I2C_Scanner) verwenden.  
+3. Display anpassen. NOKO kann die Adresse selbst ermitteln. Das ist auch voreingestellt. Ist die Adresse unbekannt oder passt nicht, da ein anderer Port Expander verwendet wird, den [I2C-Scanner](https://github.com/NikolaiRadke/NOKO/tree/master/src/I2C_Scanner) verwenden und eine eigene Adresse eintragen.
 
 ``` 
-//#define display_address 0x27   // Blue 
-#define display_address 0x3F // Yellow
+#define display_address 0x00    // Autodetect
+//#define display_address 0x27  // Blue 
+//#define display_address 0x3F  // Yellow
 ``` 
  
 Nun kann der Sketch auf den Arduino geladen und ein Prototyp gebaut werden. Wie das geht, wird im [nächsten Kapitel](Prototyp) beschrieben.
