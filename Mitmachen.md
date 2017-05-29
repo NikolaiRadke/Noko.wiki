@@ -18,7 +18,7 @@ Ich freue mich über jede Art von Verbesserungsvorschlägen, zum Beispiel
 ### Ausblick  
 Ich bin sehr gespannt auf die Reaktionen. Bisher erfreut sich der kleine Racker großer Beliebtheit bei Jung und Alt.  
 
-Von meiner Seite aus wird gerade an einem Programm zum **Firmwareupdate** gearbeitet, damit auch völlig Fachfremde eine neue Software aufspielen können. Es soll ja nicht bei **Version 1.0** bleiben. Genau genommen gibt es das schon für Windows und Linux (und somit wohl auch Mac), hat aber noch keine schicke Benutzeroberfläche. Hat jemand Ideen? 
+Von meiner Seite aus wird gerade an einem Programm zum **Firmwareupdate** gearbeitet, damit auch völlig Fachfremde eine neue Software aufspielen können. Es soll ja nicht bei **Version 1.0** bleiben. Genau genommen gibt es das schon für Linux (und somit wohl auch Mac), das Tool für Windows hat aber noch keine schicke Benutzeroberfläche. Hat jemand Ideen? 
 
 Der nächste NOKO soll einige Änderungen bekommen, die hier natürlich auch dokumentiert werden:
 * Eine vernünftige Erdung der Antenne.  
