@@ -121,7 +121,7 @@ Auch hier wird die eigentliche Software angepasst. Wurde das EEPROM zuvor in der
 mit ` // ` auskommentiert, müssen diese Schrägstriche nun wieder entfernt werden.
 
 ## Die Software ist fertig
-Nun kann *NOKO.ino* auf den Arduino aufgespielt werden. Nun empfiehlt sich ein umfangreicher Test. Dazu hilft der Sketch [NOKO Diagnostics](https://github.com/NikolaiRadke/NOKO/tree/master/src/tools/NOKO_Diagnostics), um Fehler zu finden. Keine gefunden? Der Bau kann beginnen! 
+Nun kann *NOKO.ino* auf den Arduino aufgespielt werden. Nun empfiehlt sich ein umfangreicher Test. Dazu hilft der Sketch [NOKO Diagnostics](https://github.com/NikolaiRadke/NOKO/tree/master/src/tools/NOKO_Diagnostics), um die einzelnen Funktionen zu testen und Fehler zu finden. Keine gefunden? Der Bau kann beginnen! 
 Weiter geht es mit der [Bauanleitung](NOKO_Technik).
 
 
