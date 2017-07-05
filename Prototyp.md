@@ -33,7 +33,7 @@ Da NOKO laufend den Ladestand überprüft, aber noch keine Batterie hat, ist es 
 
 Um die meisten Features zu nutzen, muss der Steckbrett-NOKO nun um Folgendes ergänzt werden:
 
-* JQ6500-28p MP3-Modul mit USB-Kabel an einem Netzteil (5V 1A) - nicht im Bild  
+* JQ6500-28p MP3-Modul (ggf. mit 5V 1A USB-Netzteil mit Mini-USB-Kabel)  
 * Si4703 Radio-Modul
 * 24LC256 EEPROM
 * HC-SR04 Ultraschallsensor
@@ -107,6 +107,10 @@ Zum Testen muss nun noch ein Kopfhörer in die Buchse gesteckt werden, der auch 
 Ist das Radio vorhanden, kann der die Datei *NOKO.ino* ohne Modifikation auf den Arduino geladen werden, die ohne das Radio sonst nicht lauffähig ist. Ist die Zeile  
 ``` #define def_radio 1           // Using Radio? ```  
 am Anfang mit ``` // ``` auskommentiert, so können die Schrägstiche nun entfernt und das Radio aktiviert werden.
+
+### Stromversorgung
+
+NOKO benötigt 5V und 1A. Ich versorge NOKO über mein Labornetzteil direkt am Steckbrett. Dabei kann es aber zu Problemen mit den Schaltern kommen, wenn der Arduino noch über USB verbunden ist. Zum Testen sollte die Verbindung getrennt werden. Wer kein Labornetzteil, kann den Arduino am Computer verbunden lassen, das MP3-Modul muss jedoch extern mit 5V 1A via Mini-USB versorgt werden.  
 
 ## Fertig. Fast.
 
