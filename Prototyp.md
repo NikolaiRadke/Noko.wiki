@@ -43,12 +43,17 @@ Um die meisten Features zu nutzen, muss der Steckbrett-NOKO nun um Folgendes erg
 * 1 330 Ohm Vorwiderstand
 * 1 1 kOhm Widerstand
 * 1 4,7 kOhm Widerstand
+* 1 100µF Elko
 
 ![Steckbrettnoko](http://www.nikolairadke.de/NOKO/noko_prototyp_4.png)
 
 ### LED
 
 Zunächst wird klein angefangen. Die LED wird samt Vorwiderstand an **D10** angeschlossen. Wird nun mit einem Druck auf die linke Taste SW3 - auf dem Steckbrett die dritte von rechts - das Display ausgeschaltet, sollte sie aufleuchten.
+
+### Elko
+
+Damit es nicht zu größeren Spannungsschwankungen kommt, bekommt das Steckbrett noch einen Elko, idealer weise dort, wo die meisten Verbraucher abgehen.  
 
 ### MP3-Modul
 
