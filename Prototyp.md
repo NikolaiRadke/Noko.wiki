@@ -33,7 +33,7 @@ Da NOKO laufend den Ladestand überprüft, aber noch keine Batterie hat, ist es 
 
 Um die meisten Features zu nutzen, muss der Steckbrett-NOKO nun um Folgendes ergänzt werden:
 
-* JQ6500-28p MP3-Modul (ggf. mit 5V 1A USB-Netzteil mit Mini-USB-Kabel)  
+* JQ6500-28p MP3-Modul 
 * Si4703 Radio-Modul
 * 24LC256 EEPROM
 * HC-SR04 Ultraschallsensor
@@ -44,6 +44,7 @@ Um die meisten Features zu nutzen, muss der Steckbrett-NOKO nun um Folgendes erg
 * 1 1 kOhm Widerstand
 * 1 4,7 kOhm Widerstand
 * 1 100µF Elko
+* Labornetzteil oder ein 5V 1A USB-Netzteil mit Mini-USB-Kabel  
 
 ![Steckbrettnoko](http://www.nikolairadke.de/NOKO/noko_prototyp_4.png)
 
@@ -110,7 +111,7 @@ am Anfang mit ``` // ``` auskommentiert, so können die Schrägstiche nun entfer
 
 ### Stromversorgung
 
-NOKO benötigt 5V und 1A. Ich versorge NOKO über mein Labornetzteil direkt am Steckbrett. Dabei kann es aber zu Problemen mit den Schaltern kommen, wenn der Arduino noch über USB verbunden ist. Zum Testen sollte die Verbindung getrennt werden. Wer kein Labornetzteil, kann den Arduino am Computer verbunden lassen, das MP3-Modul muss jedoch extern mit 5V 1A via Mini-USB versorgt werden.  
+NOKO benötigt 5V und 1A. Ich versorge NOKO über mein Labornetzteil direkt am Steckbrett. Dabei kann es aber zu Problemen mit den Schaltern kommen, wenn der Arduino noch über USB verbunden ist. Zum Testen sollte die Verbindung getrennt werden. Wer kein Labornetzteil, kann den Arduino am Computer verbunden lassen, das MP3-Modul muss jedoch extern mit 5V 1A via Mini-USB versorgt werden. Die Versorgung nur über den Arduino reicht nicht aus!    
 
 ## Fertig. Fast.
 
