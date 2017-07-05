@@ -54,7 +54,7 @@ Zunächst wird klein angefangen. Die LED wird samt Vorwiderstand an **D10** ange
 
 ### Elko
 
-Damit es nicht zu größeren Spannungsschwankungen kommt, bekommt das Steckbrett noch einen Elko, idealer weise dort, wo die meisten Verbraucher abgehen.  
+Damit es nicht zu größeren Spannungsschwankungen kommt, bekommt das Steckbrett noch einen Elko, idealer Weise dort, wo die meisten Verbraucher abgehen.  
 
 ### MP3-Modul
 
