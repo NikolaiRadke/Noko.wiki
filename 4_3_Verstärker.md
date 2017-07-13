@@ -64,7 +64,7 @@ Nun wird das Poti, mit dem nicht nur die Lautstärke des TDA7053A geregelt, sond
 * **1** 100k Widerstand
 * **1** 1µF Elko
 
-Aus Platzgründen werden die Elemente direkt an das Poti gelötet:  
+Aus Platzgründen werden die Elemente direkt gemäß [Schaltplan](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_Amp.png) an das Poti gelötet. Da es einige Nachfragen zur Umsetzung gab, ist hier nun eine Grafik:  
 **Ansicht von unten**  
 ![Poti](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_layout_poti.png)
 
