@@ -64,7 +64,8 @@ Nun wird das Poti, mit dem nicht nur die Lautstärke des TDA7053A geregelt, sond
 * **1** 100k Widerstand
 * **1** 1µF Elko
 
-Aus Platzgründen werden die Elemente direkt an das Poti gelötet (Ansicht von unten):
+Aus Platzgründen werden die Elemente direkt an das Poti gelötet:  
+**Ansicht von unten**  
 ![Poti](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_layout_poti.png)
 
 Damit wäre die Hauptplatine soweit fertig. Auch **Stecker S1** ist somit vollständig bestückt und sollte nun durchgemessen werden:
