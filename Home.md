@@ -1,6 +1,6 @@
 # NOKO-Monster
 
-[Neues im Wiki](https://github.com/NikolaiRadke/NOKO/wiki/Neues-im-Wiki) Stand: 13.07.2017  
+Stand: 13.07.2017 * [Neues im Wiki](https://github.com/NikolaiRadke/NOKO/wiki/Neues-im-Wiki) 
 
 **Hey Du! Komm mal her!**  
 So oder ähnlich begrüßt NOKO Menschen um ihn herum. Schön, dass er wohl gerade einen neuen Freund gefunden hat. NOKO ist ein multifunktionales Monster mit einem Arduino Nano als Mikrocontroller, Display, Uhr, Radio, MP3-Player, Bedienelementen, Akku, Sprachset und vielen Gimmicks, verpackt in ein knuffiges Monsterkostüm - stabil, liebenswert und manchmal auch lästig. Ganz, wie man ihn haben möchte. Ihn, Sie, Es - die Entscheidung hängt nur vom Sprachset ab. In diesem Repository ist NOKO ein Kerl, ein echter Racker! Ein Freund für's Leben und ein Begleiter durch Tag und Nacht. Alles was er braucht ist ab und zu ein bisschen Strom.  
