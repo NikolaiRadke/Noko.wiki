@@ -115,7 +115,5 @@ NOKO benötigt 5V und 1A. Ich versorge NOKO über mein Labornetzteil direkt am S
 
 ## Fertig. Fast.
 
-NOKO ist nun lauffähig. Jetzt fehlen nur noch der Stereo-Verstärker, der später zum Stromsparen über ein MOSFET an **D6** ausgeschaltet wird, Der AUX-Eingang, der über ein Relais an **D7** gesteuert wird und Signaltöne über **D11** - falls ein Piezo-Summer zur Hand ist, einfach mal probieren. Falls etwas nicht klappt: Zum testen gibt es ein Diagnose-Tool, um grundlegende Dinge zu prüfen: [NOKO Diagnostics](https://github.com/NikolaiRadke/NOKO/tree/master/src/tools/NOKO_Diagnostics).  
-
-Es fehlen noch Hörspiele und die Inhalte des EEPROMs. Hörspiele und Inhalte werden im [nächsten Kapitel](Software2) beschrieben.  
+NOKO ist nun lauffähig. Jetzt fehlen nur noch der Stereo-Verstärker, der später zum Stromsparen über ein MOSFET an **D6** ausgeschaltet wird, Der AUX-Eingang, der über ein Relais an **D7** gesteuert wird und Signaltöne über **D11** - falls ein Piezo-Summer zur Hand ist, einfach mal probieren. Außerdem fehlen noch Hörspiele und die Inhalte des EEPROMs. Hörspiele und Inhalte werden im [nächsten Kapitel](Software2) beschrieben.  
 
