@@ -10,3 +10,8 @@ Die Änderungen an der Software werden ja bereits dokumentiert: https://github.c
 * **13.07.2017** Diese Seite ist hinzu gekommen. :-)  
 * **05.07.2017** Auf dem [Prototyp-Steckbrett](https://github.com/NikolaiRadke/NOKO/wiki/Prototyp) ist ein 100µF-Elko  hinzu gekommen, ebenso wie die Möglichkeit zur Spannungsversorgung über ein externes Netzteil.  
 * **30.06.2017** NOKO hat eine neue Software bekommen: [V1.0-30062017](https://github.com/NikolaiRadke/NOKO/releases/tag/300617)!  
+
+## Was ist noch neu?
+* Der Widerstand an **D2** ist jetzt an **D3** (ein echt dummer Fehler).  
+* Das Relais **ST3 002 H5W** wird nicht mehr produziert. NOKO hat nun ein pingleiches **FRT5 DC5V**, das allerdings noch eine **1N4001**-Freiaufdiode benb&ouml;tigt.  
+* Der Verstärker **TDA7053a** wird nicht mehr produziert. Ich habe noch keinen vergleichbaren Ersatz gefunden. Der Chip ist aber noch im Internet erhältlich, ich habe bei Bedarf auch noch einige davon vorrätig.  
