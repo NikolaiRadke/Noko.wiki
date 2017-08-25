@@ -18,16 +18,16 @@ Die Datei kann nun mit weiteren Einträgen ergänzt oder auch komplett ersetzt w
 Disk0 ist somit vorbereitet. Um die Texte in das EEPROM zu brennen, muss zunächst der Sketch **NOKO_EEPROM_Disk0.ino** auf den Arduino geladen werden. Diese Datei muss, sofern die Anzahl der Hörspiele geändert wurde, in folgender Weise angepasst werden:
 ```
 // Number of Stories
-const byte geschichten=40; // Max 95
+#define stories 40 // Max 95
 ```  
 Darüber hinaus müssen die Spiellängen der einzelnen Hörspiele eingegeben werden:
 ```
 // Length of stories - mm:ss
-const byte laenge[]={53,6, 45,6, 53,23,...
+const uint8_t stories_length[]={53,6, 45,6, 53,23,...
 ```
 Jeweils zwei Zahlen beschreiben die Spieldauer der Hörspiele. Die erste Zahl enthält die **Minuten**, die zweite die **Sekunden**. In der Datei sind bereits die Daten für die 40 vorausgewählten Hörspiele eingetragen.
 
-Der Datentransfer erfolgt plattformabhängig. Die Hilfsprogramme wurden für x86_64-Systeme kompilliert. der Quellcode ist im selben Verzeichnis zu finden.  
+Der Datentransfer erfolgt plattformabhängig. Die Hilfsprogramme wurden für x86_64-Systeme kompiliert. der Quellcode ist im selben Verzeichnis zu finden.  
 
 **Linux (64Bit):**  
 
@@ -77,7 +77,7 @@ Das EEPROM ist jetzt vorbereitet. Die Hörspiele müssen sich im Verzeichnis **0
 
 ### NOKO.ino
 Zuletzt wird die eigentliche Software angepasst. Wurden die Hörspiele zuvor in der Zeile  
-``` #define def_stories 1         // Stories on SD card? ```  
+``` #define def_stories          // Stories on SD card? ```  
 mit ` // ` auskommentiert, müssen diese Schrägstriche nun wieder entfernt werden.
 
 
@@ -117,7 +117,7 @@ Das Brennen dauert ca. 20 Minuten. Geduld. EEPROMs sind langsam.
 
 ### NOKO.ino
 Auch hier wird die eigentliche Software angepasst. Wurde das EEPROM zuvor in der Zeile  
-``` #define def_external_eeprom 1 // Using external EEPROM? ```  
+``` #define def_external_eeprom  // Using external EEPROM? ```  
 mit ` // ` auskommentiert, müssen diese Schrägstriche nun wieder entfernt werden.
 
 ## Die Software ist fertig
