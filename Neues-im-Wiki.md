@@ -13,5 +13,5 @@ Die Änderungen an der Software werden ja bereits dokumentiert: https://github.c
 
 ## Was ist noch neu?
 * Der Widerstand an **D2** ist jetzt an **D3** (ein echt dummer Fehler).  
-* Das Relais **ST3 002 H5W** wird nicht mehr produziert. NOKO hat nun ein pingleiches **FRT5 DC5V**, das allerdings noch eine **1N4001**-Freiaufdiode benb&ouml;tigt.  
+* Das Relais **ST3 002 H5W** wird nicht mehr produziert. NOKO hat nun ein pingleiches **FRT5 DC5V**, das allerdings noch eine **1N4001**-Freiaufdiode ben&ouml;tigt.  
 * Der Verstärker **TDA7053a** wird nicht mehr produziert. Ich habe noch keinen vergleichbaren Ersatz gefunden. Der Chip ist aber noch im Internet erhältlich, ich habe bei Bedarf auch noch einige davon vorrätig.  
