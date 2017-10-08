@@ -1,7 +1,7 @@
 # NOKO-Monster
 
 **Hey Du! Komm mal her!**  
-That's German an means "Hey you! Come over here!". That's the way NOKO greets people that are around him. Cool, obviously he just made a new friend. NOKO is a multifunctional monster with an ATmega328 microcontroller on an Arduino Nano, display, clock, radio, mp3 player, four buttons as user interface, battery, voice set and tons of gimmicks, packed in a cuddly monster suit - sturdy, lovely and sometimes a bit mean and annoying. Just the way you want him to be. He, she or it - this is your decision and only depends on the voice set. In this repository NOKO is a lad, a real bloke! A buddy for life and a companion by day and night. All he needs is a little power every now and then.<br />
+That's German and means "Hey you! Come over here!". That's the way NOKO greets people that are around him. Cool, obviously he just made a new friend. NOKO is a multifunctional monster with an ATmega328 microcontroller on an Arduino Nano, display, clock, radio, mp3 player, four buttons as user interface, battery, voice set and tons of gimmicks, packed in a cuddly monster suit - sturdy, lovely and sometimes a bit mean and annoying. Just the way you want him to be. He, she or it - this is your decision and only depends on the voice set. In this repository NOKO is a lad, a real bloke! A buddy for life and a companion by day and night. All he needs is a little power every now and then.<br />
 
 ![NOKO stilisiert](http://www.nikolairadke.de/NOKO/noko.png)
 
@@ -10,8 +10,8 @@ At first sight everything looks terrible complicated - tons of components, files
 ###Prerequisites
 Building NOKO takes about **4-5 days**, sewing the cover estimated **5 hours**. Programmierkenntnisse sind nicht erforderlich, allerdings sollte Löterfahrung vorhanden sein, das ist die meiste Arbeit. Das Gehäuse sollte jeder schaffen. Für die Hülle sind Grundkenntnisse an der Nähmaschine und einfaches Sticken Voraussetzung. Ansonsten ist Geduld, wie bei den meisten DIY-Projekten, ein entscheidender Faktor. Finanziell sind die Kosten überschaubar. NOKO gibt sich schon mit **60€** Materialkosten zufrieden.  
 
-###Über dieses Wiki
-In diesem Wiki soll Schritt für Schritt erklärt werden, wie jeder zu seinem (oder seiner?) persönlichen NOKO gelangt. 
+###About this Wiki
+This Wiki will give a step-by-step instruction on how to build your own personal Monster (or Monstress?) NOKO.
 Zunächst einmal empfehle ich, alle relevanten Teile auf einem Steckbrett zusammenzusetzen und den Arduino zu programmieren. Das sollte, sofern alles vorhanden ist, etwa eine Stunde in Anspruch nehmen. So kann NOKO erst einmal ausführlich getestet und den eigenen Wünschen nach modifiziert werden.
 
 ###Benötigte Software:
