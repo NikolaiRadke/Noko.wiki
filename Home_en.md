@@ -7,19 +7,19 @@ That's German and means "Hey you! Come over here!". That's the way NOKO greets p
 
 At first sight everything looks terrible complicated - tons of components, files, things to get done - but basically everything is mostly easy, because the technical skills of his creaters are quite... limited.
 
-###Prerequisites
+### Prerequisites
 Building NOKO takes about **4-5 days**, sewing the cover estimated **5 hours**. Programmierkenntnisse sind nicht erforderlich, allerdings sollte Löterfahrung vorhanden sein, das ist die meiste Arbeit. Das Gehäuse sollte jeder schaffen. Für die Hülle sind Grundkenntnisse an der Nähmaschine und einfaches Sticken Voraussetzung. Ansonsten ist Geduld, wie bei den meisten DIY-Projekten, ein entscheidender Faktor. Finanziell sind die Kosten überschaubar. NOKO gibt sich schon mit **60€** Materialkosten zufrieden.  
 
-###About this Wiki
-This Wiki will give a step-by-step instruction on how to build your own personal Monster (or Monstress?) NOKO.
+### About this Wiki
+This Wiki aims to be a step-by-step instruction on how to build your own personal Monster (or Monstress?) NOKO.
 Zunächst einmal empfehle ich, alle relevanten Teile auf einem Steckbrett zusammenzusetzen und den Arduino zu programmieren. Das sollte, sofern alles vorhanden ist, etwa eine Stunde in Anspruch nehmen. So kann NOKO erst einmal ausführlich getestet und den eigenen Wünschen nach modifiziert werden.
 
-###Benötigte Software:
+### Benötigte Software:
 * Linux oder Windows (Mac kann mangels Mac nicht getestet werden)  
 * Arduino IDE 1.6.6 - 1.8.1 (Empfohlen: 1.6.10 und höher) 
 * AVR Boards 1.6.9 - 1.6.17  (Empfohlen: 1.6.12 und höher)
 
-##Inhalt
+## Inhalt
 
 [Home](Home)  
 [Was kann NOKO?](Was-kann-NOKO)  
