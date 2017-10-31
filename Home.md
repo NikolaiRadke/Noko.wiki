@@ -1,7 +1,3 @@
-## Achtung  
-Dieses Wiki enthält einen Fehler in der oberen Platine. Ich werde den Fehler demnächst korrigieren.  
-*31.10.2017*  
-
 # NOKO-Monster
 
 Stand: 31.10.2017 - [Neues im Wiki](https://github.com/NikolaiRadke/NOKO/wiki/Neues-im-Wiki) 
