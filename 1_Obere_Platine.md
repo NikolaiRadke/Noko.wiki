@@ -17,6 +17,9 @@ Die **70x56mm** große Platine mit **26x20** Pinlöchern wird aus einer Streifen
 
 Bevor die Bestückung beginnen kann, müssen nun noch die **Unterbrechungen** mit einem Unterbrecherwerkzeug, Bohrer oder Fräse, wie im oberen Teil der folgenden Grafik eingezeichnet, und die blau dargestellten **Lötbrücken** erstellt werden:
 
+### ACHTUNG:  
+**Die Grafiken enthalten einen Fehler. Die Unterbrechnungen unter dem Sensor müssen durchgängig gecuttet werden!**  
+
 ![Obere Platine](http://www.nikolairadke.de/NOKO/NOKO_layout_small_wiki.png)  
 [Vergrößern](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_layout_small.png)  
 
