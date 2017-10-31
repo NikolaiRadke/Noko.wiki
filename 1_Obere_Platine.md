@@ -19,6 +19,8 @@ Bevor die Bestückung beginnen kann, müssen nun noch die **Unterbrechungen** mi
 
 ### ACHTUNG:  
 **Die Grafiken enthalten einen Fehler. Die Unterbrechnungen unter dem Sensor müssen durchgängig gecuttet werden!**  
+Die Überarbeitung der Grafiken mache ich demnächst.  
+*31.10.2017*   
 
 ![Obere Platine](http://www.nikolairadke.de/NOKO/NOKO_layout_small_wiki.png)  
 [Vergrößern](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_layout_small.png)  
