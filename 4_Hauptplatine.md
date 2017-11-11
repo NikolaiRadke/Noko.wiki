@@ -44,10 +44,11 @@ Vor dem Einbau ist es wichtig, am Modul die Spannung auf **6,5V** einzustellen. 
 ### Radio tuning
 Wird das Radio verwendet, so kann es für einen besseren Empfang mit einer **externen Antenne** vorbereitet werden.
 Hierzu muss eine Unterbrechung zwischen **C5** und **L1** gemacht werden:
-![Si4704 tuning](http://www.nikolairadke.de/NOKO/si4703_mod.png)  
+![Si4703 tuning](http://www.nikolairadke.de/NOKO/si4703_mod.png)  
 Nach der Unterbrechung für die Antenne wird der Empfang mit Kopfhörern nicht mehr funktionieren, die Kopfhörer haben keine Masse mehr.  
-  
-**DAS WIKI IST AN DIESE STELLE UNVOLLSTÄNDIG. IN DEN KOMMEN TAGEN ERGÄNZE ICH DAS ANBRINGEN DER ANTENNE, DIE 0,75m LANG SEIN SOLLTE.**  
+
+Zusätzlich muss aber noch die **externe Antenne** angebracht werden, die an dem Pin zwischen den beiden Kanälen angebracht wird. Als Antenne eignet sich Schaltlitze. Sie sollte eine Länge von Lambda/4 haben, also etwa **75 cm**.
+![Si4703 Antenne](http://www.nikolairadke.de/NOKO/si4703_antenne.png)  
 
 ### Und weiter  
 Nun kann mit der Bestückung begonnen werden. Das passiert gleichzeitig mit dem Legen der Spannungsleitungen in [Teil 4.1: Stromversorgung](4_1_Stromversorgung).  
