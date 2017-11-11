@@ -47,7 +47,7 @@ Hierzu muss eine Unterbrechung zwischen **C5** und **L1** gemacht werden:
 ![Si4703 tuning](http://www.nikolairadke.de/NOKO/si4703_mod.png)  
 Nach der Unterbrechung für die Antenne wird der Empfang mit Kopfhörern nicht mehr funktionieren, die Kopfhörer haben keine Masse mehr.  
 
-Zusätzlich muss aber noch die **externe Antenne** angebracht werden, die an dem Pin zwischen den beiden Kanälen angebracht wird. Als Antenne eignet sich Schaltlitze. Sie sollte eine Länge von Lambda/4 haben, also etwa **75 cm**.
+Zusätzlich muss aber noch die **externe Antenne** angebracht werden, die an dem Pin zwischen den beiden Kanälen angebracht wird. Als Antenne eignet sich Schaltlitze. Sie sollte eine Länge von Lambda/4 haben, also etwa **75 cm**.  
 ![Si4703 Antenne](http://www.nikolairadke.de/NOKO/si4703_antenne.png)  
 
 ### Und weiter  
