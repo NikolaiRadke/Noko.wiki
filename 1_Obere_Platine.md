@@ -17,12 +17,7 @@ Die **70x56mm** große Platine mit **26x20** Pinlöchern wird aus einer Streifen
 
 Bevor die Bestückung beginnen kann, müssen nun noch die **Unterbrechungen** mit einem Unterbrecherwerkzeug, Bohrer oder Fräse, wie im oberen Teil der folgenden Grafik eingezeichnet, und die blau dargestellten **Lötbrücken** erstellt werden:
 
-### ACHTUNG:  
-**Die Grafiken enthalten einen Fehler. Die Unterbrechnungen unter dem Sensor müssen durchgängig gecuttet werden!**  
-Die Grafiken sind erstellt und werden hochgeladen, sobald der FTP-Server wieder erreichbar ist :-(  
-*11.11.2017*   
-
-![Obere Platine](http://www.nikolairadke.de/NOKO/NOKO_layout_small_wiki.png)  
+![Obere Platine](http://www.nikolairadke.de/NOKO/NOKO_layout_small_wiki2.png)  
 [Vergrößern](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_layout_small.png)  
 
 ### Bestückung der Platine
@@ -45,7 +40,7 @@ Hier werden ebenfalls alle Pins mit der Platine verlötet.
 
 Als nächstes folgt die eigentliche Verlötung der Komponenten untereinander, wie auf den folgenden Grafiken vorgesehen:
 
-![Obere Platine Beschaltung](http://www.nikolairadke.de/NOKO/NOKO_layout_small_2_wiki.png)  
+![Obere Platine Beschaltung](http://www.nikolairadke.de/NOKO/NOKO_layout_small_2_wiki2.png)  
 [Vergrößern](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_layout_small_2.png) 
 
 * **Display, EEPROM und Echtzeituhr** werden mit **5V, GND, SDA** und SCL** verbunden. Das Display wurde, wie auf dem Foto, mit einem Stecker displayseitig verbunden, die Kabel können aber auch direkt angelötet und mit Schrumpfschlauch versehen werden. **Keine Dupont-Stecker** verwenden, da diese leicht brechen. NOKO soll ja stabil werden.
