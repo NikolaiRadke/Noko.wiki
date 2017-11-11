@@ -5,6 +5,7 @@ Im Laufe der Zeit gibt es immer kleine Änderungen - naja, Fehlerkorrekturen, um
 Die Änderungen an der Software werden ja bereits dokumentiert: https://github.com/NikolaiRadke/NOKO/blob/master/NEWS.md
 
 ## 2017
+* **11.11.2017** Auf der oberen Platine fehlten zwei Unterbrechungen zwischen Sensor und Stecker S1. Die Grafiken sind fertig, leider ist mein FTP-Server unten. Ein Hinweis wurde aber eingefügt.  
 * **31.10.2017** Eine Unterbrechung in der Unterseite der Hauptplatine wurde eingezeichnet. Auf der Oberseite war sie bereits vorhanden.  
 * **20.07.2017** Das [NOKO Diagnose-Tool](https://github.com/NikolaiRadke/NOKO/tree/master/src/tools/NOKO_Diagnostics) wird nun deutlicher im Wiki erwähnt.  
 * **13.07.2017** Auf (mehrfacher) Nachfrage ist eine Grafik zur Poti-Beschaltung in [4.3 Verstärker](https://github.com/NikolaiRadke/NOKO/wiki/4_3_Verst%C3%A4rker) hinzugefügt worden.  
