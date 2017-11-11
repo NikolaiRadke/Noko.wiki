@@ -54,7 +54,7 @@ Die Abschirmung wird an einer Seite an ein jeweils möglichst nahe liegendes **G
 Die AUX-Leitungen werden von oben durch den **Stecker S1** zu den jeweiligen Koppelkondensatoren geführt.  
 
 * **Radio**  
-Auch hier werden, wie beim MP3-Modul, die beiden Kanäle zu ihren Elkos vor dem Summierpunkt gelötet. Die Antenne wird durch ein kleines Loch im Gehäuse neben dem Modul nach außen geführt. Als professionelle Zugentlastung dient ein lockerer Knoten.
+Auch hier werden, wie beim MP3-Modul, die beiden Kanäle auf der Rückseite des Moduks zu ihren Elkos vor dem Summierpunkt gelötet. Die Antenne wird durch ein kleines Loch im Gehäuse neben dem Modul nach außen geführt. Als professionelle Zugentlastung dient ein lockerer Knoten.
 
 ### Poti
 
