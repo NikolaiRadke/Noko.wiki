@@ -53,7 +53,7 @@ Nachdem die Datei gespeichert wurde, kann die IDE neu gestartet werden und die E
 Mit diesem Sketch werden die **Grundeinstellungen** in das EEPROM gebrannt. Des weiteren wird dieser Sketch auch verwendet, um Hörspieltitel und -längen im AT24C32-EEPROM auf dem Board der Echtzeituhr zu speichern. Dieses Feature ist optional und wird zu einem späteren Zeitpunkt behandelt.
 
 1. In der Arduino-IDE den Sketch *NOKO_EEPROM_Disk0.ino* öffnen.
-2. Die Zeile ``` #define def_stories 1 // Stories on SD card? ``` auskommentieren. Das geht, indem man ``` // ``` an den Anfang der Zeile setzt.
+2. Die Zeile ``` #define def_stories // Stories on SD card? ``` auskommentieren. Das geht, indem man ``` // ``` an den Anfang der Zeile setzt.
 3. Ggf. die Zeitzone bei ``` #define zz 1          // Timezone 1 = MEZ ``` anpassen.
 4. Persönliche Daten eintragen: 
 ```
@@ -81,9 +81,9 @@ Nun wird der eigentliche Sketch fällig. Auch hier müssen einige kleine Anpassu
 1. Den Sketch *NOKO.ino* öffnen.
 2. Optionale Features deaktivieren. Das sind das Radio, das 24LC256-EEPROM und die Hörspiele. Dazu müssen diese drei Zeilen am Anfang des Sketches auskommentiert werden:
 ```
-#define def_radio 1           // Using Radio?
-#define def_external_eeprom 1 // Using external EEPROM?
-#define def_stories 1         // Stories on SD card?
+#define def_radio           // Using Radio?
+#define def_external_eeprom // Using external EEPROM?
+#define def_stories         // Stories on SD card?
 ``` 
 
 3. Display anpassen. NOKO kann die Adresse selbst ermitteln. Das ist auch voreingestellt. Ist die Adresse unbekannt oder passt nicht, da ein anderer Port Expander verwendet wird, den [I2C-Scanner](https://github.com/NikolaiRadke/NOKO/tree/master/src/tools/I2C_Scanner) oder [NOKO Diagnostics](https://github.com/NikolaiRadke/NOKO/tree/master/src/tools/NOKO_Diagnostics) verwenden und eine eigene Adresse eintragen.
