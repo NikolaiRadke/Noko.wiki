@@ -27,6 +27,9 @@ Der nächste NOKO soll einige Änderungen bekommen, die hier natürlich auch dok
 * Busy wird analog ausgelesen - **Check**  
 * Mehr Sprachdateien - Folgt Anfang des Jahres.  
 * Automatisches Stellen der Uhrzeit via RDS - Irgendwann... 
+  
+Im Laufe der Entwicklungsjahre hat sich viel getan:
+![Erster NOKO](http://www.nikolairadke.de/NOKO/Erster_NOKO.png)
 
 ### ...und zum Schluss
 ...geht es hier zum [Feedback](Feedback) - Dinge die anderen Bastlern aufgefallen sind.  
