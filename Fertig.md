@@ -7,7 +7,7 @@
 
 ### Hülle
 
-An NOKOs Äußerem fehlt nur noch der **Potiknopf**. Anschrauben. Da kann man wirklich nicht viel falsch machen.
+An NOKOs Äußerem fehlt nur noch der **Potiknopf**. Aufstecken und festschrauben. Da kann man wirklich nicht viel falsch machen.
 
 ### Programmierung
 
