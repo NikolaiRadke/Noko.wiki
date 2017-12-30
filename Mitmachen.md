@@ -36,7 +36,8 @@ Links ist das Innenleben meines allerersten NOKOs. Er unterschied sich in etlich
   
 * Nur ein Lautsprecher, Mono-Verstärker  
 * Kein RDS-fähiges Radio (TEA5767)  
-* Kein über USB beschreibbares MP3-Modul (WT5001)  
+* Kein über USB beschreibbares MP3-Modul (WT5001), daher auch
+* Kein USB-HUB    
 * Kein EEPROM, also keine Schimpfwörter, Sprüche und Zitate  
 * Kein AUX  
 * Keine gedruckte (kommende) Schaltung  
