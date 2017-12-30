@@ -65,4 +65,4 @@
   
 - Netzteil, 5V 1A mit USB-Kabel.
 
-[Hier geht es weiter](Optiboot).
+[Hier geht es weiter](NOKOs-Material).
