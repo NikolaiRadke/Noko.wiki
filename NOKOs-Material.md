@@ -31,3 +31,5 @@ Für den Einbau werden folgende Dinge benötigt:
 * Passendes Nähgarn - um NOKO zusammenzunähen.  
 * Füllwatte - um NOKO in seine sportliche Form zu bringen.  
 * Optional: Reißverschluss - nicht teilbar, ca. **26cm**, um NOKO auch öffnen zu können. 
+
+...und [Einkaufsliste](weiter).
