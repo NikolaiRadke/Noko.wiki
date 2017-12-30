@@ -16,7 +16,7 @@ Der COM-Port muss auf 115200 Baud gestellt werden. Zudem müssen die Sketche ang
 Der Regulator kann weggelassen werden. Mir wurde mehrfach bestätigt, dass der Verstärker wunderbar auch mit 5V läuft. In der kommenden Version wird es keinen Regulator mehr geben.    
   
 **Busy macht Probleme**  
-Manchmal bricht NOKO sehr schnell die Wiedergabe der Sprache ab. Bei manchen Modulen sollte der Widerstanf von **4,7k** auf **2,2k** gesenkt werden. Dann klappt es. In der kommenden Version wird das Signal analog ausgelesen.  
+Manchmal bricht NOKO sehr schnell die Wiedergabe der Sprache ab. Bei manchen Modulen sollte der Widerstand von **4,7k** auf **2,2k** gesenkt werden. Dann klappt es. In der kommenden Version wird das Signal analog ausgelesen.  
     
 ## Bildergalerie  
 
