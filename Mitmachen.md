@@ -13,8 +13,8 @@ Ich freue mich über jede Art von Verbesserungsvorschlägen, zum Beispiel
 * **Neue Sprachsets**: Weiblich, auf Englisch, Französisch, Türkisch, Platt, Portugriechisch, Alkoholisch, was auch immer. Nur nicht zu obszön.  
 * **Übersetzungen**: Das Wiki kann gerne in alle erdenklichen Sprachen übersetzt werden. Das Gleiche gilt für die Anleitung.  
 * **Hilfsprogramme**: Die EEPROM-Programme sind noch suboptimal. Eine bessere Möglichkeit, die EEPROMs zu brennen, wäre fürchterlich praktisch.  
-* **Eine Platine**: Wer eine **druckbare Schaltung** entwerfen und vielleicht sogar erstellen kann, würde allen NOKO-Makern einen wirklich großen Gefallen tun! 
-
+* **Eine Platine**: Eine Platine ist tatsächlich in Arbeit, die erste Version funktioniert bereits und wird optimiert. Bald ist sie für jedermann zu haben!  
+  
 ### Ausblick  
 Ich bin sehr gespannt auf die Reaktionen. Bisher erfreut sich der kleine Racker großer Beliebtheit bei Jung und Alt.  
 
