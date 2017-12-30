@@ -18,7 +18,7 @@
 
 ### NOKO
 
-**2** Lochstreifenplatinen 160x100mm, 2,54mm Rastermass  
+**2** Lochstreifenplatinen 160x100mm, 2,54mm Rastermaß  
 **2** Hartpapierplatinen ohne Kupferauflage, ca. 40x20mm (als Schutz für die Lautsprecher)  
 **2** Micro-USB-Kabel mit Winkel rechts (Stecker sind schwer zu löten)  
 **4** Taster, flach und breit!  
