@@ -3,7 +3,7 @@
 ...ist stets in Arbeit.   
 Verfluchte Erwerbsarbeit lenkt wieder vom Wesentlichen ab.  
 
-**MOKO und der Mac**  
+**NOKO und der Mac**  
 Berichten von Nutzern zufolge funktioniert alles, auch das Beschreiben des EEPROMs, problemlos mit IOS. Das habe ich auch irgendwie erwartet.  
 
 **Knattern am MP3-Modul**  
