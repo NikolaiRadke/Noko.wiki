@@ -5,6 +5,7 @@ Im Laufe der Zeit gibt es immer kleine Änderungen - naja, Fehlerkorrekturen, um
 Die Änderungen an der Software werden ja bereits dokumentiert: https://github.com/NikolaiRadke/NOKO/blob/master/NEWS.md
 
 ## 2017
+* **30.12.2017** Kleine Schönheitskorrekturen. Ein Ausblick auf die kommende NOKO-Generation wurde hinzugefügt.  
 * **11.11.2017** Auf der [oberen Platine](https://github.com/NikolaiRadke/NOKO/wiki/1_Obere_Platine) fehlten zwei Unterbrechungen zwischen Sensor und Stecker S1. Die Grafiken wurden geändert. Zudem wurde eine Grafik zum Anlöten der externen Antenne für das Radio ergänzt.  
 * **31.10.2017** Eine Unterbrechung in der Unterseite der Hauptplatine wurde eingezeichnet. Auf der Oberseite war sie bereits vorhanden.  
 * **20.07.2017** Das [NOKO Diagnose-Tool](https://github.com/NikolaiRadke/NOKO/tree/master/src/tools/NOKO_Diagnostics) wird nun deutlicher im Wiki erwähnt.  
