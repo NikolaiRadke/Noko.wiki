@@ -32,4 +32,4 @@ Für den Einbau werden folgende Dinge benötigt:
 * Füllwatte - um NOKO in seine sportliche Form zu bringen.  
 * Optional: Reißverschluss - nicht teilbar, ca. **26cm**, um NOKO auch öffnen zu können. 
 
-...und [Einkaufsliste](weiter).
+...und weiter zur [Einkaufsliste](Einkaufsliste).
