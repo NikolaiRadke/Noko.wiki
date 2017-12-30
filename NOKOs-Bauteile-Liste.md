@@ -55,12 +55,14 @@
 **+** Wärmeleitpaste  
 
 ### Weitere Bauteile
+  
 **2** Abdeckungen für die Lautsprecher, Lochplatine  
 **1** Potiknopf, schlicht oder extravagant  
 **1** USB-Buchse, evtl. recycled vom USB-Hub, isoliert, mit Anschlusskabel  
 **1** AUX-Buchse, 3,5mm Klinke, isoliert, mit Anschlusskabel  
 
 ### Und natürlich...
+  
 - Netzteil, 5V 1A mit USB-Kabel.
 
 [Hier geht es weiter](Optiboot).
