@@ -49,7 +49,7 @@ Gibt es auch zum [Runterladen](https://github.com/NikolaiRadke/NOKO/blob/master/
 **1** Wannenstecker mit Buchse, 10-polig  
 **1** Kabel mit Abschirmung, zweiadrig, ca. 0,5m  
 
-###Hülle
+### Hülle
 
 **1** Gehäuse ca. 170x131x34mm  
 **1** Fleecestoff Meterware, ca. 40cm  
