@@ -39,6 +39,7 @@ Links ist das Innenleben meines allerersten NOKOs. Er unterschied sich in etlich
 * Kein über USB beschreibbares MP3-Modul (WT5001)  
 * Kein EEPROM, also keine Schimpfwörter, Sprüche und Zitate  
 * Kein AUX  
+* Keine gedruckte (kommende) Schaltung  
   
 Aber dennoch war er ein witziges Kerlchen, bis er nach einem Hardwaredefekt recycled wurde.
   
