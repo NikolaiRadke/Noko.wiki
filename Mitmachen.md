@@ -21,11 +21,11 @@ Ich bin sehr gespannt auf die Reaktionen. Bisher erfreut sich der kleine Racker 
 Von meiner Seite aus wird gerade an einem Programm zum **Firmwareupdate** gearbeitet, damit auch völlig Fachfremde eine neue Software aufspielen können. Es soll ja nicht bei **Version 1.0** bleiben. Genau genommen gibt es das schon für Linux (und somit wohl auch Mac), das Tool für Windows hat aber noch keine schicke Benutzeroberfläche. Hat jemand Ideen? 
 
 Der nächste NOKO soll einige Änderungen bekommen, die hier natürlich auch dokumentiert werden:
-* Eine vernünftige Erdung der Antenne.  
-* Eventuell wieder einen neuen Verstärker.  
-* Ein MOSFET für das ungeheuer stromgierige JQ6500-Modul.  
-* Die Erdung nicht genutzter Analogeingänge - Testweise, die Meinungen darüber sind unterschiedlich.  
-* Automatisches Stellen der Uhrzeit via RDS.  
+* Eine einzelne Platine, gedruckt - **Check**
+* Kein Regulator, alles läuft auf 5V - **Check**
+* Busy wird analog ausgelesen - **Check**
+* Mehr Sprachdateien - Folgt Anfang des Jahres.
+* Automatisches Stellen der Uhrzeit via RDS - Irgendwann... 
 
 ### ...und zum Schluss
 ...geht es hier zum [Feedback](Feedback) - Dinge die anderen Bastlern aufgefallen sind.  
