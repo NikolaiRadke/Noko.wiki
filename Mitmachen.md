@@ -31,7 +31,17 @@ Der nächste NOKO soll einige Änderungen bekommen, die hier natürlich auch dok
 Im Laufe der Entwicklungsjahre hat sich viel getan:  
   
 ![Erster NOKO](http://www.nikolairadke.de/NOKO/Erster_NOKO.png) ![Letzter NOKO](http://www.nikolairadke.de/NOKO/Letzter_NOKO.png)
-
+  
+Links ist das Innenleben meines allerersten NOKOs. Er unterschied sich in etlichen Punkten zum rechten NOKO:
+  
+* Nur ein Lautsprecher, Mono-Verstärker  
+* Kein RDS-fähiges Radio (TEA5767)  
+* Kein über USB beschreibbares MP3-Modul (WT5001)  
+* Kein EEPROM, also keine Schimpfwörter, Sprüche und Zitate  
+* Kein AUX  
+  
+Aber dennoch war er ein witziges Kerlchen, bis er nach einem Hardwaredefekt recycled wurde.
+  
 ### ...und zum Schluss
 ...geht es hier zum [Feedback](Feedback) - Dinge die anderen Bastlern aufgefallen sind.  
 ...und hier zu den [Danksagungen](Danke). 
