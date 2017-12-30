@@ -1,8 +1,8 @@
-#Einkaufsliste
+# Einkaufsliste
 
 Gibt es auch zum [Runterladen](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_Einkaufsliste.pdf).
 
-###Technik
+### Technik
 
 **1** Arduino Nano  
 **1** Serielles (I2C) LC-Display, 20x04 Zeilen  
@@ -62,7 +62,7 @@ Gibt es auch zum [Runterladen](https://github.com/NikolaiRadke/NOKO/blob/master/
 **1** Tube Textilkleber  
 **1** (Optional) Reißverschluss, 26cm, nicht teilbar  
 
-###Weiteres
+### Weiteres
 **+** Schaltlitze in diversen Farben, 0,22mm², ggf. starres Kabel für feste Brücken  
 **1** Kabelschelle  
 **1** Netzteil, USB, 5V 1A  
