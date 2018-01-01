@@ -4,6 +4,9 @@ Im Laufe der Zeit gibt es immer kleine Änderungen - naja, Fehlerkorrekturen, um
 
 Die Änderungen an der Software werden ja bereits dokumentiert: https://github.com/NikolaiRadke/NOKO/blob/master/NEWS.md
 
+## 2018
+* **01.01.2018** Frohes 2018 an alle NOKO-Freunde! Seit gespannt auf die neue Platine und ein erweitertes Sprachset!  
+  
 ## 2017
 * **30.12.2017** Kleine Schönheitskorrekturen. Ein Ausblick auf die kommende NOKO-Generation wurde hinzugefügt.  
 * **11.11.2017** Auf der [oberen Platine](https://github.com/NikolaiRadke/NOKO/wiki/1_Obere_Platine) fehlten zwei Unterbrechungen zwischen Sensor und Stecker S1. Die Grafiken wurden geändert. Zudem wurde eine Grafik zum Anlöten der externen Antenne für das Radio ergänzt.  
