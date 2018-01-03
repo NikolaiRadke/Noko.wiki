@@ -42,7 +42,8 @@ Mutige, die ganz sicher sind, NOKO nicht mehr öffnen zu müssen, können diesen
 
 ### Und fertig!    
 
-Naja. Fast.  
-Ein paar kleine Schritte sind noch zu erledigen, und zwar im letzten Kapitel mit dem bedeutungsvollen Namen [Fertig!](Fertig). Dort gibt es auch ein Foto vom NOKO aus diesem Wiki.  
+Wirklich?  
+Ein paar kleine Schritte sind noch zu erledigen, und zwar im letzten Kapitel mit dem bedeutungsvollen Namen [Fertig!](Fertig). Dort gibt es auch ein Foto vom NOKOlino aus diesem Wiki.  
+  
  
 
