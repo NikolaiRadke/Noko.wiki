@@ -75,7 +75,7 @@ Mehreren Berichten zufolge funktioniert das Beschrieben der EEPROMs auf diesem W
 
 Das EEPROM ist jetzt vorbereitet. Die Hörspiele müssen sich im Verzeichnis **001** befinden und die Namen **227.mp3** bis maximal **322.mp3** tragen. Kopierreihenfolge beachten! 
   
-**Hinweis:** Wer noch das alte Sprachset bis Firmware **301117** verwendet, muss leider alle Dateien in **112.mp3** bis **151.mp3** umbenennen. Das klingt lästig, dauert aber tatsächlich nur etwa 2 Minuten.  
+**Hinweis:** Wer noch das alte Sprachset **VoiceSet_111** bis Firmware **301117** verwendet, muss leider alle Dateien in **112.mp3** bis **151.mp3** umbenennen. Das klingt lästig, dauert aber tatsächlich nur etwa 2 Minuten.  
 
 ### NOKO.ino
 Zuletzt wird die eigentliche Software angepasst. Wurden die Hörspiele zuvor in der Zeile  
