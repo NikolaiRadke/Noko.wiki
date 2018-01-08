@@ -73,7 +73,9 @@ Mehreren Berichten zufolge funktioniert das Beschrieben der EEPROMs auf diesem W
 
 ### SD-Karte
 
-Das EEPROM ist jetzt vorbereitet. Die Hörspiele müssen sich im Verzeichnis **001** befinden und die Namen **112.mp3** bis maximal **207.mp3** tragen. Kopierreihenfolge beachten!
+Das EEPROM ist jetzt vorbereitet. Die Hörspiele müssen sich im Verzeichnis **001** befinden und die Namen **227.mp3** bis maximal **322.mp3** tragen. Kopierreihenfolge beachten! 
+  
+**Hinweis:** Wer noch das alte Sprachset bis Firmware **301117** verwendet, muss leider alle Dateien in **112.mp3** bis **151.mp3** umbenennen. Das klingt lästig, dauert aber tatsächlich nur etwa 2 Minuten.  
 
 ### NOKO.ino
 Zuletzt wird die eigentliche Software angepasst. Wurden die Hörspiele zuvor in der Zeile  
@@ -132,43 +134,43 @@ Diese Hörspiele sind Freeware und können frei in meinem [Google Drive](https:/
 
 |Datei   |Autor  |Titel |
 |--------|--------|------|
-|112.mp3 | Tatort | 13 |
-|113.mp3 | Tatort | Anatomie des Todes|
-|114.mp3 | Tatort | Autsystem |
-|115.mp3 | Tatort | Calibra |
-|116.mp3 | Tatort | Currykill |
-|117.mp3 | Tatort | Dancing Queen |
-|118.mp3 | Tatort | Das grüne Zimmer |
-|119.mp3 | Tatort | Die Katze des Libanesen |
-|120.mp3 | Tatort | Exit |
-|121.mp3 | Tatort | Geisterstunde |
-|122.mp3 | Tatort | Grauzone |
-|123.mp3 | Tatort | Kurschatten |
-|124.mp3 | Tatort | Malina |
-|125.mp3 | Tatort | Stand der Dinge |
-|126.mp3 | Tatort | Totentanz |
-|127.mp3 | Tatort | Wallfahrt |
-|128.mp3 | Tatort | Wasser bis zum Hals |
-|129.mp3 | Tatort | Wilde Tiere |
-|130.mp3 | Tatort | Winterliebe |
-|131.mp3 | Tobias Steinfeld | 25 |
-|132.mp3 | Cornelia Funke | Herr der Diebe 1 |
-|133.mp3 | Cornelia Funke | Herr der Diebe 2 |
-|134.mp3 | Cornelia Funke | Herr der Diebe 3 |
-|135.mp3 | Christoph Buggert | Der blaue Vogel |
-|136.mp3 | Claudia Weber | Der Schneekugelmacher |
-|137.mp3 | Die Fallers | Junggesellenabschied |
-|138.mp3 | Eugen Egner | Olga La Fong |
-|139.mp3 | Frederico Jeanmaire | Leichter als Luft |
-|140.mp3 | Herbert Beckmann | Kickback |
-|141.mp3 | Holger Boehme | Der Kormoran |
-|142.mp3 | Jens Rachut | Da oben ist es voll |
-|143.mp3 | Mariann Kaiser | Ferienwohnungen für Vögel |
-|144.mp3 | Paul Barz | Bombenrolle |
-|145.mp3 | Rainer Puchert | Mondgelichter |
-|146.mp3 | Rainer Schildberger | Ich bin Du |
-|147.mp3 | Rainer Schildberger | Nervenkostüm |
-|148.mp3 | Richard Faber | Dracula und der Nerd |
-|149.mp3 | Schröppel/Karau | Conan Baby |
-|150.mp3 | Stefan Ripplinger | Die Gräber leeren sich |
-|151.mp3 | Stuart Kummer | 300% und die Scheiße mit dem Schulgarten |
+|227.mp3 | Tatort | 13 |
+|228.mp3 | Tatort | Anatomie des Todes|
+|229.mp3 | Tatort | Autsystem |
+|230.mp3 | Tatort | Calibra |
+|231.mp3 | Tatort | Currykill |
+|232.mp3 | Tatort | Dancing Queen |
+|233.mp3 | Tatort | Das grüne Zimmer |
+|234.mp3 | Tatort | Die Katze des Libanesen |
+|235.mp3 | Tatort | Exit |
+|236.mp3 | Tatort | Geisterstunde |
+|237.mp3 | Tatort | Grauzone |
+|238.mp3 | Tatort | Kurschatten |
+|239.mp3 | Tatort | Malina |
+|240.mp3 | Tatort | Stand der Dinge |
+|241.mp3 | Tatort | Totentanz |
+|242.mp3 | Tatort | Wallfahrt |
+|243.mp3 | Tatort | Wasser bis zum Hals |
+|244.mp3 | Tatort | Wilde Tiere |
+|245.mp3 | Tatort | Winterliebe |
+|246.mp3 | Tobias Steinfeld | 25 |
+|247.mp3 | Cornelia Funke | Herr der Diebe 1 |
+|248.mp3 | Cornelia Funke | Herr der Diebe 2 |
+|249.mp3 | Cornelia Funke | Herr der Diebe 3 |
+|250.mp3 | Christoph Buggert | Der blaue Vogel |
+|251.mp3 | Claudia Weber | Der Schneekugelmacher |
+|252.mp3 | Die Fallers | Junggesellenabschied |
+|253.mp3 | Eugen Egner | Olga La Fong |
+|254.mp3 | Frederico Jeanmaire | Leichter als Luft |
+|255.mp3 | Herbert Beckmann | Kickback |
+|256.mp3 | Holger Boehme | Der Kormoran |
+|257.mp3 | Jens Rachut | Da oben ist es voll |
+|258.mp3 | Mariann Kaiser | Ferienwohnungen für Vögel |
+|259.mp3 | Paul Barz | Bombenrolle |
+|260.mp3 | Rainer Puchert | Mondgelichter |
+|261.mp3 | Rainer Schildberger | Ich bin Du |
+|262.mp3 | Rainer Schildberger | Nervenkostüm |
+|263.mp3 | Richard Faber | Dracula und der Nerd |
+|264.mp3 | Schröppel/Karau | Conan Baby |
+|265.mp3 | Stefan Ripplinger | Die Gräber leeren sich |
+|266.mp3 | Stuart Kummer | 300% und die Scheiße mit dem Schulgarten 
