@@ -1,6 +1,6 @@
 # NOKO-Monster
 
-Stand: 08.01.2018 - [Neues im Wiki](https://github.com/NikolaiRadke/NOKO/wiki/Neues-im-Wiki) 
+Stand: 08.01.2018 - [Neues im Wiki](https://github.com/NikolaiRadke/NOKO/wiki/Neues-im-Wiki)  
 **Das neue Voice Set ist online. Das Wiki wird in Kürze angepasst.**
 
 **Hey Du! Komm mal her!**  
