@@ -79,15 +79,19 @@ Die Voreinstellungen werden nun in das EEPROM geschrieben. Neugierige können ü
 Nun wird der eigentliche Sketch fällig. Auch hier müssen einige kleine Anpassungen vorgenommen werden.
 
 1. Den Sketch *NOKO.ino* öffnen.
-2. Optionale Features deaktivieren. Das sind das Radio, das 24LC256-EEPROM und die Hörspiele. Dazu müssen diese drei Zeilen am Anfang des Sketches auskommentiert werden:
+2. Optionale Features deaktivieren. Das sind das Radio, das 24LC256-EEPROM und die Hörspiele. Dazu müssen diese drei Zeilen am Anfang des Sketches entsprechend auskommentiert werden:
 ```
 #define def_radio           // Using Radio?
 #define def_external_eeprom // Using external EEPROM?
 #define def_stories         // Stories on SD card?
 ``` 
+3. Voice Set auswählen. Wird noch das alte Voice Set mit 111 Dateien verwendet, muss die Kommentierung angepasst werden:
+```
+#define voice_set_111   // Old set with 111 files
+//#define voice_set_226 // New set with 235 files
+```
 
-3. Display anpassen. NOKO kann die Adresse selbst ermitteln. Das ist auch voreingestellt. Ist die Adresse unbekannt oder passt nicht, da ein anderer Port Expander verwendet wird, den [I2C-Scanner](https://github.com/NikolaiRadke/NOKO/tree/master/src/tools/I2C_Scanner) oder [NOKO Diagnostics](https://github.com/NikolaiRadke/NOKO/tree/master/src/tools/NOKO_Diagnostics) verwenden und eine eigene Adresse eintragen.
-
+4. Display anpassen. NOKO kann die Adresse selbst ermitteln. Das ist auch voreingestellt. Ist die Adresse unbekannt oder passt nicht, da ein anderer Port Expander verwendet wird, den [I2C-Scanner](https://github.com/NikolaiRadke/NOKO/tree/master/src/tools/I2C_Scanner) oder [NOKO Diagnostics](https://github.com/NikolaiRadke/NOKO/tree/master/src/tools/NOKO_Diagnostics) verwenden und eine eigene Adresse eintragen.
 ``` 
 #define display_address 0x00    // Autodetect
 //#define display_address 0x27  // Blue 
