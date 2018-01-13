@@ -5,6 +5,7 @@ Im Laufe der Zeit gibt es immer kleine Änderungen - naja, Fehlerkorrekturen, um
 Die Änderungen an der Software werden ja bereits dokumentiert: https://github.com/NikolaiRadke/NOKO/blob/master/NEWS.md
 
 ## 2018
+* **13.01.2018** Das Wiki wurde für das neue Voice Set angepasst.  
 * **08.01.2018** Das neue Voice Set ist online! NOKO kann jetzt deutlich mehr Sätze pöbeln - äh - sagen.  
 * **01.01.2018** Frohes 2018 an alle NOKO-Freunde! Seit gespannt auf die neue Platine und ein erweitertes Sprachset!  
   
