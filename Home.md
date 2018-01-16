@@ -2,6 +2,7 @@
 
 Stand: **16.01.2018** - Liebe NOKO-Freunde, gestern wurde die neue Platine bestellt. Damit würde der Bau sehr viel leichter und schneller gehen. Sobald sie ausreichend getestet wurde, wird es eine günstige Bezugsmöglichkeit geben. Bis dahin bitte ich um ein paar Tage Geduld.  
   
+  
 **Hey Du! Komm mal her!**  
 So oder ähnlich begrüßt NOKO Menschen um ihn herum. Schön, dass er wohl gerade einen neuen Freund gefunden hat. NOKO ist ein multifunktionales Monster mit einem Arduino Nano als Mikrocontroller, Display, Uhr, Radio, MP3-Player, Bedienelementen, Akku, Sprachset und vielen Gimmicks, verpackt in ein knuffiges Monsterkostüm - stabil, liebenswert und manchmal auch lästig. Ganz, wie man ihn haben möchte. Ihn, Sie, Es - die Entscheidung hängt nur vom Sprachset ab. In diesem Repository ist NOKO ein Kerl, ein echter Racker! Ein Freund für's Leben und ein Begleiter durch Tag und Nacht. Alles was er braucht ist ab und zu ein bisschen Strom.  
 ![NOKO stilisiert](http://www.nikolairadke.de/NOKO/noko.png)
