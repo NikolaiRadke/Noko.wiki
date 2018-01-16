@@ -4,7 +4,7 @@
 
 - Arduino Nano 
 - Serielles (I2C) LC-Display, 20x4 Zeilen  
-- Echtzeituhr DS3231 mit EEPROM AH24C32  
+- Echtzeituhr DS3231 mit EEPROM AT24C32  
 - MP3-Modul JQ6500-28p   
 - Ultraschallsensor HC-SR04  
 - Akku 1800mAh, 81x50x4mm  
