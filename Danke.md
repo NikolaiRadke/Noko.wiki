@@ -13,6 +13,7 @@ Und an die Communitiy für Verbesserungen und Fehlerkorrekturen:
 * **Hein-Peter Malzahn** für viele Fehlerkorrekturen im Wiki und im GitHub.
 * **David Feindel** für Fehlerkorrekturen.  
 * **Reinhard Hund** für Fehlerkorrekturen.  
+* **Rald Warmuth** für Fehlerkorrekturen.  
 * **Ronny Roscher** für das Aufspüren eines lästigen Fehlers.
 * **Thomas "Crayfish68"** für das Auffinden fehlender Unterbrechungen.  
 * **Die Issue-Community**.  
