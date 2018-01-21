@@ -1,6 +1,6 @@
 # NOKO-Monster
 
-Stand: **16.01.2018** - Liebe NOKO-Freunde, gestern wurde die neue Platine bestellt. Damit würde der Bau sehr viel leichter und schneller gehen. Sobald sie ausreichend getestet wurde, wird es eine günstige Bezugsmöglichkeit geben. Bis dahin bitte ich um ein paar Tage Geduld.  
+**Stand: 16.01.2018** - Liebe NOKO-Freunde, gestern wurde die neue Platine bestellt. Damit würde der Bau sehr viel leichter und schneller gehen. Sobald sie ausreichend getestet wurde, wird es eine günstige Bezugsmöglichkeit geben. Bis dahin bitte ich um ein paar Tage Geduld.  
   
   
 **Hey Du! Komm mal her!**  
