@@ -46,7 +46,7 @@ Links ist das Innenleben meines allerersten NOKOs. Er unterschied sich in etlich
 
 Am 23.01.2018 bekam ich 15 Platinen, die nun getestet werden. Wenn alles klappt, wie es sollte, dann kommt auch bald ein neues Wiki. Das alte bleibt natürlich weiterhin bestehen, wer sich lieber an ein Oldschool-NOKO wagen möchte.
 
-So sieht die aktuelle Platine aus. Sie ist **8x10cm** groß und arbeitet komplett mit 5V (Vorder- und Rückseite):
+So sieht die aktuelle Platine aus. Sie ist **8x10cm** groß und arbeitet komplett mit 5V (Vorder- und Rückseite):  
 [NOKOs PCB](http://www.nikolairadke.de/NOKO/noko_pcb.png)  
   
 Aber dennoch war er ein tolles und witziges Kerlchen, bis er nach einem Hardwaredefekt recycled wurde.
