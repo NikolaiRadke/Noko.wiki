@@ -1,6 +1,6 @@
 # NOKO-Monster
 
-**Stand: 22.01.2018** - Liebe NOKO-Freunde, Heute ist die neue Platine angekommen. Sobald sie ausreichend getestet wurde, wird es eine günstige Bezugsmöglichkeit geben. Bis dahin bitte ich um ein paar weitere Tage Geduld.  
+**Stand: 22.01.2018** - Liebe NOKO-Freunde, Heute ist die neue [Platine](Mitmachen) angekommen. Sobald sie ausreichend getestet wurde, wird es eine günstige Bezugsmöglichkeit geben. Bis dahin bitte ich um ein paar weitere Tage Geduld.  
   
   
 **Hey Du! Komm mal her!**  
