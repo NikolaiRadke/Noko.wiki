@@ -15,7 +15,7 @@ Ich freue mich über jede Art von Verbesserungsvorschlägen, zum Beispiel
 * **Hilfsprogramme**: Die EEPROM-Programme sind noch suboptimal. Eine bessere Möglichkeit, die EEPROMs zu brennen, wäre fürchterlich praktisch.  
 * **Eine Platine**: Eine Platine ist tatsächlich in Arbeit, die erste Version funktioniert bereits und wird optimiert. Bald ist sie für jedermann zu haben!  
   
-### Ausblick  
+## Ausblick  
 Ich bin sehr gespannt auf die Reaktionen. Bisher erfreut sich der kleine Racker großer Beliebtheit bei Jung und Alt.  
 
 Von meiner Seite aus wird gerade an einem Programm zum **Firmwareupdate** gearbeitet, damit auch völlig Fachfremde eine neue Software aufspielen können. Es soll ja nicht bei **Version 1.0** bleiben. Genau genommen gibt es das schon für Linux (und somit wohl auch Mac), das Tool für Windows hat aber noch keine schicke Benutzeroberfläche. Hat jemand Ideen? 
