@@ -25,14 +25,14 @@ Der nächste NOKO soll einige Änderungen bekommen, die hier natürlich auch dok
 * Kein Regulator, alles läuft auf 5V - **Check**  
 * Eine Alternative zum Hub - **Check**  
 * Busy wird analog ausgelesen - **Check**  
-* Mehr Sprachdateien - Folgt Anfang des Jahres.  
+* Mehr Sprachdateien - **Check**  
 * Automatisches Stellen der Uhrzeit via RDS - Irgendwann... 
   
 Im Laufe der Entwicklungsjahre hat sich viel getan:  
   
 ![Erster NOKO](http://www.nikolairadke.de/NOKO/Erster_NOKO.png) ![Letzter NOKO](http://www.nikolairadke.de/NOKO/Letzter_NOKO.png)
   
-Links ist das Innenleben meines allerersten NOKOs. Er unterschied sich in etlichen Punkten zum rechten NOKO:
+Links ist das Innenleben meines allerersten NOKOs. Er unterschied sich in etlichen Punkten zum rechten NOKO, aber auch das ist noch nicht die neuste Version:
   
 * Nur ein Lautsprecher, Mono-Verstärker  
 * Kein RDS-fähiges Radio (TEA5767)  
@@ -40,9 +40,16 @@ Links ist das Innenleben meines allerersten NOKOs. Er unterschied sich in etlich
 * Kein USB-HUB    
 * Kein zusätzliches EEPROM, also keine Schimpfwörter, Sprüche und Zitate  
 * Kein AUX  
-* Keine gedruckte (kommende) Schaltung  
+* Keine gedruckte Schaltung  
   
-Aber dennoch war er ein witziges Kerlchen, bis er nach einem Hardwaredefekt recycled wurde.
+### NOKOs PCB
+
+Am 23.01.2018 bekam ich 15 Platinen, die nun getestet werden. Wenn alles klappt, wie es sollte, dann kommt auch bald ein neues Wiki. Das alte bleibt natürlich weiterhin bestehen, wer sich lieber an ein Oldschool-NOKO wagen möchte.
+
+So sieht die aktuelle Platine aus. Sie ist **8x10cm** groß und arbeitet komplett mit 5V (Vorder- und Rückseite):
+[NOKOs PCB](http://www.nikolairadke.de/NOKO/noko_pcb.png)  
+  
+Aber dennoch war er ein tolles und witziges Kerlchen, bis er nach einem Hardwaredefekt recycled wurde.
   
 ### ...und zum Schluss
 ...geht es hier zum [Feedback](Feedback) - Dinge die anderen Bastlern aufgefallen sind.  
