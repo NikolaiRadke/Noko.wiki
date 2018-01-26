@@ -24,7 +24,7 @@ Gibt es auch zum [Runterladen](https://github.com/NikolaiRadke/NOKO/blob/master/
 **1** 3,5mm AUX-Klinkenbuchse, isoliert mit Anschlusskabel  
 **4** Taster, flach und breit und **1** LED *oder*  
 **3** Taster und **1** Taster-LED für die Nase (empfohlen)  
-**1** R 330 (LED-Vorwiderstand)  
+**1** R 300 (LED-Vorwiderstand)  
 **1** L4940V5 Spannungsregulator  
 **1** TDA7053a DIP (kein Sockel!)  
 **1** MOSFET IRF5305  
