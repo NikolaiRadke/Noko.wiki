@@ -1,6 +1,6 @@
 # NOKO-Monster
 
-**Stand: 22.01.2018** - Liebe NOKO-Freunde, Heute ist die neue [Platine](Mitmachen) angekommen. Sobald sie ausreichend getestet wurde, wird es eine günstige Bezugsmöglichkeit geben. Bis dahin bitte ich um ein paar weitere Tage Geduld. [Neues](Neues-im-Wiki)  
+**Stand: 04.02.2018** - Liebe NOKO-Freunde, die Platine funktioniert soweit! Es sind noch ein paar kleine Problemchen mit dem Hub übrig, aber lauffähig ist sie allemal. Mit der nächstes Version sollten dann alle kleine Fehlerchen beseitigt sein. [Neues](Neues-im-Wiki)  
   
   
 **Hey Du! Komm mal her!**  
