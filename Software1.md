@@ -76,7 +76,7 @@ Die Voreinstellungen werden nun in das EEPROM geschrieben. Neugierige können ü
 
 ## NOKO.ino
 
-Nun wird der eigentliche Sketch fällig. Auch hier müssen einige kleine Anpassungen vorgenommen werden.
+Nun wird der eigentliche Sketch fällig. Auch hier müssen einige kleine Anpassungen vorgenommen werden. In diesem Wiki wird die Version **V1.0** im Ordner V10 verwendet. V2.0 ist für kommende NOKOs mit Platine gedacht und funktionieren hier nicht.  
 
 1. Den Sketch *NOKO.ino* öffnen.
 2. Optionale Features deaktivieren. Das sind das Radio, das 24LC256-EEPROM und die Hörspiele. Dazu müssen diese drei Zeilen am Anfang des Sketches entsprechend auskommentiert werden:
