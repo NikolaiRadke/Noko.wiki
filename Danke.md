@@ -26,7 +26,7 @@ Verwendete Ressourcen:
 - **RTC Library** - [Wagner Sartori Junior](https://github.com/trunet/DS3231RTC)   
 - **JQ6500 Library** - [James Sleeman](https://github.com/sleemanj/JQ6500_Serial)  
 - **Si4703 Library** - [Gary Bell](https://github.com/whiteneon/Si4703_FMRadio)     
-- **NewTone Library** - [Tim Eckel](https://bitbucket.org/teckel12/arduino-new-tone/wiki/Home)  
+- **TimerFreeTone Library** - [Tim Eckel](https://bitbucket.org/teckel12/arduino-timer-free-tone/wiki/Home)  
 - **Time Library** - [Michael Margolis](https://github.com/michaelmargolis/arduino_time/tree/master/Time)  
 - **Clock Font** - [Ishan Karve](http://karve.in/?p=59)  
 - **Hülleninspiration - Ninni** - [RevoluzZa Blog](http://blog.revoluzzza.com/2009/02/25/tutorial-hopw-to-sew-a-revoluzzzionary-monster-wie-man-ein-revoluzzzionares-monster-naht/)  
