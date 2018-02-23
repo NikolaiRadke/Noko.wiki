@@ -21,6 +21,7 @@ Disk0 ist somit vorbereitet. Um die Texte in das EEPROM zu brennen, muss zunäch
 #define stories 40 // Max 95
 ```  
 Darüber hinaus müssen die Spiellängen der einzelnen Hörspiele eingegeben werden:
+**Das ist seit Firmware 230218 nicht mehr notwendig!**   
 ```
 // Length of stories - mm:ss
 const uint8_t stories_length[]={53,6, 45,6, 53,23,...
