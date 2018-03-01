@@ -1,6 +1,7 @@
 # NOKO-Monster
 
-**Stand: 23.02.2018** - Liebe NOKO-Freunde, die Platine funktioniert soweit! Ein neuer Fork mit Wiki werden folgen. [Neues](Neues-im-Wiki)  
+**Stand: 01.03.2018** - Liebe NOKO-Freunde,  
+die Platine funktioniert, nun wird an einem neuen Gehäuse, dass sich jeder selber drucken kann, gearbeitet. Die Brotdosenvariante ist natürlich weiterhin möglich. Ein neuer Fork mit Wiki werden folgen. [Neues](Neues-im-Wiki)  
   
   
 **Hey Du! Komm mal her!**  
