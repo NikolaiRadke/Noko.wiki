@@ -8,14 +8,14 @@ Bis zu **95** Hörspiele können mit Titel- und Autorenbeschreibung sowie der Sp
 
 In diesem Repository sind die Texte für 40 vorgeschlagene Freeware-Hörspiele vorhanden, die, wie im Kapitel vorher vorgeschlagen, [hier](https://drive.google.com/folderview?id=0B0AV3RXmniqqaHRnMm5xd2pjTXc&usp=drive_web) heruntergeladen werden können. Wer sich mit dieser ganz erlesenen Auswahl der Hörspiele zufrieden gibt, braucht nichts weiter zu verändern. Eine Liste der vorgeschlagenen Hörspiele befindet sich am Ende dieses Kapitels.  
 
-Die Angaben zu den Hörspielen sind als **2x20** Zeichen-Blöcke in der Datei **Disk0** im Verzeichnis ` NOKO > write_eeprom ` untergebracht.
+Die Angaben zu den Hörspielen sind als **2x20** Zeichen-Blöcke in der Datei **Disc0** im Verzeichnis ` NOKO > write_eeprom ` untergebracht.
 
-### Disk0, NOKO_EEPROM_Disk0.ino und write_Disk0
+### Disc0, NOKO_EEPROM_Disc0.ino und write_Disc0
 Jedem Hörspiel stehen nun 20 Zeichen für den **Titel** und weitere 20 Zeichen für den **Autoren** zur Verfügung. Es müssen genau 20 sein, nicht benötigte Zeichen werden durch Leerzeichen ersetzt. Nach den 20 Zeichen folgt sogleich der nächste Eintrag, ohne Return. Die Datei ist sozusagen eine einzige lange Zeichenkette. 
 
 Die Datei kann nun mit weiteren Einträgen ergänzt oder auch komplett ersetzt werden. Dazu wird ein (vernünftiger!) Editor benötigt. Immer abwechselnd Titel und Autoren eintragen und die Anzahl der Hörspiele mitzählen. Speichern.
 
-Disk0 ist somit vorbereitet. Um die Texte in das EEPROM zu brennen, muss zunächst der Sketch **NOKO_EEPROM_Disk0.ino** auf den Arduino geladen werden. Diese Datei muss, sofern die Anzahl der Hörspiele geändert wurde, in folgender Weise angepasst werden:
+Disc0 ist somit vorbereitet. Um die Texte in das EEPROM zu brennen, muss zunächst der Sketch **NOKO_EEPROM_Disc0.ino** auf den Arduino geladen werden. Diese Datei muss, sofern die Anzahl der Hörspiele geändert wurde, in folgender Weise angepasst werden:
 ```
 // Number of Stories
 #define stories 40 // Max 95
@@ -43,8 +43,8 @@ Möglicherweise ist NOKO an einem anderen **USB-Port** verbunden. Das kann leich
 
 4. In das Verzeichnis ` /NOKO/write_eeprom ` wechseln.
 
-5. Die Datei Disk0 wird nun mit dem Kommando
-``` ./write_Disk0 > /dev/ttyUSB0 ```
+5. Die Datei Disc0 wird nun mit dem Kommando
+``` ./write_Disc0 > /dev/ttyUSB0 ```
 in das EEPROM geschrieben. Dabei sollten die RX- und TX-LED das Arduinos hektisch blinken. Nach einer kurzen Weile ist das Programm beendet und das EEPROM beschrieben.  
 
 **Windows:**  
@@ -53,8 +53,8 @@ in das EEPROM geschrieben. Dabei sollten die RX- und TX-LED das Arduinos hektisc
 
 2. In das Verzeichnis ` /NOKO/write_eeprom ` wechseln.
 
-3. Die Datei Disk0 nun mit dem Kommando  
-``` write_Disk0 > COM1 ```
+3. Die Datei Disc0 nun mit dem Kommando  
+``` write_Disc0 > COM1 ```
 schreiben lassen. Möglicherweise ist NOKO an einem anderen **USB-Port** verbunden. Das kann leicht unter ` Werkzeuge > Ports` herausgefunden werden. Ggf. muss also **COM1** durch **COM2** o.ä. ersetzt werden. Wird das Programm nun gestartet, sollten die RX- und TX-LED das Arduinos hektisch blinken. Nach einer kurzen Weile ist das Programm beendet und das EEPROM beschrieben.  
 
 **Windows 8:**  
@@ -64,8 +64,8 @@ Mehreren Berichten zufolge funktioniert das Beschrieben der EEPROMs auf diesem W
 **Windows 10:**  
 
 1. Zunächst muss die Baud-Rate eingestellt werden. Dazu muss für  
-**NOKO_EEPROM_Disk0** die **Zeile 65** und in
-**NOKO_Disk1** die **Zeile 17** auskommentiert werden.  
+**NOKO_EEPROM_Disc0** die **Zeile 65** und in
+**NOKO_Disc1** die **Zeile 17** auskommentiert werden.  
 
 2. Hierfür werden Administrator-Rechte benötigt. *Rechtsklick Start* -> *Gerätemanager* -> *Anschlüsse* -> *USB Serial Port (COMX)* -> *Rechtsklick Eigenschaften* -> *Anschlusseinstellungen* -> *Bits pro Sekunde* auf **115200** stellen.
 
@@ -93,9 +93,9 @@ Im 24LC256-EEPROM befinden sich Texte, die NOKO ab und an auf seinem Display aus
 * 100 *Wusstest Du schon, dass...*-Phrasen.
 * 100 Zitate. Leider ohne Quelle. Aus Platzgründen auf dem Display. Schande über mich.
 
-### Disk1, NOKO_Disk1.ino und write_Disk1
+### Disc1, NOKO_Disc1.ino und write_Disc1
 
-Analog zu den Hörspielen liegen die Daten in der Datei *Disk1*. Wer mag, kann meine Texte übernehmen oder einfach neue schreiben. Auch hier gilt: Disk1 ist eine einzige lange Zeichenkette, Leerzeichen müssen gesetzt werden, die Return-Taste ist tabu. Die einzelnen Blöcke befinden sich wie folgt in der Datei:
+Analog zu den Hörspielen liegen die Daten in der Datei *Disc1*. Wer mag, kann meine Texte übernehmen oder einfach neue schreiben. Auch hier gilt: Disc1 ist eine einzige lange Zeichenkette, Leerzeichen müssen gesetzt werden, die Return-Taste ist tabu. Die einzelnen Blöcke befinden sich wie folgt in der Datei:
 
 * **0000-3999** für den Schimpfwortgenerator:  
   **0000-0999** 10 Zeichen für ein Adjektiv. Ist es männlich, wird ein "r" angehängt.  
@@ -114,8 +114,8 @@ Analog zu den Hörspielen liegen die Daten in der Datei *Disk1*. Wer mag, kann m
 
 Wenn es weniger Elemente sein sollen, müssen entsprechend die Startadressen in *NOKO.ino* angepasst werden. Momentan benötigt der Schimpfwortgenerator 4000 Zeichen, daher ist die Phrasenadresse immer bei 4000. Die Adressen für Zitate und Gedichte müssen also in Zeile **95 und 96** angepasst werden.
 
-Um die Texte auf das EEPROM zu brennen, wird analog zu den Hörspielen vorgegangen, siehe oben. Der passende Skech ist **NOKO_Disk1.ino**, Das Kommando für die Hilfsprogramme heißt entsprechend  
-` ./write_Disk1 > ttyUSB0` bzw. `write_Disk1 > COM1`.  
+Um die Texte auf das EEPROM zu brennen, wird analog zu den Hörspielen vorgegangen, siehe oben. Der passende Skech ist **NOKO_Disc1.ino**, Das Kommando für die Hilfsprogramme heißt entsprechend  
+` ./write_Disc1 > ttyUSB0` bzw. `write_Disc1 > COM1`.  
 Das Brennen dauert ca. 20 Minuten. Geduld. EEPROMs sind langsam.  
 
 ### NOKO.ino
