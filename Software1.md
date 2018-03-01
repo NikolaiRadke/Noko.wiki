@@ -48,11 +48,11 @@ Leider ist unter Windows mit 1.6.9 oder älter das Plugin Link Time Optimization
 
 Nachdem die Datei gespeichert wurde, kann die IDE neu gestartet werden und die Einstellungen werden aktiv.
 
-## NOKO_EEPROM_Disk0.ino
+## NOKO_EEPROM_Disc0.ino
 
 Mit diesem Sketch werden die **Grundeinstellungen** in das EEPROM gebrannt. Des weiteren wird dieser Sketch auch verwendet, um Hörspieltitel und -längen im AT24C32-EEPROM auf dem Board der Echtzeituhr zu speichern. Dieses Feature ist optional und wird zu einem späteren Zeitpunkt behandelt.
 
-1. In der Arduino-IDE den Sketch *NOKO_EEPROM_Disk0.ino* öffnen.
+1. In der Arduino-IDE den Sketch *NOKO_EEPROM_Disc0.ino* öffnen.
 2. Die Zeile ``` #define def_stories // Stories on SD card? ``` auskommentieren. Das geht, indem man ``` // ``` an den Anfang der Zeile setzt.
 3. Ggf. die Zeitzone bei ``` #define zz 1          // Timezone 1 = MEZ ``` anpassen.
 4. Persönliche Daten eintragen: 
@@ -101,7 +101,7 @@ Nun wird der eigentliche Sketch fällig. Auch hier müssen einige kleine Anpassu
 Nun kann der Sketch auf den Arduino geladen und ein Prototyp gebaut werden. Wie das geht, wird im [nächsten Kapitel](Prototyp) beschrieben.
 
 ### Was bedeutet uint8_t requestFrom(uint8_t, uint8_t);?
-Beim Kompilieren gibt die IDE eine **Warnungmeldung** aus. Das ist nicht weiter schlimm und bedeutet lediglich, dass diese Funktion eigentlich eine Integer-Variable als Parameter benötigt, von mir aber nur ein Byte bekommt. So spare ich etwas Flash-Speicher. Funktioniert trotzdem.  
+Beim Kompilieren gibt die IDE eine **Warnmeldung** aus. Das ist nicht weiter schlimm und bedeutet lediglich, dass diese Funktion eigentlich eine Integer-Variable als Parameter benötigt, von mir aber nur ein Byte bekommt. So spare ich etwas Flash-Speicher. Funktioniert trotzdem.  
 
 ### Probleme beim Kompilieren von NOKO.ino?
 Kein Problem! Unter [howto_compile/precompiled](https://github.com/NikolaiRadke/NOKO/tree/master/howto_compile/precompiled) sind sämtliche Varianten auf Deutsch und Englisch bereits vorkompiliert und können direkt mit **AVRDude** auf den Arduino gespielt werden. Eine Anleitung dazu steht unter [howto_compile](https://github.com/NikolaiRadke/NOKO/tree/master/howto_compile). Für Linux gibt es noch ein GUI, was die Bedienung erheblich erleichtert.  
