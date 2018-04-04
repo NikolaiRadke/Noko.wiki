@@ -4,7 +4,7 @@
 
 Nun wird die eigentliche Kommunikation mit den Modulen hergestellt und die Geräte, bis auf den Verstärker, verknüpft.
 
-![Layout unten](http://www.nikolairadke.de/NOKO/NOKO_layout_up_data_wiki13.png)  
+![Layout unten](http://www.nikolairadke.de/NOKO/NOKO_layout_up_data_wiki_14.png)  
 [Vergrößern](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_layout_up_data.png)   
 
 * **Arduino**  
