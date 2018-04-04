@@ -26,7 +26,7 @@ Die Anregung für NOKOs mächtigen Körperbau enstammt dem Free Tutorial *Monste
 
 **9.** Rückseite der Länge nach in der Mitte durchschneiden. Aus dem Fleecestoff einen ca. **5cm** breiten Stoffstreifen ausschneiden. Diese **Lippe** verhindert das Zufusseln des Reißverschlusses. Reißverschluss mit der Öffnung nach oben zusammen mit der Lippe einnähen:  
 
-![Reissverschluss](http://www.nikolairadke.de/NOKO/reissverschluss8.png)  
+![Reissverschluss](http://www.nikolairadke.de/NOKO/reissverschluss_9.png)  
 
 Mutige, die ganz sicher sind, NOKO nicht mehr öffnen zu müssen, können diesen Schritt auch weglassen. Dann aber beim Zusammennähen der beiden Teile an eine **Wendeöffnung** denken.
 
