@@ -70,7 +70,7 @@ Aus Platzgründen werden die Elemente direkt gemäß [Schaltplan](https://github
 
 Damit wäre die Hauptplatine soweit fertig. Auch **Stecker S1** ist somit vollständig bestückt und sollte nun durchgemessen werden:
 
-![Stecker S1](http://www.nikolairadke.de/NOKO/NOKO_layout_s1_wiki8.png)  
+![Stecker S1](http://www.nikolairadke.de/NOKO/NOKO_layout_s1_wiki_9.png)  
 [Vergrößern](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_layout_s1.png)  
 
 Nach einem weiteren **Prüf- und Messmarathon** kann NOKO nun eingeschaltet werden. Er sollte sich mit zwei Tönen melden. Ist der Ultraschallsensor nahe genug vor seinem Erbauer, wird sich NOKO auch sprachlich melden. Ansonsten einfach seine Nase gedrückt halten. Wie NOKO nun ausführlich auf Radio, Hörspiele und MP3s getestet werden kann, wird in der [Anleitung](https://github.com/NikolaiRadke/NOKO/wiki/Anleitung) beschrieben.  
