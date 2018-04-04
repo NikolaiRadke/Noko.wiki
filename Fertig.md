@@ -1,7 +1,7 @@
 # Fertig
 
 **Endlich.** Viel Arbeit, aber beim Anblick dieses frechen Kerls war es das bestimmt wert!
-![NOKO ist fertig](http://www.nikolairadke.de/NOKO/noko_fertig8.png)  
+![NOKO ist fertig](http://www.nikolairadke.de/NOKO/noko_fertig_9.png)  
 
  Jetzt sind es nur noch wenige kleine Schritte.
 
