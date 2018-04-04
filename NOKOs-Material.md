@@ -3,7 +3,7 @@
 All die Module und Komponenten brauchen ein Gehäuse, welches natürlich noch in einen Monster-Bezug eingesetzt wird. Die verwendeten Materialien werden nun hier vorgestellt. Die Farben sind natürlich individuell wählbar. Es liegt im Gusto des Schöpfers, ob NOKO ein, zwei oder drei Augen, einen Schwanz, Zähne oder Flecken bekommen soll.
 
 ## Gehäuse
-[[http://www.nikolairadke.de/NOKO/gehaeuse.png|Alt=NOKO Gehäuse]]
+[[http://www.nikolairadke.de/NOKO/gehaeuse.png|alt=NOKO]]
 
 Nach sorgfältiger Betrachtung verschiedener Gehäuse fiel die Entscheidung auf eine **Plastikbrotdose** aus dem 1€-Laden meines Vertrauens. Stabil, leicht zu bearbeiten, ideale Maße mit **170x131x34mm** und für (Trommelwirbel) **1€** sehr günstig.
 
