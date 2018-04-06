@@ -21,6 +21,9 @@ Manchmal bricht NOKO sehr schnell die Wiedergabe der Sprache ab. Bei manchen Mod
 ## Bildergalerie  
 
 Das hier ist ein Foto der Crayfish68-Kollektion. Vier auf einen Streich.
-![Crayfish68](http://www.nikolairadke.de/NOKO/noko_familientreffen.jpg)  
+![Crayfish68](http://www.nikolairadke.de/NOKO/noko_familientreffen.jpg)   
+
+Und hier mal ein ganz anderes Design:  
+![Big_Angelina](http://www.nikolairadke.de/NOKO/michaels_noko.jpg)  
   
 [Danksagungen](Danke)  
