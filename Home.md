@@ -3,7 +3,7 @@
 **Stand: 04.04.2018** - Liebe NOKO-Freunde,  
 aufgrund eines Providerwechsels waren einige Grafiken verschwunden. Jetzt sollte aber alles wieder gehen.    
   
-Die Platine funktioniert, nun wird an einem neuen Gehäuse, dass sich jeder selber drucken kann, gearbeitet. Die Brotdosenvariante ist natürlich weiterhin möglich. Ein neuer Fork mit Wiki werden folgen. [Neues](Neues-im-Wiki)  
+Die Platine funktioniert, nun wird an einem neuen Gehäuse, dass sich jeder selber drucken kann, gearbeitet. Die Brotdosenvariante ist natürlich weiterhin möglich. Ein neues Repository wird Wiki werden folgen. [Neues](Neues-im-Wiki)  
   
   
 **Hey Du! Komm mal her!**  
