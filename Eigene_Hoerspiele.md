@@ -21,4 +21,7 @@ Leider unterstützt das Display nur eingeschränkt **Umlaute**. Daher ist es not
 | Ü | Nicht darstellbar |
 | ü | % |
 | ß | * |
+ 
+Aus *mäßig** wird demnach *m#*ig**. Folglich können diese Ersatzzeichen auch nicht im Titel verwendet werden.
+
 
