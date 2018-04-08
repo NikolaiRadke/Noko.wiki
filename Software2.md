@@ -20,7 +20,9 @@ Disc0 ist somit vorbereitet. Um die Texte in das EEPROM zu brennen, muss zunäch
 // Number of Stories
 #define stories 40 // Max 95
 ```  
-**Hinweis:** Seit Firmware 230218 muss die Spieldauer nicht mehr mit angegeben werden. NOKO kann das jetzt von alleine auslesen.    
+**Hinweis:** Seit Firmware 230218 muss die Spieldauer nicht mehr mit angegeben werden. NOKO kann das jetzt von alleine auslesen.   
+  
+Wer lieber gleich eigene Hörspiele verwenden will, sollte nun im Kapitel [Eigene Hörspiele](Eigene_Hoerspiele) vorbei schauen.   
 
 Der Datentransfer erfolgt plattformabhängig. Die Hilfsprogramme wurden für x86_64-Systeme kompiliert. der Quellcode ist im selben Verzeichnis zu finden.  
 
