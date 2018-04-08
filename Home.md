@@ -1,9 +1,8 @@
 # NOKO-Monster
 
-**Stand: 04.04.2018** - Liebe NOKO-Freunde,  
-aufgrund eines Providerwechsels waren einige Grafiken verschwunden. Jetzt sollte aber alles wieder gehen.    
+**Stand: 08.04.2018** - Liebe NOKO-Freunde,  
   
-Die Platine funktioniert, nun wird an einem neuen Gehäuse, dass sich jeder selber drucken kann, gearbeitet. Die Brotdosenvariante ist natürlich weiterhin möglich. Ein neues Repository wird Wiki werden folgen.  
+die Platine funktioniert, nun wird an einem neuen Gehäuse, dass sich jeder selber drucken kann, gearbeitet. Die Brotdosenvariante ist natürlich weiterhin möglich. Ein neues Repository mit neuem Wiki werden folgen.  
   
 [Neues im Wiki](Neues-im-Wiki)  
     
