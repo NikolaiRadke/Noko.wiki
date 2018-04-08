@@ -20,13 +20,7 @@ Disc0 ist somit vorbereitet. Um die Texte in das EEPROM zu brennen, muss zunäch
 // Number of Stories
 #define stories 40 // Max 95
 ```  
-Darüber hinaus müssen die Spiellängen der einzelnen Hörspiele eingegeben werden:  
-**Das ist seit Firmware 230218 nicht mehr notwendig!**   
-```
-// Length of stories - mm:ss
-const uint8_t stories_length[]={53,6, 45,6, 53,23,...
-```
-Jeweils zwei Zahlen beschreiben die Spieldauer der Hörspiele. Die erste Zahl enthält die **Minuten**, die zweite die **Sekunden**. In der Datei sind bereits die Daten für die 40 vorausgewählten Hörspiele eingetragen. Übersteigt die Dauer in Minuten die 60, so zeigt NOKO auch die Stunden an. Das geht aber nur bis 04:15:00, was 255 Minuten, also einem Byte entspricht. Das wäre schon ein echt langes Hörpsiel.  
+**Hinweis:** Seit Firmware 230218 muss die Spieldauer nicht mehr mit angegeben werden. NOKO kann das jetzt von alleine auslesen.    
 
 Der Datentransfer erfolgt plattformabhängig. Die Hilfsprogramme wurden für x86_64-Systeme kompiliert. der Quellcode ist im selben Verzeichnis zu finden.  
 
