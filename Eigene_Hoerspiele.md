@@ -12,6 +12,7 @@ Für die Hörspieltitel und die Autorennamen sind jeweils **20 Bytes**, also 20 
   
 Leider unterstützt das Display nur eingeschränkt **Umlaute**. Daher ist es notwendig, auf einige zu verzichten und darstellbare zu kodieren:
 
-|Umlait   |Zeichen  |
+|Umlaut   |Zeichen  |
 |--------|--------|
-|Ä | - |
+| ä | # |
+| Ä | Nicht darstellbar |
