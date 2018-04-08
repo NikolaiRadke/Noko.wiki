@@ -1,6 +1,6 @@
 # Neues im NOKO-Wiki
 
-Im Laufe der Zeit gibt es immer kleine Änderungen - naja, Fehlerkorrekturen, um Ehrlich zu sein, oder Verbesserungen, die ich natürlich im Wiki einpflege. Damit der geneigte NOKO-Fan weiß, ob sich ein neuer Blick lohnt, notiere ich nun die Änderungen hier auf dieser Seite.
+Im Laufe der Zeit gibt es immer kleine Änderungen - naja, Fehlerkorrekturen, um ehrlich zu sein, oder Verbesserungen, die ich natürlich im Wiki einpflege. Damit der geneigte NOKO-Fan weiß, ob sich ein neuer Blick lohnt, notiere ich nun die Änderungen hier auf dieser Seite.
 
 Die Änderungen an der Software werden ja bereits dokumentiert: https://github.com/NikolaiRadke/NOKO/blob/master/NEWS.md
 
