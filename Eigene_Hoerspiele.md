@@ -14,5 +14,11 @@ Leider unterstützt das Display nur eingeschränkt **Umlaute**. Daher ist es not
 
 |Umlaut   |Zeichen  |
 |--------|--------|
-| ä | # |
 | Ä | Nicht darstellbar |
+| ä | # |
+| Ö | Nicht darstellbar |
+| ö | $ |
+| Ü | Nicht darstellbar |
+| ü | % |
+| ß | * |
+
