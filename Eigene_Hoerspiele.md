@@ -22,7 +22,7 @@ Leider unterstützt das Display nur eingeschränkt **Umlaute**. Daher ist es not
 | ü | % |
 | ß | * |
  
-Aus *mäßig** wird demnach *m#*ig**. Folglich können diese Ersatzzeichen auch nicht im Titel verwendet werden.  
+Aus *mäßig* wird demnach *m#*ig**. Folglich können diese Ersatzzeichen auch nicht im Titel verwendet werden.  
   
 Um Sicher zu gehen, kann anhand der Dateigröße geprüft werden, ob sich auch keine Fehler eingeschlichen habe. Die Größe muss ein vielfaches von 40 bestragen.  
 
