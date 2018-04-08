@@ -7,6 +7,9 @@ Manche Karten der billigsten Sorte verursachen seltsame Störgeräusche oder fun
 Auf der Karte müssen nun zwei Verzeichnisse eingerichtet werden: **001** und **MP3**. Im Verzeichnis 001 werden alle Dateien liegen, die NOKO benötigt und in MP3 die eigenen Dateien. Um voll lauffähig zu sein, benötigt NOKO nur das Sprachset.  
   
 Wer eigene Hörspiele verwenden möchte, kann an dieser Stelle zu [Eigene Hörspiele](Eigene_Hoerspiele) springen. Aber wieder zurückkommen, ja?  
+
+## MP3-Format
+Das Modul unterstützt alle gängigen Raten von **8 - 48 kHz**. Natprlich auch Stereo, jedoch **Ohne Kanalbündellung** oder auch **Joint-Stereo**. Didese Dateien müssen vorher (z.B. mit LAME) konvertiert werden.  
   
 ## 001
 Hier muss zunächst das Sprachset mit den Dateien **001.mp3** bis **226.mp3** bzw. hinein kopiert werden, die sich im [Verzeichnis mp3/VoiceSet_226](https://github.com/NikolaiRadke/NOKO/tree/master/mp3/VoiceSet_226) befinden.
