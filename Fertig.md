@@ -36,9 +36,11 @@ Wer auf microSD-Karte zugreifen will, muss...
 
 **2.** Nach dem **Einschalten** sollte sich, je nach Betriebssystem, ein Fenster mit dem **Dateisystem öffnen** oder unter Windows das **Hilfsprogramm** starten. Nun kann NOKO bestückt werden.  
 
-**3.** Danach das Laufwerk **auswerfen** (auch unter Linux, ggf. mit dem *sync*-Befehl), NOKO **ausschalten**.   
+**3.** Damit NOKO nicht dazwischen quatscht und das arme Modul durcheinander bringt, wird er unter **NOKO stellen** -> **weiter...** -> **Equalizer & Upload** in den Uploadmodus geschickt.  
 
-**4.** USB-Verbindung trennen und wieder **einschalten**.  
+**4.** Danach das Laufwerk **auswerfen** (auch unter Linux, ggf. mit dem *sync*-Befehl), NOKO **ausschalten**.   
+
+**5.** USB-Verbindung trennen und wieder **einschalten**.  
 
 Die neuen Dateien sollten nun bei `Eigenes hören` auftauchen. Nicht vergessen: NOKO kennt nur achtstellige Dateinamen. Es reicht, wenn Monster nur bis acht zählen können.  
 
