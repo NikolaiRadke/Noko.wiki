@@ -8,7 +8,7 @@ Das MP3-Modul arbeitet nicht wirklich mit Verzeichnissen, sondern nur mit der Ko
 ## Höspieltitel und Autor  
 Die Titel und der Autorenname der Hörspiele werden beu der Auswahl in NOKOs Display angezeigt und müssen daher vorher im EEPROM der Echtzeituhr abgelegt werden. Wie das funktioniert, wird im Verzeichnis [NOKOs Software 2](Software2) beschrieben. Wie die dazu notwendige Datei *Disco0* für die erlesene eigene Auswahl angepasst wird, soll nun hier beschrieben werden.
   
-Für die Hörspieltitel und die Autorennamen sind jeweils **20 Bytes**, also 20 Zeichen vorgesehen. Nicht genutzte Zeichen müssen mit Leerzeichen aufgeüllt werden. Dazu muss die Datei *Disc0* mit einem Texteditor bearbeitet werden, um hintereinander weg die einzelnen Hörspiele zu schreiben also Titel, Autor, Titel, Autor usw.  
+Für die Hörspieltitel und die Autorennamen sind jeweils **20 Bytes**, also 20 Zeichen vorgesehen. Nicht genutzte Zeichen müssen mit Leerzeichen aufgeüllt werden. Dazu muss die Datei *Disc0* mit einem Texteditor bearbeitet werden, um hintereinander weg die einzelnen Hörspiele zu schreiben also Titel, Autor, Titel, Autor usw. Es wird niemals die Return-Taste gerdückt!   
   
 Leider unterstützt das Display nur eingeschränkt **Umlaute**. Daher ist es notwendig, auf einige zu verzichten und darstellbare zu kodieren:
 
@@ -22,6 +22,11 @@ Leider unterstützt das Display nur eingeschränkt **Umlaute**. Daher ist es not
 | ü | % |
 | ß | * |
  
-Aus *mäßig** wird demnach *m#*ig**. Folglich können diese Ersatzzeichen auch nicht im Titel verwendet werden.
+Aus *mäßig** wird demnach *m#*ig**. Folglich können diese Ersatzzeichen auch nicht im Titel verwendet werden.  
+  
+Um Sicher zu gehen, kann anhand der Dateigröße geprüft werden, ob sich auch keine Fehler eingeschlichen habe. Die Größe muss ein vielfaches von 40 bestragen.  
+
+Ist **Disc0** erstellt, kann sie dann in das EEPROM geschrieben werden, sie [NOKOs Software 2](Software2).
+ 
 
 
