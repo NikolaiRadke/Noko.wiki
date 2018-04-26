@@ -1,8 +1,8 @@
 # NOKO-Monster
 
-**Stand: 08.04.2018** - Liebe NOKO-Freunde,  
+**Stand: 26.04.2018** - Liebe NOKO-Freunde,  
   
-die Platine funktioniert, nun wird an einem neuen Gehäuse, dass sich jeder selber drucken kann, gearbeitet. Die Brotdosenvariante ist natürlich weiterhin möglich. Ein neues Repository mit neuem Wiki werden folgen.  
+Die Platine und das 3D-druckbare Gehäuse sind fertig! So ist es möglich, NOKO innerhalb eines Tages zu bauen - ohne Druckzeit natürlich. Ein neues 2.0 Repository mit neuem Wiki werden folgen.  
   
 [Neues im Wiki](Neues-im-Wiki)  
     
