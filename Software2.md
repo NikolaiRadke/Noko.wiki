@@ -112,7 +112,7 @@ Wenn es weniger Elemente sein sollen, müssen entsprechend die Startadressen in 
 
 Um die Texte auf das EEPROM zu brennen, wird analog zu den Hörspielen vorgegangen, siehe oben. Der passende Skech ist **NOKO_Disc1.ino**, Das Kommando für die Hilfsprogramme heißt entsprechend  
 ` ./write_Disc1 > /dev/ttyUSB0` bzw. `write_Disc1 > COM1`.  
-Das Brennen dauert ca. 20 Minuten. Geduld. EEPROMs sind langsam. Wer unter **Linux** gerne den Fortschritt in Form der geschrieben Zeichen auf der Konsole dabei sehen möchte, kann beim Brennen dieses Kommando verwenden:
+Das Brennen dauert ca. 20 Minuten. Geduld. EEPROMs sind langsam. Wer unter **Linux** gerne den Fortschritt in Form der geschrieben Zeichen auf der Konsole dabei sehen möchte, kann beim Brennen dieses Kommando verwenden:  
 ` ./write_Disc1 | tee /dev/ttyUSB0 `.  
 
 ### NOKO.ino
