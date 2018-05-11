@@ -5,6 +5,7 @@ Im Laufe der Zeit gibt es immer kleine Änderungen - naja, Fehlerkorrekturen, um
 Die Änderungen an der Software werden ja bereits dokumentiert: https://github.com/NikolaiRadke/NOKO/blob/master/NEWS.md
 
 ## 2018
+* **11.05.2018** Der geneigte Schöpfer hat nun die Wahl zwischen männlicher und weiblicher NOKO-Stimme.  
 * **08.04.2018** Eine Anleitung, wie eigene Hörspiele verwendet werden können, wurde hinzugefügt.  
 * **23.02.2018** Mit der neuen Firmware **230218** ist es nicht mehr nötig, die Längen der Hörspiele in das EEPROM über NOKO_EEPROM_Disk0.ino schreiben zu lassen, was etwas Tipparbeit spart. Das kann NOKO jetzt von alleine.  
 * **22.01.2018** NOKOs Platine wurde vorgestellt.  
