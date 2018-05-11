@@ -2,7 +2,8 @@
 
 **Stand: 11.05.2018** - Liebe NOKO-Freunde,  
   
-Ein neues weibliches Voice Set ist fertig! Der geneigte Schöpfer kann nun ein Geschlecht wählen.  
+ein neues weibliches Sprachset ist fertig! Der geneigte Schöpfer kann nun ein Geschlecht wählen.  
+   
 Ein neues Version 2 Repository mit neuem Wiki ist zur Zeit in Arbeit. Dieses Repository hier und sein Wiki werden sich dann nur noch auf die Version 1 konzentrieren.  
   
 [Neues im Wiki](Neues-im-Wiki)  
