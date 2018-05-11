@@ -5,7 +5,7 @@ an alle Leute, die bei der Entwicklung mitgeholfen haben:
 * **Mein Vater** für Verstärkerdesign, Konstruktionsdesign, viel Lötarbeit  und technischer Unterstützung.  
 * **Nora Lindner** für Näharbeit und Hüllenkonstruktion sowie Sprach- und Rechtschreibkorrekuren.  
 * **Carsten Caniglia** für NOKOs Stimme. Hier ist seine [Homepage](https://filmmakers.de/carsten-caniglia). 
-* **Norma Anthes** für NOKOs weibliche Stimme. Hier ist ihre [Homepage](http://norma-anthes.de)   
+* **Norma Anthes** für NOKOs weibliche Stimme. Hier ist ihre [Homepage](http://norma-anthes.de).   
 * **Ian Berrell** für Übersetzungshilfen.   
 * **Helga Hanssen** vom Make-Magazin, NOKOs begleitende Redakteurin.
 
