@@ -14,7 +14,7 @@ Wer eigene Hörspiele verwenden möchte, kann an dieser Stelle zu [Eigene Hörsp
 Das Modul unterstützt alle gängigen Raten von **8 - 48 kHz**. Natürlich auch Stereo, jedoch **ohne Kanalkopplung** oder auch **Joint-Stereo**. Diese Dateien müssen vorher (z.B. mit LAME) konvertiert werden.  
   
 ## 001
-Hier muss zunächst das Sprachset mit den Dateien **001.mp3** bis **226.mp3** bzw. hinein kopiert werden, die sich im Verzeichnis [mp3/Male/VoiceSet_226](https://github.com/NikolaiRadke/NOKO/tree/master/mp3/Male/VoiceSet_226) für die *männliche Version* und im Verzeichnis [mp3/Female/VoiceSet_226](https://github.com/NikolaiRadke/NOKO/tree/master/mp3/Female/VoiceSet_226) für die *männliche Version*befinden.  
+Hier muss zunächst das Sprachset mit den Dateien **001.mp3** bis **226.mp3** bzw. hinein kopiert werden, die sich im Verzeichnis [mp3/Male/VoiceSet_226](https://github.com/NikolaiRadke/NOKO/tree/master/mp3/Male/VoiceSet_226) für die *männliche Version* und im Verzeichnis [mp3/Female/VoiceSet_226](https://github.com/NikolaiRadke/NOKO/tree/master/mp3/Female/VoiceSet_226) für die *weibliche Version* befinden.  
   
 Für das **alte** Voice Set müssen die Dateien **001** bis **111** aus dem Verzeichnis [Verzeichnis mp3/VoiceSet_111](https://github.com/NikolaiRadke/NOKO/tree/master/mp3/VoiceSet_111) verwendet werden, hier gibt es nur die männliche Version.  
 
