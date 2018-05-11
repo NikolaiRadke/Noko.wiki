@@ -1,8 +1,9 @@
 # NOKO-Monster
 
-**Stand: 30.04.2018** - Liebe NOKO-Freunde,  
+**Stand: 11.05.2018** - Liebe NOKO-Freunde,  
   
-Die Platine und das 3D-druckbare Gehäuse sind fertig! So ist es möglich, NOKO innerhalb eines Tages zu bauen - ohne Druckzeit natürlich. Ein neues Version 2 Repository mit neuem Wiki ist zur Zeit in Arbeit. Dieses Repository und sein Wiki werden sich dann nur noch auf die Version 1 konzentrieren.  
+Ein neues weibliches Voice Set ist fertig! Der geneigte Schöpfer kann nun ein Geschlecht wählen.  
+Ein neues Version 2 Repository mit neuem Wiki ist zur Zeit in Arbeit. Dieses Repository hier und sein Wiki werden sich dann nur noch auf die Version 1 konzentrieren.  
   
 [Neues im Wiki](Neues-im-Wiki)  
     
