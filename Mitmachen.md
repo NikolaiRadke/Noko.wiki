@@ -30,10 +30,11 @@ Der nächste NOKO soll einige Änderungen bekommen, die hier natürlich auch dok
   
 ### NOKOs PCB
 
-Am 22.01.2018 bekam ich 15 Platinen, die nun getestet werden. Wenn alles klappt, wie es sollte, dann kommt auch bald ein neues Wiki. Das alte bleibt natürlich weiterhin bestehen, wer sich lieber an ein Oldschool-NOKO wagen möchte.
-
 So sieht die aktuelle Platine aus. Sie ist **8x10cm** groß und arbeitet komplett mit 5V (Vorder- und Rückseite):  
 ![NOKOs PCB](http://www.nikolairadke.de/NOKO/noko_pcb.png)  
+
+NOKO 2 bekommt natürlich auch ein neues Wiki: [NOKO_2]https://github.com/NikolaiRadke/NOKO_2  
+Dieses hier wird aber noch weiterhin gepflegt. Versprochen!
   
 ### Der erste NOKO  
 
@@ -51,7 +52,7 @@ Links ist das Innenleben meines allerersten NOKOs. Er unterschied sich in etlich
 * Kein AUX  
 * Keine gedruckte Schaltung  
   
-Aber dennoch war er ein tolles und witziges Kerlchen, bis er nach einem Hardwaredefekt recycled wurde.
+Aber dennoch war er ein tolles und witziges Kerlchen, bis er nach einem Hardwaredefekt recycled wurde.  
    
 ### ...und zum Schluss
 ...geht es hier zum [Feedback](Feedback) - Dinge die anderen Bastlern aufgefallen sind.  
