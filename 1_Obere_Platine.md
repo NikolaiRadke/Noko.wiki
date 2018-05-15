@@ -7,7 +7,7 @@ Diese Platine beherbergt, mit Ausnahme des Potis, die Benutzerschnittstellen sow
 Als Schnittstellen sind dort der **Ultraschallsensor**, die **(Taster-)LED**, das **Display** sowie die Anschlüsse für die weiteren **Taster** untergebracht. Verbunden wird die Platine mit der Hauptplatine in der unteren Gehäuseschale über ein Flachbandkabel mit **Stecker S1**, das einen **16-poligen Sockel** benötigt. Von ihm gehen zudem die Leitungen für **USB** und **AUX** nach unten.
 
 Eingebaut soll das Ganze einmal ungefähr so aussehen:  
-![Obere Platine](http://www.nikolairadke.de/NOKO/obere_platine.png)  
+![Obere Platine](http://www.nikolairadke.de/NOKO/obere_platine_2.png)  
 
 ### Vorbereitung  
 
