@@ -8,7 +8,7 @@ Die Anregung für NOKOs mächtigen Körperbau enstammt dem Free Tutorial *Monste
 
 **1.** NOKOs Gehäuse mit **Klebeband** sicher verschließen.  
 
-**2.** Schnittmuster ausdrucken, dabei die Druckereinstellungen auf **100%** stellen. Das Testquadrat prüfen. Muster ausschneiden, zusammenkleben.   
+**2.** Schnittmuster [hier herunterladen](https://github.com/NikolaiRadke/NOKOlino_2/blob/master/schematics/NOKOlino_Pattern.pdf) ausdrucken, dabei die Druckereinstellungen auf **100%** stellen. Das Testquadrat prüfen. Muster ausschneiden, zusammenkleben.   
 
 **3.** Vorder- und Rückseite des NOKO mit den **Filzplatten** bekleben. Dazu zwei Teile in Größe der Plastikbox ausschneiden und auf der Vorderseite die Löcher für das Display, die LED der Nase und die Lautsprecher hineinschneiden. Mit **Textilkleber** aufkleben. Eventuell etwas flickschustern, NOKO bekommt noch die Fleecehülle, die Unebenheiten kaschiert. 
 
