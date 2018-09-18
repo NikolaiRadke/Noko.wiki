@@ -1,7 +1,9 @@
 # Feedback
 
 ...ist stets in Arbeit.   
-Verfluchte Erwerbsarbeit lenkt wieder vom Wesentlichen ab.  
+
+Fragen? Anregungen? Schreibt mir:  
+kontakt@nikolairadke.de  
 
 **NOKO und der Mac**  
 Berichten von Nutzern zufolge funktioniert alles, auch das Beschreiben des EEPROMs, problemlos mit macOS. Das habe ich auch irgendwie erwartet.  
