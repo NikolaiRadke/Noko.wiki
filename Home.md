@@ -18,7 +18,7 @@ Auf den ersten Blick wirkt alles schrecklich kompliziert - so viele Bauteile, Da
 Vielleicht kennen einige Besucher ja NOKO von Messen oder aus dem Make Magazin des Heise-Verlages. Den hat NOKO mal besucht und es wurde daraus eine vierteilige Serie. Um NOKO zu bauen sind die Artikel nicht notwendig. In der Artikelreihe werden die einzelnen Bestandteile genauer betrachtet, sie ist also für Maker und Arduino-Fans allgemein interessant. Wer neugierig geworden ist, kann mehr über die Serie hier im Wiki erfahren: [NOKO im Make-Magazin](NOKO-im-Make)  
 
 ### Voraussetzungen  
-NOKOs Bau nimmt etwa **4-5 Tage** in Anspruch, das Nähen der Hülle ca. 5 Stunden. Programmierkenntnisse sind nicht erforderlich, allerdings sollte Löterfahrung vorhanden sein, das ist die meiste Arbeit. Das Gehäuse sollte jeder schaffen. Für die Hülle sind Grundkenntnisse an der Nähmaschine und einfaches Sticken Voraussetzung. Ansonsten ist Geduld, wie bei den meisten DIY-Projekten, ein entscheidender Faktor. Finanziell sind die Kosten überschaubar. NOKO gibt sich schon mit **60€** Materialkosten zufrieden.  
+NOKOs Bau nimmt etwa **4-5 volle Tage** in Anspruch, das Nähen der Hülle ca. 5 Stunden. Programmierkenntnisse sind nicht erforderlich, allerdings sollte Löterfahrung vorhanden sein, das ist die meiste Arbeit. Das Gehäuse sollte jeder schaffen. Für die Hülle sind Grundkenntnisse an der Nähmaschine und einfaches Sticken Voraussetzung. Ansonsten ist Geduld, wie bei den meisten DIY-Projekten, ein entscheidender Faktor. Finanziell sind die Kosten überschaubar. NOKO gibt sich schon mit **60€** Materialkosten zufrieden.  
 
 ### Über dieses Wiki
 In diesem Wiki soll Schritt für Schritt erklärt werden, wie jeder zu seinem (oder seiner?) persönlichen NOKO gelangt. 
