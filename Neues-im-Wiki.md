@@ -1,9 +1,12 @@
-# Neues im NOKO-Wiki
+# Neues im Noko-Wiki
 
-Im Laufe der Zeit gibt es immer kleine Änderungen - naja, Fehlerkorrekturen, um ehrlich zu sein, oder Verbesserungen, die ich natürlich im Wiki einpflege. Damit der geneigte NOKO-Fan weiß, ob sich ein neuer Blick lohnt, notiere ich nun die Änderungen hier auf dieser Seite.
+Im Laufe der Zeit gibt es immer kleine Änderungen - naja, Fehlerkorrekturen, um ehrlich zu sein, oder Verbesserungen, die ich natürlich im Wiki einpflege. Damit der geneigte Noko-Fan weiß, ob sich ein neuer Blick lohnt, notiere ich nun die Änderungen hier auf dieser Seite.
 
 Die Änderungen an der Software werden ja bereits dokumentiert: https://github.com/NikolaiRadke/NOKO/blob/master/NEWS.md
 
+## 2020
+* **11.07.2020** Das Wiki wird überarbeitet. Schlussendlich und final. Die Software läuft (angeblich) problemlos, die Hardware auch. Wem die Handarbeit zu viel ist, dem empfehle ich dringend [Noko 2](https://github.com/NikolaiRadke/Noko_2).  
+  
 ## 2018
 * **11.05.2018** Der geneigte Schöpfer hat nun die Wahl zwischen männlicher und weiblicher NOKO-Stimme.  
 * **08.04.2018** Eine Anleitung, wie eigene Hörspiele verwendet werden können, wurde hinzugefügt.  
