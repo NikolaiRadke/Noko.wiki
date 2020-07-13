@@ -5,6 +5,8 @@ Im Laufe der Zeit gibt es immer kleine Änderungen - naja, Fehlerkorrekturen, um
 Die Änderungen an der Software werden ja bereits dokumentiert: https://github.com/NikolaiRadke/Noko/blob/master/NEWS.md
 
 ## 2020
+ 
+* **13.07.2020** Das Wiki ist fertig. Noko 1 wartet auf mutige Bastler.  
 * **11.07.2020** Das Wiki wird überarbeitet. Schlussendlich und final. Die Software läuft (angeblich) problemlos, die Hardware auch. Wem die Handarbeit zu viel ist, dem empfehle ich dringend [Noko 2](https://github.com/NikolaiRadke/Noko_2).  
   
 ## 2018
