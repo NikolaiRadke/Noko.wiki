@@ -25,7 +25,7 @@ Für den Einbau werden folgende Dinge benötigt:
 * Fleecestoff - ca. **40cm**, für Nokos Hülle. Kann ruhig etwas derber sein.  
 * Filzplatten - ca. **5mm**, damit wird das Gehäuse von außen gepolstert.   
 * Stramin - ca. 5x3cm. um den Ultraschallsensor zu schützen.
-* Filzreste - für Augen, Nase, Mund, Zähne... was auch immer NOKO für "Deko" gekommen soll.  
+* Filzreste - für Augen, Nase, Mund, Zähne... was auch immer Noko für "Deko" gekommen soll.  
 * Stickgarn - für Nokos Mund.  
 * Textilkleber - um die Außenhülle mit dem Gehäuse exakt zu verkleben.  
 * Passendes Nähgarn - um Noko zusammenzunähen.  
