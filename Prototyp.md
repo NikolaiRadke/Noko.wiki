@@ -1,10 +1,10 @@
 # Bauanleitung Prototyp
 
-Um überhaupt erst einmal ein sichtbares Ergebnis zu bekommen, ist es sinnvoll, NOKO nach und nach auf einem Steckbrett zusammenzustellen. Mutige könnten diesen Schritt natürlich gerne überspringen.
+Um überhaupt erst einmal ein sichtbares Ergebnis zu bekommen, ist es sinnvoll, Noko nach und nach auf einem Steckbrett zusammenzustellen. Mutige könnten diesen Schritt natürlich gerne überspringen.
 
 ## Minimale Konfiguration
 
-Um NOKO lauffähig zu bekommen, werden, neben einem Steckbrett und Kabeln, minimal folgende Teile benötigt:
+Um Noko lauffähig zu bekommen, werden, neben einem Steckbrett und Kabeln, minimal folgende Teile benötigt:
 
 * Arduino Nano, mit einem USB-Kabel am PC verbunden  
 * 4 Taster
@@ -12,9 +12,9 @@ Um NOKO lauffähig zu bekommen, werden, neben einem Steckbrett und Kabeln, minim
 * 20x4 I2C LC-Display (Die Grafik zeigt ein falsches 16x2 Display mit falschen Anschlüssen.)
 * 3 2,2kOhm Widerstände
 
-![Minimal NOKO](http://www.nikolairadke.de/NOKO/noko_minimal.png)
+![Minimal Noko](http://www.nikolairadke.de/Noko/noko_minimal.png)
 
-Die notwendige Stromversorgung stellt der Arduino über seinen 5V-Wandler her. Die Geräte des Steckbrett-NOKOs werden - mit Ausnahme des Radios - hierüber versorgt und daher entsprechend mit **5V** und **GND** verbunden.
+Die notwendige Stromversorgung stellt der Arduino über seinen 5V-Wandler her. Die Geräte des Steckbrett-Nokos werden - mit Ausnahme des Radios - hierüber versorgt und daher entsprechend mit **5V** und **GND** verbunden.
 
 Uhr und Display werden über den I2C-Bus mit dem Arduino verbunden. Dieser liegt bei 
 * **A4 (SDA)** 
@@ -23,15 +23,15 @@ Uhr und Display werden über den I2C-Bus mit dem Arduino verbunden. Dieser liegt
 Die Taster werden über den Analogport A0 ausgelesen. Die Tasten sind von links nach rechts **NASE** (SW4), **LINKS** (SW3), **RECHTS** (SW2), **BAUCH** (SW1):
 * **A0** an **Taster**
 
-Da NOKO laufend den Ladestand überprüft, aber noch keine Batterie hat, ist es sinnvoll, die Warnhinweise zu umgehen. Über **A6** wird geprüft, ob NOKO gerade via USB geladen wird. An **A7** wird die Akkuspannung ausgelesen. Beide Ports werden nun mit der Spannung verbunden, um maximalen Ladestand und den Anschluss an ein Netzteil zu simulieren:
+Da Noko laufend den Ladestand überprüft, aber noch keine Batterie hat, ist es sinnvoll, die Warnhinweise zu umgehen. Über **A6** wird geprüft, ob Noko gerade via USB geladen wird. An **A7** wird die Akkuspannung ausgelesen. Beide Ports werden nun mit der Spannung verbunden, um maximalen Ladestand und den Anschluss an ein Netzteil zu simulieren:
 * **A6** an **5V**  
 * **A7** an **5V**  
 
-Über den USB-Port des Arduinos wird NOKO mit Strom versorgt und sollte nach einigen Sekunden die Uhrzeit anzeigen. Nicht wundern, wenn die **Taster** träge reagieren. Ein vollständiger NOKO, insbesondere mit MP3-Modul, hat dieses Problem nicht mehr. Was NOKO nun im Einzelnen kann, wurde bereits in der [Anleitung](https://github.com/NikolaiRadke/NOKO/wiki/Anleitung) beschrieben.
+Über den USB-Port des Arduinos wird Noko mit Strom versorgt und sollte nach einigen Sekunden die Uhrzeit anzeigen. Nicht wundern, wenn die **Taster** träge reagieren. Ein vollständiger Noko, insbesondere mit MP3-Modul, hat dieses Problem nicht mehr. Was Noko nun im Einzelnen kann, wurde bereits in der [Anleitung](https://github.com/NikolaiRadke/Noko/wiki/Anleitung) beschrieben.
 
 ## Alle Module
 
-Um die meisten Features zu nutzen, muss der Steckbrett-NOKO nun um Folgendes ergänzt werden:
+Um die meisten Features zu nutzen, muss der Steckbrett-Noko nun um Folgendes ergänzt werden:
 
 * JQ6500-28p MP3-Modul 
 * Si4703 Radio-Modul
@@ -64,14 +64,14 @@ Das Modul auf der Zeichnung entspricht aus... nun ja... künstlerisch-technische
 * **Pin 25** (RX) mit einem **1 kOhm**-Widerstand an **D3**  
 * **Pin 26** (TX) an **D2** 
 
-Die serielle Kommunikation ist im Empfang von Statussignalen höchst unzuverlässig. Allerdings bietet das Modul einen Busy-Pin, um ablesen zu können, ob ein MP3 abgespielt wird. Das ist für die Steuerung des NOKOs höchst wichtig. Auch das ist nicht ganz unproblematisch, da dieser Pin kein klares HIGH produziert. Daher wird diese Leitung mit einem Widerstand zusätzlich an 5V gelegt, um ein eindeutiges Signal zu erhalten.
+Die serielle Kommunikation ist im Empfang von Statussignalen höchst unzuverlässig. Allerdings bietet das Modul einen Busy-Pin, um ablesen zu können, ob ein MP3 abgespielt wird. Das ist für die Steuerung des Nokos höchst wichtig. Auch das ist nicht ganz unproblematisch, da dieser Pin kein klares HIGH produziert. Daher wird diese Leitung mit einem Widerstand zusätzlich an 5V gelegt, um ein eindeutiges Signal zu erhalten.
 * **Pin 23** (Busy) an **D4** mit **4,7 kOhm**-Widerstand an **5V**  
 
 Zum Testen soll zunächst auf den Verstärker verzichtet werden. Hierfür wird einer der beiden Lautsprecher direkt an das Modul angeschlossen, das über einen kleinen Verstärker verfügt:
 * **Pin 1** (SPK+) an **+**
 * **Pin 2** (SPK-) an **-**
 
-Nun sollte NOKO, sofern die SD-Karte entsprechend beschrieben ist, sprechen können. Das probiert man am Besten, indem auf seine Nase (SW4) gedrückt wird. Das mag er zwar nicht, aber dafür wird er es umso deutlicher zeigen. Die Einrichtung der Karte wird [hier](SDKarte) beschrieben.
+Nun sollte Noko, sofern die SD-Karte entsprechend beschrieben ist, sprechen können. Das probiert man am Besten, indem auf seine Nase (SW4) gedrückt wird. Das mag er zwar nicht, aber dafür wird er es umso deutlicher zeigen. Die Einrichtung der Karte wird [hier](SDKarte) beschrieben.
 
 ### Ultraschallsensor
 
@@ -90,7 +90,7 @@ Das 24LC256-EEPROM wird auch über den I2C-Bus angesteuert. Pin 1-3 legen die Ad
 * **Pin 7** an **GND**
 * **Pin 8** an **5V**
 
-Wurde das EEPROM vorher in *NOKO.ino* in der Zeile  
+Wurde das EEPROM vorher in *Noko.ino* in der Zeile  
 ``` #define def_external_eeprom 1 // Using external EEPROM? ```  
 am Anfang mit ``` // ``` auskommentiert, können die Schrägstiche nun entfernt werden.
 
@@ -105,15 +105,15 @@ Zu guter Letzt kommt das Radio an die Reihe. Auch das wird über den I2C-Bus ges
 
 Zum Testen muss nun noch ein Kopfhörer in die Buchse gesteckt werden, der auch gleichzeitig als Antenne dient. Später wird das Radio natürlich eine eigene Antenne bekommen und über den Verstärker ausgegeben werden.
 
-Ist das Radio vorhanden, kann der die Datei *NOKO.ino* ohne Modifikation auf den Arduino geladen werden, die ohne das Radio sonst nicht lauffähig ist. Ist die Zeile  
+Ist das Radio vorhanden, kann der die Datei *Noko.ino* ohne Modifikation auf den Arduino geladen werden, die ohne das Radio sonst nicht lauffähig ist. Ist die Zeile  
 ``` #define def_radio 1           // Using Radio? ```  
 am Anfang mit ``` // ``` auskommentiert, so können die Schrägstiche nun entfernt und das Radio aktiviert werden.
 
 ### Stromversorgung
 
-NOKO benötigt 5V und 1A. Ich versorge NOKO über mein Labornetzteil direkt am Steckbrett. Dabei kann es aber zu Problemen mit den Schaltern kommen, wenn der Arduino noch über USB verbunden ist. Zum Testen sollte die Verbindung getrennt werden. Wer kein Labornetzteil, kann den Arduino am Computer verbunden lassen, das MP3-Modul muss jedoch extern mit 5V 1A via Mini-USB versorgt werden. Die Versorgung nur über den Arduino reicht nicht aus!    
+Noko benötigt 5V und 1A. Ich versorge Noko über mein Labornetzteil direkt am Steckbrett. Dabei kann es aber zu Problemen mit den Schaltern kommen, wenn der Arduino noch über USB verbunden ist. Zum Testen sollte die Verbindung getrennt werden. Wer kein Labornetzteil, kann den Arduino am Computer verbunden lassen, das MP3-Modul muss jedoch extern mit 5V 1A via Mini-USB versorgt werden. Die Versorgung nur über den Arduino reicht nicht aus!    
 
 ## Fertig. Fast.
 
-NOKO ist nun lauffähig. Jetzt fehlen nur noch der Stereo-Verstärker, der später zum Stromsparen über ein MOSFET an **D6** ausgeschaltet wird, Der AUX-Eingang, der über ein Relais an **D7** gesteuert wird und Signaltöne über **D11** - falls ein Piezo-Summer zur Hand ist, einfach mal probieren. Außerdem fehlen noch Hörspiele und die Inhalte des EEPROMs. Hörspiele und Inhalte werden im [nächsten Kapitel](Software2) beschrieben.  
+Noko ist nun lauffähig. Jetzt fehlen nur noch der Stereo-Verstärker, der später zum Stromsparen über ein MOSFET an **D6** ausgeschaltet wird, Der AUX-Eingang, der über ein Relais an **D7** gesteuert wird und Signaltöne über **D11** - falls ein Piezo-Summer zur Hand ist, einfach mal probieren. Außerdem fehlen noch Hörspiele und die Inhalte des EEPROMs. Hörspiele und Inhalte werden im [nächsten Kapitel](Software2) beschrieben.  
 
