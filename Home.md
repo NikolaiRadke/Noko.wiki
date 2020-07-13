@@ -1,9 +1,5 @@
 # Noko-Monster
 
-**Stand: 11.07.2020** - Dieses Repository wird zur Zeit überarbeitet.  
-   
-Die Version 2 Repository mit neuem Wiki ist zur Zeit ebenfalls in Arbeit. Dieses Repository hier und sein Wiki werden sich dann nur noch auf die Version 1 konzentrieren.  
-  
 [Neues im Wiki](Neues-im-Wiki)  
     
 **Hey Du! Komm mal her!**  
