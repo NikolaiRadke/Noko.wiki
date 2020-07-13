@@ -16,7 +16,7 @@
 - (optional) Radio Si4703 
 - (optional) EEPROM 24LC256  
 
-### NOKO
+### Noko
 
 **2** Lochstreifenplatinen 160x100mm, 2,54mm Rastermaß  
 **2** Hartpapierplatinen ohne Kupferauflage, ca. 40x20mm (als Schutz für die Lautsprecher)  
@@ -65,4 +65,4 @@
   
 - Netzteil, 5V 1A mit USB-Kabel.
 
-[Hier geht es weiter](NOKOs-Material).
+[Hier geht es weiter](Nokos-Material).
