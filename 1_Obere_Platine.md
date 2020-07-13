@@ -43,13 +43,13 @@ Als nächstes folgt die eigentliche Verlötung der Komponenten untereinander, wi
 ![Obere Platine Beschaltung](http://www.nikolairadke.de/NOKO/NOKO_layout_small_2_wiki_2.png)  
 [Vergrößern](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_layout_small_2.png) 
 
-* **Display, EEPROM und Echtzeituhr** werden mit **5V, GND, SDA** und SCL** verbunden. Das Display wurde, wie auf dem Foto, mit einem Stecker displayseitig verbunden, die Kabel können aber auch direkt angelötet und mit Schrumpfschlauch versehen werden. **Keine Dupont-Stecker** verwenden, da diese leicht brechen. NOKO soll ja stabil werden.
+* **Display, EEPROM und Echtzeituhr** werden mit **5V, GND, SDA** und SCL** verbunden. Das Display wurde, wie auf dem Foto, mit einem Stecker displayseitig verbunden, die Kabel können aber auch direkt angelötet und mit Schrumpfschlauch versehen werden. **Keine Dupont-Stecker** verwenden, da diese leicht brechen. Noko soll ja stabil werden.
 
 * Der **Ultraschallsensor** wird mit **5V** und **GND** versehen, hinzu kommen **Echo** und **Trigger**. 
 
 * **LED** und **Lautsprecher** können direkt verlötet werden.  
 
-* Die **Taster** werden über eine Kette mit **drei 2,2kOhm-Widerständen** auf der Platine angesteuert und samt Anschlusskabel auf jeweils eine kleine Platine gelötet. Zur Sicherung dient ein Klecks **Heißkleber**. Die Kabel werden durch kleine Löcher im Gehäuse nach außen geführt, wie auf dem Bild unter [Bauanleitung Technik](NOKO_Technik) zu sehen ist. Ein Knoten oder ein Kabelbinder dient zur Zugentlastung. Der Bauchtaster wurde mit Heißkleber angeklebt. Neben **GND** sind die Taster mit **A0** verbunden.
+* Die **Taster** werden über eine Kette mit **drei 2,2kOhm-Widerständen** auf der Platine angesteuert und samt Anschlusskabel auf jeweils eine kleine Platine gelötet. Zur Sicherung dient ein Klecks **Heißkleber**. Die Kabel werden durch kleine Löcher im Gehäuse nach außen geführt, wie auf dem Bild unter [Bauanleitung Technik](Noko_Technik) zu sehen ist. Ein Knoten oder ein Kabelbinder dient zur Zugentlastung. Der Bauchtaster wurde mit Heißkleber angeklebt. Neben **GND** sind die Taster mit **A0** verbunden.
 
 * Der **AUX**-Anschluss wird durch ein abgeschirmtes Kabel zur Platine geführt. Die Abschirmung wird am nächst gelegenen **GND** angelötet. 
 
