@@ -5,7 +5,7 @@
 Nun wird die eigentliche Kommunikation mit den Modulen hergestellt und die Geräte, bis auf den Verstärker, verknüpft.
 
 ![Layout unten](http://www.nikolairadke.de/NOKO/NOKO_layout_up_data_wiki_14.png)  
-[Vergrößern](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_layout_up_data.png)   
+[Vergrößern](https://github.com/NikolaiRadke/Noko/blob/master/schematics/Noko_layout_up_data.png)   
 
 * **Arduino**  
 **D12** wird mit der **Trigger-Leitung**, **D13** mit der **Echo-Leitung** verbunden. Diese sind für den Ultraschallsensor wichtig. **A4** geht an **SDA**, **A5** an **SCL**, somit ist der I2C-Bus angeschlossen. **A0** geht an die **A0-Leitung**, an diesem Port werden die Tasten ausgelesen.
@@ -22,12 +22,12 @@ Nun wird die eigentliche Kommunikation mit den Modulen hergestellt und die Gerä
 Die Busverbindungen **SDA** und **SCL** werden, wie zuvor die Stromverbindung, aus Platzgründen am hinteren Teil der Platine angeschlossen. Zudem braucht das Radio noch eine Verbindung von **D5** zu **RST**.  
 
 ### Ein kleiner schöner Test
-Jetzt noch alles **nachmessen**, nochmal **nachmessen** und wieder **prüfen**. Dann **S1** und **S2** mit der Platine verbinden und NOKO ist bereit für den ersten richtigen Test. Wird er nun am Poti eingeschaltet, sollte das **Display** die Uhrzeit samt Batteriespannung in % anzeigen. 
+Jetzt noch alles **nachmessen**, nochmal **nachmessen** und wieder **prüfen**. Dann **S1** und **S2** mit der Platine verbinden und Noko ist bereit für den ersten richtigen Test. Wird er nun am Poti eingeschaltet, sollte das **Display** die Uhrzeit samt Batteriespannung in % anzeigen. 
 
 Eine gute Gelegenheit, die **vier Taster** zu testen und durch die Menüs zu gehen. Dort kann auch gleich die **LED** ausprobiert werden.
 
 **Zeit für ein Gimmick:**   
-Im Menü *NOKO stellen* anwählen, dann *weiter...* und anschließend *Mein NOKO* wählen. Nun werden die Besitzerinformationen angezeigt. Einmal auf die **Bauchtaste** drücken, und NOKO zeigt seine Programmversion. Jetzt kommt's: Einmal **rechte Hand**, einmal **linke Hand** drücken, und es erscheint eine Wartungsanzeige, in der Firmware, Batteriespannung in Volt, Innentemperatur, Zeitzone,  freier Speicher in Bytes sowie alle Adressen der Geräte am I2C-Bus stehen:
+Im Menü *Noko stellen* anwählen, dann *weiter...* und anschließend *Mein Noko* wählen. Nun werden die Besitzerinformationen angezeigt. Einmal auf die **Bauchtaste** drücken, und Noko zeigt seine Programmversion. Jetzt kommt's: Einmal **rechte Hand**, einmal **linke Hand** drücken, und es erscheint eine Wartungsanzeige, in der Firmware, Batteriespannung in Volt, Innentemperatur, Zeitzone,  freier Speicher in Bytes sowie alle Adressen der Geräte am I2C-Bus stehen:
 
 ```
 x10x27x50x57x68
