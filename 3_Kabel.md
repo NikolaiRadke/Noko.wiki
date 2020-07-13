@@ -23,7 +23,7 @@ Der **USB-Anschluss** liegt natürlich auch außerhalb und kann durch dasselbe L
 Das **USB-Kabel** wird aufgetrennt und mit den Enden das **Flachbandkabels** gemäß des folgenden Diagrammes verbunden. Die Verbindungen werden zur Sicherheit in einer **Schleife** gemacht und verschrumpft, siehe oberes Foto.  
 
 ![Stecker S2](http://www.nikolairadke.de/NOKO/NOKO_layout_s2_wiki.png)  
-[Vergrößern](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_layout_s2.png)  
+[Vergrößern](https://github.com/NikolaiRadke/Noko/blob/master/schematics/Noko_layout_s2.png)  
 
 Gleiches gilt für das **Poti**, das ebenfalls an das Flachbandkabel angelötet wird. Hierzu müssen allerdings noch **Bauteile** angebracht werden, um die Lautstärke besser regulieren zu können. Bei diesem Noko wurden sie gemäß [Schaltplan Verstärker](https://github.com/NikolaiRadke/Noko/tree/master/schematics/Noko_Amp.png) direkt am Poti angelötet: 
 * **10k-Widerstand**  
