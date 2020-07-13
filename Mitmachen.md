@@ -21,7 +21,7 @@ Ich bin sehr gespannt auf die Reaktionen. Bisher erfreut sich der kleine Racker 
 ### Noko 2 PCB
 
 So sieht die aktuelle Platine aus. Sie ist **8x10cm** groß und arbeitet komplett mit 5V (Vorder- und Rückseite):  
-![Nokos PCB](http://www.nikolairadke.de/NOKO/NOKO_pcb.png)  
+![Nokos PCB](http://www.nikolairadke.de/NOKO/Noko_pcb.png)  
 
 Noko 2 hat natürlich auch ein neues Repository samt Wiki: [Noko_2](https://github.com/NikolaiRadke/Noko_2)  
 Dieses hier wird aber noch weiterhin gepflegt. Versprochen!
