@@ -2,7 +2,7 @@
 
 ## Teil 4: Hauptplatine  
 
-Auf dieser Platine ist das Herzstück NOKOs, der **Arduino Nano**, untergebracht. 
+Auf dieser Platine ist das Herzstück Nokos, der **Arduino Nano**, untergebracht. 
 
 Hier liegt auch die Stromversorgung mit dem **Step-up-Modul** und dem **Lademodul**, von dem auch die **Batterie** abgeht. Mit dieser 6,5V-Spannung wird der **Verstärker**, der direkt mit seinen Komponenten auf die Platine gelötet wird, versorgt. Die anderen Module beziehen ihre 5V durch den **Regulator**. 
 
@@ -15,11 +15,11 @@ Zur Verbindung mit dem USB-Port, Poti und der oberen Platine dienen die Wannenst
 Des weiteren sind einige **Siebkondensatoren** auf der Hauptplatine untergebracht, um für störungsfreien Klang zu sorgen.  
 
 Fertig gelötet und verdrahtet sollte die Platine ungefähr so aussehen:  
-![NOKO Hauptplatine](http://www.nikolairadke.de/NOKO/untere_platine.png)  
+![Noko Hauptplatine](http://www.nikolairadke.de/NOKO/untere_platine.png)  
 
 ### Vorbereitung  
 
-NOKOs Hauptplatine wird aus einer Lochstreifenplatine geschnitten und misst **144x100mm**, mit **55x39 Pins**. Von der Bestückungsseite aus gesehen links unten muss zudem eine **49x20mm** große Aussparung gesägt werden, was **15x8 Pins** entspricht. An diese Stelle kommt später das Poti. Nun folgen noch die vier Löcher für **vier lange M3-Schrauben**. Siehe Grafik etwas weiter unten.
+Nokos Hauptplatine wird aus einer Lochstreifenplatine geschnitten und misst **144x100mm**, mit **55x39 Pins**. Von der Bestückungsseite aus gesehen links unten muss zudem eine **49x20mm** große Aussparung gesägt werden, was **15x8 Pins** entspricht. An diese Stelle kommt später das Poti. Nun folgen noch die vier Löcher für **vier lange M3-Schrauben**. Siehe Grafik etwas weiter unten.
 
 Die Platine kann nun in das Gehäuse mit **Bestückungsseite oben** gelegt werden, um die Bohrlöcher an die Innenseite der Gehäuseunterseite anzuzeichnen. Platine wieder herausnehmen, Löcher bohren, Schrauben hindurch und innen mit jeweils **zwei Muttern** befestigen, handfest. Die zweite Mutter dient als Abstandhalter zum Gehäuse.  
 
@@ -33,9 +33,9 @@ sowie
 * **1 1.0kOhm Widerstand**. An diesem wird ermittelt, ob am **USB-Port** eine Spannung anliegt.    
 
 ![Layout unten](http://www.nikolairadke.de/NOKO/NOKO_layout_down_wiki_13.png)  
-[Vergrößern](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_layout_down.png)   
+[Vergrößern](https://github.com/NikolaiRadke/Noko/blob/master/schematics/NOKO_layout_down.png)   
 ![Layout oben](http://www.nikolairadke.de/NOKO/NOKO_layout_up_wiki_12.png)  
-[Vergrößern](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_layout_up.png)   
+[Vergrößern](https://github.com/NikolaiRadke/Noko/blob/master/schematics/NOKO_layout_up.png)   
 
 ### Step-up-Modul einstellen  
 Vor dem Einbau ist es wichtig, am Modul die Spannung auf **6,5V** einzustellen. Dazu schließt man die **Batterie** an und verstellt am kleinen *blauen Poti* die Spannung, bis das Multimeter den gewünschten Wert anzeigt.  
