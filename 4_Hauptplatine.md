@@ -33,9 +33,9 @@ sowie
 * **1 1.0kOhm Widerstand**. An diesem wird ermittelt, ob am **USB-Port** eine Spannung anliegt.    
 
 ![Layout unten](http://www.nikolairadke.de/NOKO/NOKO_layout_down_wiki_13.png)  
-[Vergrößern](https://github.com/NikolaiRadke/Noko/blob/master/schematics/NOKO_layout_down.png)   
+[Vergrößern](https://github.com/NikolaiRadke/Noko/blob/master/schematics/Noko_layout_down.png)   
 ![Layout oben](http://www.nikolairadke.de/NOKO/NOKO_layout_up_wiki_12.png)  
-[Vergrößern](https://github.com/NikolaiRadke/Noko/blob/master/schematics/NOKO_layout_up.png)   
+[Vergrößern](https://github.com/NikolaiRadke/Noko/blob/master/schematics/Noko_layout_up.png)   
 
 ### Step-up-Modul einstellen  
 Vor dem Einbau ist es wichtig, am Modul die Spannung auf **6,5V** einzustellen. Dazu schließt man die **Batterie** an und verstellt am kleinen *blauen Poti* die Spannung, bis das Multimeter den gewünschten Wert anzeigt.  
