@@ -1,24 +1,24 @@
 # Fertig
 
 **Endlich.** Viel Arbeit, aber beim Anblick dieses frechen Kerls war es das bestimmt wert!
-![NOKO ist fertig](http://www.nikolairadke.de/NOKO/noko_fertig_9.png)  
+![Noko ist fertig](http://www.nikolairadke.de/NOKO/noko_fertig_9.png)  
 
  Jetzt sind es nur noch wenige kleine Schritte.
 
 ### Hülle
 
-An NOKOs Äußerem fehlt nur noch der **Potiknopf**. Aufstecken und festschrauben. Da kann man wirklich nicht viel falsch machen.
+An Nokos Äußerem fehlt nur noch der **Potiknopf**. Aufstecken und festschrauben. Da kann man wirklich nicht viel falsch machen.
 
 ### Programmierung
 
-Zunächst muss NOKO an den USB-Anschluss des Computers angeschlossen werden. NOKO sollte danach einen **Reset** ausführen. Nun kann eine neue Software aufgespielt werden. Nach dem Upload führt NOKO wieder einen Reset durch. Sollte er nichts sagen, so muss er aus- und wieder angeschaltet werden. 
+Zunächst muss Noko an den USB-Anschluss des Computers angeschlossen werden. Noko sollte danach einen **Reset** ausführen. Nun kann eine neue Software aufgespielt werden. Nach dem Upload führt Noko wieder einen Reset durch. Sollte er nichts sagen, so muss er aus- und wieder angeschaltet werden. 
 
-Da über dem **Ultraschallsensor** jetzt Stramin und Fleece liegen, muss die Reaktionszeit angepasst werden, damit NOKO sich nicht selber "sieht". In **NOKO.ino** ab Zeile **100** im Quelltext stehen folgende Zeilen:
+Da über dem **Ultraschallsensor** jetzt Stramin und Fleece liegen, muss die Reaktionszeit angepasst werden, damit Noko sich nicht selber "sieht". In **Noko.ino** ab Zeile **100** im Quelltext stehen folgende Zeilen:
 
 ```
 // Developer options
 #define pwd_delay     50  // Button debounce
-#define reaktionszeit 70  // Startup time for the amplifier
+#define reaction_time 70  // Startup time for the amplifier
 #define sensor        10  // Ultrasonic: with cover 10, without 25
 #define vol_mp3       30  // JQ6500 volume 0-30
 #define vol_radio     10  // Si4703 volume 0-15
@@ -32,21 +32,21 @@ Da über dem **Ultraschallsensor** jetzt Stramin und Fleece liegen, muss die Rea
 ### Neue MP3s
 Wer auf microSD-Karte zugreifen will, muss...
 
-**1.** NOKO zunächst **ausschalten** und dann mit dem Computer verbinden.  
+**1.** Noko zunächst **ausschalten** und dann mit dem Computer verbinden.  
 
-**2.** Nach dem **Einschalten** sollte sich, je nach Betriebssystem, ein Fenster mit dem **Dateisystem öffnen** oder unter Windows das **Hilfsprogramm** starten. Nun kann NOKO bestückt werden.  
+**2.** Nach dem **Einschalten** sollte sich, je nach Betriebssystem, ein Fenster mit dem **Dateisystem öffnen** oder unter Windows das **Hilfsprogramm** starten. Nun kann Noko bestückt werden.  
 
-**3.** Damit NOKO nicht dazwischen quatscht und das arme Modul durcheinander bringt, wird er unter **NOKO stellen** -> **weiter...** -> **Equalizer & Upload** in den Uploadmodus geschickt.  
+**3.** Damit Noko nicht dazwischen quatscht und das arme Modul durcheinander bringt, wird er unter **Noko stellen** -> **weiter...** -> **Equalizer & Upload** in den Uploadmodus geschickt.  
 
-**4.** Danach das Laufwerk **auswerfen** (auch unter Linux, ggf. mit dem *sync*-Befehl), NOKO **ausschalten**.   
+**4.** Danach das Laufwerk **auswerfen** (auch unter Linux, ggf. mit dem *sync*-Befehl), Noko **ausschalten**.   
 
 **5.** USB-Verbindung trennen und wieder **einschalten**.  
 
-Die neuen Dateien sollten nun bei `Eigenes hören` auftauchen. Nicht vergessen: NOKO kennt nur achtstellige Dateinamen. Es reicht, wenn Monster nur bis acht zählen können.  
+Die neuen Dateien sollten nun bei `Eigenes hören` auftauchen. Nicht vergessen: Noko kennt nur achtstellige Dateinamen. Es reicht, wenn Monster nur bis acht zählen können.  
 
 ### Noch was?
 
-Ja! Als Teil der NOKO-Familie bitte ein **Foto** von ihm machen und an folgende Emailadresse schicken:
+Ja! Als Teil der Noko-Familie bitte ein **Foto** von ihm machen und an folgende Emailadresse schicken:
 [kontakt@nikolairadke.de](mailto:kontakt@nikolairadke.de).  
 
 ### Und weiter... immer noch?
