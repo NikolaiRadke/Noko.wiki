@@ -2,7 +2,7 @@
 
 ## Teil 3: Kabel
 
-NOKO wird seine Ladespannung über **USB** beziehen. Ebenso werden die zugehörigen Datenleitungen verwendet, um auf den Arduino und das MP3-Modul über den HUB zugreifen zu können. Des weiteren wird die Verbindung der **oberen** mit der **unteren** Platine über den 16-poligen Wannenstecker **S1** hergestellt. Auch das **Poti** soll im unteren Gehäuseteil liegen. Das wiederum wird über dem 10-poligen Wannenstecker **S2** mit der Hauptplatine verbunden.
+Noko wird seine Ladespannung über **USB** beziehen. Ebenso werden die zugehörigen Datenleitungen verwendet, um auf den Arduino und das MP3-Modul über den HUB zugreifen zu können. Des weiteren wird die Verbindung der **oberen** mit der **unteren** Platine über den 16-poligen Wannenstecker **S1** hergestellt. Auch das **Poti** soll im unteren Gehäuseteil liegen. Das wiederum wird über dem 10-poligen Wannenstecker **S2** mit der Hauptplatine verbunden.
 
 Das hat den Vorteil, dass die untere Platine jederzeit entnommen werden kann, indem nur die beiden Flachbandkabel gezogen werden müssen.  
 
@@ -14,7 +14,7 @@ Das Kabel ist eine entsetzliche Flickschusterei, aber es lohnt sich doch sehr, d
 
 Der **AUX**-Anschluss ist eigentlich ein separates Kabel, dass mechanisch mit der USB-Buchse verbunden wird. Dazu kann eines der Schraublöcher in der Portverkleidung aufgebohrt werden. Ein wenig Gaffa und Kabelbinder tun es aber auch. Natürlich muss noch ein passendes Loch in die obere Gehäuseschale gebohrt oder mit dem Lötkolben geschmolzen werden. Zur **Zugentlastung** bieten sich wieder Kabelbinder an.  
 
-Beide Buchsen sollten möglichst nah am Gehäuse liegen, damit NOKO keine hässliche Beule bekommt.  
+Beide Buchsen sollten möglichst nah am Gehäuse liegen, damit Noko keine hässliche Beule bekommt.  
 
 ### USB, S2 und Poti
 
@@ -25,7 +25,7 @@ Das **USB-Kabel** wird aufgetrennt und mit den Enden das **Flachbandkabels** gem
 ![Stecker S2](http://www.nikolairadke.de/NOKO/NOKO_layout_s2_wiki.png)  
 [Vergrößern](https://github.com/NikolaiRadke/NOKO/blob/master/schematics/NOKO_layout_s2.png)  
 
-Gleiches gilt für das **Poti**, das ebenfalls an das Flachbandkabel angelötet wird. Hierzu müssen allerdings noch **Bauteile** angebracht werden, um die Lautstärke besser regulieren zu können. Bei diesem NOKO wurden sie gemäß [Schaltplan Verstärker](https://github.com/NikolaiRadke/NOKO/tree/master/schematics/NOKO_Amp.png) direkt am Poti angelötet: 
+Gleiches gilt für das **Poti**, das ebenfalls an das Flachbandkabel angelötet wird. Hierzu müssen allerdings noch **Bauteile** angebracht werden, um die Lautstärke besser regulieren zu können. Bei diesem Noko wurden sie gemäß [Schaltplan Verstärker](https://github.com/NikolaiRadke/Noko/tree/master/schematics/Noko_Amp.png) direkt am Poti angelötet: 
 * **10k-Widerstand**  
 * **110k-Widersand** - 10k+100k in Reihe, dienen der Einstellung der Maximallautstärke.
 * **1μ Elko** - um ein Knacken beim Einschalten des Verstärkers über das MOSFET zu verhindern.
@@ -39,7 +39,7 @@ Für das **Poti** kann schon ein entsprechendes Loch in der Unterseite vorbereit
 ### Und weiter
 
 **Durchmessen nicht vergessen!**   
-Nun ist es Zeit für NOKOs Hauptplatine im [Teil 4: Hauptplatine](4_Hauptplatine).
+Nun ist es Zeit für Nokos Hauptplatine im [Teil 4: Hauptplatine](4_Hauptplatine).
 
 
 
