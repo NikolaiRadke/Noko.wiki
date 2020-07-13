@@ -5,7 +5,7 @@
 Fragen? Anregungen? Schreibt mir:  
 kontakt@nikolairadke.de  
 
-**NOKO und der Mac**  
+**Noko und der Mac**  
 Berichten von Nutzern zufolge funktioniert alles, auch das Beschreiben des EEPROMs, problemlos mit macOS. Das habe ich auch irgendwie erwartet.  
 
 **Knattern am MP3-Modul**  
@@ -18,7 +18,7 @@ Der COM-Port muss auf 115200 Baud gestellt werden. Zudem müssen die Sketche ang
 Der Regulator kann weggelassen werden. Mir wurde mehrfach bestätigt, dass der Verstärker wunderbar auch mit 5V läuft. In NOKO 2 wird es keinen Regulator mehr geben.    
   
 **Busy macht Probleme**  
-Manchmal bricht NOKO sehr schnell die Wiedergabe der Sprache ab. Bei manchen Modulen sollte der Widerstand von **4,7k** auf **2,2k** gesenkt werden. Dann klappt es. Optional kann auch das Signal analog an A1 ausgelesen werden, das geht seit Firmware 1.0-301217 und wird stark enmpfohlen!  
+Manchmal bricht Noko sehr schnell die Wiedergabe der Sprache ab. Bei manchen Modulen sollte der Widerstand von **4,7k** auf **2,2k** gesenkt werden. Dann klappt es. Optional kann auch das Signal analog an A1 ausgelesen werden, das geht seit Firmware 1.0-301217 und wird stark enmpfohlen!  
     
 ## Bildergalerie  
 
