@@ -4,10 +4,10 @@ an alle Leute, die bei der Entwicklung mitgeholfen haben:
 
 * **Mein Vater** für Verstärkerdesign, Konstruktionsdesign, viel Lötarbeit  und technischer Unterstützung.  
 * **Nora Lindner** für Näharbeit und Hüllenkonstruktion sowie Sprach- und Rechtschreibkorrekuren.  
-* **Carsten Caniglia** für NOKOs Stimme. Hier ist seine [Homepage](https://filmmakers.de/carsten-caniglia). 
-* **Norma Anthes** für NOKOs weibliche Stimme. Hier ist ihre [Homepage](http://norma-anthes.de).   
+* **Carsten Caniglia** für Nokos Stimme. Hier ist seine [Homepage](https://filmmakers.de/carsten-caniglia). 
+* **Norma Anthes** für Nokos weibliche Stimme. Hier ist ihre [Homepage](http://norma-anthes.de).   
 * **Ian Berrell** für Übersetzungshilfen.   
-* **Helga Hanssen** vom Make-Magazin, NOKOs begleitende Redakteurin.
+* **Helga Hanssen** vom Make-Magazin, Nokos begleitende Redakteurin.
 
 Und an die Communitiy für Verbesserungen und Fehlerkorrekturen:  
 
@@ -32,6 +32,6 @@ Verwendete Ressourcen:
 - **Clock Font** - [Ishan Karve](http://karve.in/?p=59)  
 - **Hülleninspiration - Ninni** - [RevoluzZa Blog](http://blog.revoluzzza.com/2009/02/25/tutorial-hopw-to-sew-a-revoluzzzionary-monster-wie-man-ein-revoluzzzionares-monster-naht/)  
 
-Zum Schluss natürlich an den Heise-Verlag für die vierteilige Artikelreihe, mit der NOKO viele neue Freunde gefunden hat: [NOKO im Make-Magazin](Noko-im-Make)  
+Zum Schluss natürlich an den Heise-Verlag für die vierteilige Artikelreihe, mit der Noko viele neue Freunde gefunden hat: [Noko im Make-Magazin](Noko-im-Make)  
 
 **Vielen Dank!**  
