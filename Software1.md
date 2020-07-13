@@ -1,13 +1,13 @@
-# NOKOs Software 1
+# Nokos Software 1
 
-Um NOKO auf den ersten Start vorzubereiten, muss der Arduino natürlich mit der Software versehen werden. Darüber hinaus benötigt NOKO einige Voreinstellungen, die im EEPROM des Nano gespeichert werden. Außerdem können einige Compiliereinstellungen vorgenommen werden, um den Sketch klein zu halten. Für kommende Versionen mit noch mehr erstaunlichen Features!
+Um Noko auf den ersten Start vorzubereiten, muss der Arduino natürlich mit der Software versehen werden. Darüber hinaus benötigt Noko einige Voreinstellungen, die im EEPROM des Nano gespeichert werden. Außerdem können einige Compiliereinstellungen vorgenommen werden, um den Sketch klein zu halten. Für kommende Versionen mit noch mehr erstaunlichen Features!
 
-Für einen Prototyp müssen die Sketche angepasst werden, da voreingestellt alle Features aktiviert sind. Das ist auch sinnvoll, NOKO will ja schließlich vorab zeigen, was er alles kann. Die Anpassungen sind zudem sehr einfach.
+Für einen Prototyp müssen die Sketche angepasst werden, da voreingestellt alle Features aktiviert sind. Das ist auch sinnvoll, Noko will ja schließlich vorab zeigen, was er alles kann. Die Anpassungen sind zudem sehr einfach.
 
 ## Kompileroptionen (optional, für IDE 1.6.9 und älter oder 1.8.2 und neuer)
 **Hinweis:** Auch ohne Optiboot passt der Sketch unter neueren IDEs (1.6.10 und höher) in den Flash-Speicher des Arduinos. Bei älteren Versionen müssen sowohl Optiboot als auch Kompileroptionen eingestellt werden. In den neueren IDEs werden die Kompileroptionen schlicht ignoriert, warum auch immer. **Optiboot** ist auch bei neueren IDEs immer empfehlenswert!  
 
-Seit IDE 1.8.2 werden Kompilieroptionen wieder akzeptiert. Wer NOKO modifizieren will und auf mehr Flashspeicher angewiesen ist, der spart auf diese Weise ca. **800 Bytes**. Immerhin.
+Seit IDE 1.8.2 werden Kompilieroptionen wieder akzeptiert. Wer Noko modifizieren will und auf mehr Flashspeicher angewiesen ist, der spart auf diese Weise ca. **800 Bytes**. Immerhin.
 
 Zunächst wird die Datei **platform.txt** angepasst. Diese liegt in einem der folgenden Verzeichnisse:
 
@@ -23,7 +23,7 @@ mit den folgenden Zeilen überschrieben werden. Vorher ist noch eine **Sicherung
 ### Linux mit IDE 1.6.6 bis 1.6.9 und ab 1.8.2
 ```
 # These can be overridden in platform.local.txt
-# Compiling options for NOKO and NOKO.ino
+# Compiling options for Noko and Noko.ino
 compiler.c.extra_flags=-flto -funsafe-math-optimizations -mcall-prologues -maccumulate-args -ffunction-sections -fdata-sections -fmerge-constants
 compiler.c.elf.extra_flags=-flto -funsafe-math-optimizations -mcall-prologues -maccumulate-args -ffunction-sections -fdata-sections -fmerge-constants
 compiler.S.extra_flags=
@@ -35,7 +35,7 @@ compiler.elf2hex.extra_flags=
 ### Windows mit IDE 1.6.6 bis 1.6.9
 ```
 # These can be overridden in platform.local.txt
-# Compiling options for NOKO and NOKO.ino
+# Compiling options for Noko and Noko.ino
 compiler.c.extra_flags=-funsafe-math-optimizations -mcall-prologues -maccumulate-args -ffunction-sections -fdata-sections -fmerge-constants
 compiler.c.elf.extra_flags=-funsafe-math-optimizations -mcall-prologues -maccumulate-args -ffunction-sections -fdata-sections -fmerge-constants
 compiler.S.extra_flags=
@@ -48,11 +48,11 @@ Leider ist unter Windows mit 1.6.9 oder älter das Plugin Link Time Optimization
 
 Nachdem die Datei gespeichert wurde, kann die IDE neu gestartet werden und die Einstellungen werden aktiv.
 
-## NOKO_EEPROM_Disc0.ino
+## Noko_EEPROM_Disc0.ino
 
 Mit diesem Sketch werden die **Grundeinstellungen** in das EEPROM gebrannt. Des weiteren wird dieser Sketch auch verwendet, um Hörspieltitel und -längen im AT24C32-EEPROM auf dem Board der Echtzeituhr zu speichern. Dieses Feature ist optional und wird zu einem späteren Zeitpunkt behandelt.
 
-1. In der Arduino-IDE den Sketch *NOKO_EEPROM_Disc0.ino* öffnen.
+1. In der Arduino-IDE den Sketch *Noko_EEPROM_Disc0.ino* öffnen.
 2. Die Zeile ``` #define def_stories // Stories on SD card? ``` auskommentieren. Das geht, indem man ``` // ``` an den Anfang der Zeile setzt.
 3. Ggf. die Zeitzone bei ``` #define zz 1          // Timezone 1 = MEZ ``` anpassen.
 4. Persönliche Daten eintragen: 
@@ -74,11 +74,11 @@ Zum Schluss den Sketch auf den Arduino laden. Dabei beachten, dass unter *Board*
   
 Die Voreinstellungen werden nun in das EEPROM geschrieben. Neugierige können über den seriellen Monitor zusehen. Nach einigen Sekunden ist der Vorgang abgeschlossen.
 
-## NOKO.ino
+## Noko.ino
 
-Nun wird der eigentliche Sketch fällig. Auch hier müssen einige kleine Anpassungen vorgenommen werden. In diesem Wiki wird die Version **V1.0** im Ordner V10 verwendet. V2.0 ist für kommende NOKOs mit Platine gedacht und funktionieren hier nicht.  
+Nun wird der eigentliche Sketch fällig. Auch hier müssen einige kleine Anpassungen vorgenommen werden.
 
-1. Den Sketch *NOKO.ino* öffnen.
+1. Den Sketch *Noko.ino* öffnen.
 2. Optionale Features deaktivieren. Das sind das Radio, das 24LC256-EEPROM und die Hörspiele. Dazu müssen diese drei Zeilen am Anfang des Sketches entsprechend auskommentiert werden:
 ```
 #define def_radio           // Using Radio?
@@ -91,7 +91,7 @@ Nun wird der eigentliche Sketch fällig. Auch hier müssen einige kleine Anpassu
 //#define voice_set_226 // New set with 235 files
 ```
 
-4. Display anpassen. NOKO kann die Adresse selbst ermitteln. Das ist auch voreingestellt. Ist die Adresse unbekannt oder passt nicht, da ein anderer Port Expander verwendet wird, den [I2C-Scanner](https://github.com/NikolaiRadke/NOKO/tree/master/src/tools/I2C_Scanner) oder [NOKO Diagnostics](https://github.com/NikolaiRadke/NOKO/tree/master/src/tools/NOKO_Diagnostics) verwenden und eine eigene Adresse eintragen.
+4. Display anpassen. Noko kann die Adresse selbst ermitteln. Das ist auch voreingestellt. Ist die Adresse unbekannt oder passt nicht, da ein anderer Port Expander verwendet wird, den [I2C-Scanner](https://github.com/NikolaiRadke/Noko/tree/master/src/tools/I2C_Scanner) oder [Noko Diagnostics](https://github.com/NikolaiRadke/Noko/tree/master/src/tools/Noko_Diagnostics) verwenden und eine eigene Adresse eintragen.
 ``` 
 #define display_address 0x00    // Autodetect
 //#define display_address 0x27  // Blue 
@@ -103,5 +103,5 @@ Nun kann der Sketch auf den Arduino geladen und ein Prototyp gebaut werden. Wie 
 ### Was bedeutet uint8_t requestFrom(uint8_t, uint8_t);?
 Beim Kompilieren gibt die IDE eine **Warnmeldung** aus. Das ist nicht weiter schlimm und bedeutet lediglich, dass diese Funktion eigentlich eine Integer-Variable als Parameter benötigt, von mir aber nur ein Byte bekommt. So spare ich etwas Flash-Speicher. Funktioniert trotzdem.  
 
-### Probleme beim Kompilieren von NOKO.ino?
-Kein Problem! Unter [howto_compile/precompiled](https://github.com/NikolaiRadke/NOKO/tree/master/howto_compile/precompiled) sind sämtliche Varianten auf Deutsch und Englisch bereits vorkompiliert und können direkt mit **AVRDude** auf den Arduino gespielt werden. Eine Anleitung dazu steht unter [howto_compile](https://github.com/NikolaiRadke/NOKO/tree/master/howto_compile). Für Linux gibt es noch ein GUI, was die Bedienung erheblich erleichtert.  
+### Probleme beim Kompilieren von Noko.ino?
+Kein Problem! Unter [howto_compile/precompiled](https://github.com/NikolaiRadke/Noko/tree/master/howto_compile/precompiled) sind sämtliche Varianten auf Deutsch und Englisch bereits vorkompiliert und können direkt mit **AVRDude** auf den Arduino gespielt werden. Eine Anleitung dazu steht unter [howto_compile](https://github.com/NikolaiRadke/Noko/tree/master/howto_compile). Für Linux gibt es noch ein GUI, was die Bedienung erheblich erleichtert.  
