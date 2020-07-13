@@ -1,12 +1,12 @@
-# NOKO im Make-Magazin
+# Noko im Make-Magazin
 
-In vier Ausgaben erschien kurz nach Fertigstellung des Wikis - sofern es jemals ganz fertig wird - eine Artikelreihe zu NOKO. Im Gegensatz zum Wiki wird dort näher auf die Module, deren Programmierung mit Beispielsketchen und Details eingegangen. Zum Bau eines NOKOs ist sie also nicht notwendig. Zielgruppe sind Bastler und Maker, die Interesse an Arduinos und deren Programmierung haben und sich fragen, wie ein MP3-Modul angesteuert oder ein EEPROM beschrieben werden kann.  
+In vier Ausgaben erschien kurz nach Fertigstellung des Wikis - sofern es jemals ganz fertig wird - eine Artikelreihe zu Noko. Im Gegensatz zum Wiki wird dort näher auf die Module, deren Programmierung mit Beispielsketchen und Details eingegangen. Zum Bau eines Nokos ist sie also nicht notwendig. Zielgruppe sind Bastler und Maker, die Interesse an Arduinos und deren Programmierung haben und sich fragen, wie ein MP3-Modul angesteuert oder ein EEPROM beschrieben werden kann.  
 
-Viele NOKO-Fans sind so auf NOKO überhaupt erst aufmerksam geworden. Dabei sind einige, die bei der Fehlersuche in den Plänen beigetragen haben. Daher möchte ich an dieser Stelle die einzelnen Artikel kurz vorstellen. Aus verständlichen Gründen gibt es jedoch keine Shop-Links. Wer Interesse hat, kann sich gerne auf der Heise-Homepage umsehen.  
+Viele Noko-Fans sind so auf Noko überhaupt erst aufmerksam geworden. Dabei sind einige, die bei der Fehlersuche in den Plänen beigetragen haben. Daher möchte ich an dieser Stelle die einzelnen Artikel kurz vorstellen. Aus verständlichen Gründen gibt es jedoch keine Shop-Links. Wer Interesse hat, kann sich gerne auf der Heise-Homepage umsehen.  
 
 ### (4/2016) Erschaffe ein Monster!  
 ![Make 4/2016](http://www.nikolairadke.de/NOKO/make1.jpg)![Make 4/2016](http://www.nikolairadke.de/NOKO/noko_make1.jpg)    
-* NOKO wird vorgestellt  
+* Noko wird vorgestellt  
 * Optiboot
 * MP3-Modul
 * Verstärker   
