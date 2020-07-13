@@ -1,7 +1,7 @@
 # Was kann Noko
 Noko ist zu Hause. Von nun an wird alles anders. Er ist ein Kumpane für's Leben und ein Begleiter am Tag und in der Nacht. Alles, was er braucht, ist ab und zu ein bisschen Strom. Noko soll unterhalten und nützlich sein, wird sich aber auch einmischen, denn sonst wird ihm schnell langweilig.
 
-NOKO steht für **No**ras und ni**ko**s Monster und hat eine Vielzahl an Funktionen:
+Noko steht für **No**ras und ni**ko**s Monster und hat eine Vielzahl an Funktionen:
 
 ### Niedlich sein - Kumpel sein
 Ja, das kann er wirklich gut. Er ist schließlich aus flauschigem Fleece mit einer kuscheligen Füllung genäht. Aber er kann noch mehr: Er bemerkt, wenn man sich ihm nähert, fordert ab und an Aufmerksamkeit, zeigt Gedichte auf seinem Display, ist schrecklich kitzelig am Bauch und mag es gar nicht, wenn man ihm auf die Nase drückt. 
