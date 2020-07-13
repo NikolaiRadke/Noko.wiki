@@ -20,7 +20,7 @@ Die Aussparungen für die Lautsprecher müssen einige Millimeter kürzer und sch
 Kreisrund und passend - mit einem Kegelbohrer immer wieder nachbohren, bis sie mit nicht zu viel Spannung sitzen. Da der Sensor eh auf einer darunter liegenden Platine angebracht wird, die dann an die Unterseite des Deckels geschraubt wird, sollen die passenden Löcher auch hier eher Fussel verhindern. Der Sensor wird dann später zusammen mit der Platine eingebaut.  
 
 * **Display**  
-Eine rechteckige 94x40mm-Aussparung wird für das Display benötigt. Von innen können nun auch die Bohrlöcher für die Schrauben angezeichnet und anschließend gebohrt werden. Das Display wird nun mit **4 M3-Senkkopfschrauben** und Muttern befestigt. Die Köpfe sollten nicht allzu erhaben sein, allerdings verzeiht NOKOs Gehäuse viel, da ohnehin eine Filzplatte aufgeklebt wird.  
+Eine rechteckige 94x40mm-Aussparung wird für das Display benötigt. Von innen können nun auch die Bohrlöcher für die Schrauben angezeichnet und anschließend gebohrt werden. Das Display wird nun mit **4 M3-Senkkopfschrauben** und Muttern befestigt. Die Köpfe sollten nicht allzu erhaben sein, allerdings verzeiht Nokos Gehäuse viel, da ohnehin eine Filzplatte aufgeklebt wird.  
 
 ### Grundsätzlich:
 Die Muttern sollten nicht zu fest angezogen werden, damit sich das Plastikgehäuse nicht verzieht oder gar bricht!  
